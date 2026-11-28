@@ -1982,22 +1982,22 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/00777/episode/257277"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/13932016480030929076"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/00777/episode/257278"
       }
     ],
     "slug": "3×3eyes",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/7a833dd9fabe5c90a71077ffbd6dcb2a4972f696/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F13932016480030190645-493ba0482f6b8bdde3adb2890b58d1b8%3F1549273836",
-    "title": "3×3EYES",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/777/title_grid_wide_o_2019032015074772794f11172a557cb5bdd139c4d1facc.png",
+    "title": "３×３ＥＹＥＳ",
     "updates": [
       "2026-08-23",
       "2026-08-30",
@@ -2012,7 +2012,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -3817,12 +3818,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/00916/episode/387174"
+        "url": "https://pocket.shonenmagazine.com/title/00916/episode/387175"
       }
     ],
     "slug": "eden",
@@ -3842,7 +3843,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -7195,21 +7197,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-09-27",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2235/chapter/135563"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1547"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2235/chapter/136319"
       }
     ],
     "slug": "vtuber草村しげみ~遠くに行ってしまった気がした推しが全然遠くに行ってくれない話~",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1745806716/title_small/1547.webp?hash=vBL0z2bEzff85nh_tc2YiQ&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2235/title_thumbnail_list_single/443462.webp?hash=V4bE1giRUzlaz4Nrc39Vqw&expires=1796428800",
     "title": "VTuber草村しげみ〜遠くに行ってしまった気がした推しが全然遠くに行ってくれない話〜",
     "updates": [
       "2026-09-27",
@@ -7221,7 +7223,8 @@
       "2026-11-10",
       "2026-11-15",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-11-29"
     ]
   },
   {
@@ -7477,12 +7480,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02831/episode/416861"
+        "url": "https://pocket.shonenmagazine.com/title/02831/episode/416862"
       }
     ],
     "slug": "xxxholic",
@@ -7502,7 +7505,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -8230,23 +8234,24 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "サンデーうぇぶり",
         "siteUrl": "https://www.sunday-webry.com/",
-        "url": "https://www.sunday-webry.com/episode/12207421984513708401"
+        "url": "https://www.sunday-webry.com/episode/12207421984576688348"
       }
     ],
     "slug": "アクターマン",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/b49cf0665a36023865420f1fbdfc022fe93b9167/enlarge=0;height=738;no_unsharpmask=1;quality=90;version=1;width=1040/https%3A%2F%2Fcdn-img.www.sunday-webry.com%2Fpublic%2Fseries-sub-thumbnail-vertical-with-logo%2F12207421984241634256-26d2c4af4c78ff4bdd01a335c1928fae%3F1789443191",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/b0544ebca7b7e87a4e740d7a26fa69101bc2b2c2/enlarge=0;height=654;no_unsharpmask=1;quality=90;version=1;width=1125/https%3A%2F%2Fcdn-img.www.sunday-webry.com%2Fpublic%2Fseries-thumbnail%2F12207421984241634256-30e9445e43a3ba29c9bf68820f809368%3F1789443175",
     "title": "アクターマン",
     "updates": [
       "2026-09-20",
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -9439,13 +9444,8 @@
   {
     "dayBits": 35,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ヤンマガWeb",
-        "siteUrl": "https://yanmaga.jp/",
-        "url": "https://yanmaga.jp/comics/%E3%82%A2%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2%E3%83%93%E3%82%B8%E3%83%A9%E3%83%B3%E3%83%86"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
@@ -9455,10 +9455,15 @@
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
         "url": "https://pocket.shonenmagazine.com/title/02528/episode/433050"
+      },
+      {
+        "name": "ヤンマガWeb",
+        "siteUrl": "https://yanmaga.jp/",
+        "url": "https://yanmaga.jp/comics/%E3%82%A2%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2%E3%83%93%E3%82%B8%E3%83%A9%E3%83%B3%E3%83%86"
       }
     ],
     "slug": "アマチュアビジランテ",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2528/title_grid_wide_20240621104215d016b439a7a3a4b18261f96562fa75e0.png",
+    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1991.jpg?auto=webp&width=400",
     "title": "アマチュアビジランテ",
     "updates": [
       "2026-08-21",
@@ -9492,7 +9497,8 @@
       "2026-11-20",
       "2026-11-22",
       "2026-11-23",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-29"
     ]
   },
   {
@@ -10431,7 +10437,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-13",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -10441,11 +10447,11 @@
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2441/chapter/133907"
+        "url": "https://www.ganganonline.com/title/2441/chapter/135545"
       }
     ],
     "slug": "アンダーアイドル",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2441/title_thumbnail_list_single/435377.webp?hash=shynRT3ThTLbCbo1YHR92w&expires=1795305600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2441/title_thumbnail_list_single/435377.webp?hash=zdm9MO6t5EasvCTJt8FN5Q&expires=1796428800",
     "title": "アンダーアイドル",
     "updates": [
       "2026-09-13",
@@ -10456,7 +10462,8 @@
       "2026-10-18",
       "2026-10-25",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -10605,7 +10612,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -10621,7 +10628,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -11286,16 +11294,16 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-13",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "少年ジャンプ＋",
         "siteUrl": "https://shonenjumpplus.com/",
-        "url": "https://shonenjumpplus.com/episode/9253191257737711681"
+        "url": "https://shonenjumpplus.com/episode/9253191257982515042"
       }
     ],
     "slug": "イッピツアヤル",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/77a42a4852c0bad345ce0b796d052d9d134fc285/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256479706037-d58e07119b67013ca3eff1206a2d4b43%3F1794211962",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/1d0ff67cf483fc2c963e5a2461fc7dba075c9ac7/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191256479706037-d58e07119b67013ca3eff1206a2d4b43%3F1795664278",
     "title": "イッピツアヤル",
     "updates": [
       "2026-09-13",
@@ -11305,7 +11313,8 @@
       "2026-10-11",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -11347,12 +11356,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02683/episode/406225"
+        "url": "https://pocket.shonenmagazine.com/title/02683/episode/406226"
       }
     ],
     "slug": "いとしのムーコ",
@@ -11372,7 +11381,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -12181,7 +12191,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-10-04",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "COMIC FUZ",
@@ -12197,7 +12207,8 @@
       "2026-10-11",
       "2026-10-25",
       "2026-11-08",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -13273,21 +13284,21 @@
   {
     "dayBits": 17,
     "firstSeen": "2026-08-20",
-    "lastSeen": "2026-11-26",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マンガUP!",
-        "siteUrl": "https://www.manga-up.com/",
-        "url": "https://www.manga-up.com/titles/525"
-      },
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/673/chapter/134621"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/525"
       }
     ],
     "slug": "エリスの聖杯",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/673/title_thumbnail_list_single/433232.webp?hash=4YfakGmysrzFsA6PcZY5yg&expires=1796256000",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1577256483/title_small/525.webp?hash=RfnB0kd9iimN3iu2WfhRyA&expires=2145884400",
     "title": "エリスの聖杯",
     "updates": [
       "2026-08-20",
@@ -13312,7 +13323,8 @@
       "2026-11-15",
       "2026-11-19",
       "2026-11-22",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-29"
     ]
   },
   {
@@ -14333,21 +14345,21 @@
   {
     "dayBits": 33,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マンガUP!",
-        "siteUrl": "https://www.manga-up.com/",
-        "url": "https://www.manga-up.com/titles/294"
-      },
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/382/chapter/136238"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/294"
       }
     ],
     "slug": "おじさまと猫",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/382/title_thumbnail_list_single/417978.webp?hash=FhwxFSqyU9G80Gc-4gy1PQ&expires=1796342400",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1518771783/title_small/294.webp?hash=z0I87Po3NGxFlZ7YfXWVqg&expires=2145884400",
     "title": "おじさまと猫",
     "updates": [
       "2026-08-21",
@@ -14360,7 +14372,8 @@
       "2026-10-30",
       "2026-11-08",
       "2026-11-13",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-29"
     ]
   },
   {
@@ -14873,21 +14886,21 @@
   {
     "dayBits": 33,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2460/chapter/132404"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1597"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2460/chapter/132401"
       }
     ],
     "slug": "おっさん冒険者の遅れた英雄譚感謝の素振りを1日1万回していたら、剣聖が弟子入り志願にやってきた",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1756372260/title_small/1597.webp?hash=VYP4LDpncd9oBjo6GcUrJg&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2460/title_thumbnail_list_single/438143.webp?hash=VaY9UDjVwU7nW_azga2cKg&expires=1796428800",
     "title": "おっさん冒険者の遅れた英雄譚　感謝の素振りを１日１万回していたら､剣聖が弟子入り志願にやってきた",
     "updates": [
       "2026-08-23",
@@ -14915,7 +14928,8 @@
       "2026-11-15",
       "2026-11-20",
       "2026-11-22",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-29"
     ]
   },
   {
@@ -14961,7 +14975,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-10-18",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "チャンピオンクロス",
@@ -14975,7 +14989,8 @@
     "updates": [
       "2026-10-18",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -15594,12 +15609,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03150/episode/445762"
+        "url": "https://pocket.shonenmagazine.com/title/03150/episode/446350"
       }
     ],
     "slug": "おれは美少女vtuber",
@@ -15611,7 +15626,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -16208,6 +16224,24 @@
   },
   {
     "dayBits": 1,
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-11-29",
+    "sites": [
+      {
+        "name": "ヤンマガWeb",
+        "siteUrl": "https://yanmaga.jp/",
+        "url": "https://yanmaga.jp/comics/%E3%81%8A%E5%89%8D%E3%81%8C%E8%82%B2%E3%81%A6%E3%81%9F%E9%AD%94%E7%8E%8B%E3%81%A0%E3%82%8D%EF%BC%81%EF%BC%9F"
+      }
+    ],
+    "slug": "お前が育てた魔王だろ!",
+    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/2497.jpg?auto=webp&width=400",
+    "title": "お前が育てた魔王だろ！？",
+    "updates": [
+      "2026-11-29"
+    ]
+  },
+  {
+    "dayBits": 1,
     "firstSeen": "2026-10-04",
     "lastSeen": "2026-11-15",
     "sites": [
@@ -16418,21 +16452,21 @@
   {
     "dayBits": 17,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-19",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/1480/chapter/131441"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/899"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/1480/chapter/133100"
       }
     ],
     "slug": "お隣の天使様にいつの間にか駄目人間にされていた件",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1640681521/title_small/899.webp?hash=UQKu_Xn4yQV9-kYDuUuFlg&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/1480/title_thumbnail_list_single/417183.webp?hash=hL9K9d4I0spvh-3Pg3eHWw&expires=1796428800",
     "title": "お隣の天使様にいつの間にか駄目人間にされていた件",
     "updates": [
       "2026-08-23",
@@ -16446,7 +16480,8 @@
       "2026-11-01",
       "2026-11-05",
       "2026-11-15",
-      "2026-11-19"
+      "2026-11-19",
+      "2026-11-29"
     ]
   },
   {
@@ -18211,7 +18246,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -18227,7 +18262,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -21291,12 +21327,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02465/episode/440054"
+        "url": "https://pocket.shonenmagazine.com/title/02465/episode/440343"
       }
     ],
     "slug": "ゴールデンマン",
@@ -21312,7 +21348,8 @@
       "2026-10-18",
       "2026-10-25",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -24313,7 +24350,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-27",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -24332,7 +24369,8 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -25532,7 +25570,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -25548,7 +25586,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -27899,12 +27938,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03022/episode/445763"
+        "url": "https://pocket.shonenmagazine.com/title/03022/episode/446351"
       }
     ],
     "slug": "その青春",
@@ -27920,7 +27959,8 @@
       "2026-10-18",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -28330,7 +28370,7 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -28340,7 +28380,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03047/episode/434890"
+        "url": "https://pocket.shonenmagazine.com/title/03047/episode/435618"
       }
     ],
     "slug": "ゾンビ世界でハーレムをつくろう!",
@@ -28370,7 +28410,8 @@
       "2026-11-10",
       "2026-11-15",
       "2026-11-17",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -29473,7 +29514,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -29494,7 +29535,8 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -33390,21 +33432,21 @@
   {
     "dayBits": 33,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03087/episode/440564"
-      },
       {
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
         "url": "https://yanmaga.jp/comics/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%81%AE%E8%83%83%E3%81%A7%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/03087/episode/440950"
       }
     ],
     "slug": "ドラゴンの胃でおやすみ",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/2344.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3087/title_grid_wide_202602041623102e8dc3356c63dfeb04feee63329906ba.png",
     "title": "ドラゴンの胃でおやすみ",
     "updates": [
       "2026-08-23",
@@ -33428,7 +33470,8 @@
       "2026-11-15",
       "2026-11-20",
       "2026-11-22",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-29"
     ]
   },
   {
@@ -34478,7 +34521,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-10-18",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -34492,7 +34535,8 @@
     "updates": [
       "2026-09-20",
       "2026-10-04",
-      "2026-10-18"
+      "2026-10-18",
+      "2026-11-29"
     ]
   },
   {
@@ -35453,12 +35497,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "サンデーうぇぶり",
         "siteUrl": "https://www.sunday-webry.com/",
-        "url": "https://www.sunday-webry.com/episode/12207421984548149599"
+        "url": "https://www.sunday-webry.com/episode/12207421984576686148"
       }
     ],
     "slug": "のざらしちゃん",
@@ -35478,7 +35522,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -35801,12 +35846,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02790/episode/446107"
+        "url": "https://pocket.shonenmagazine.com/title/02790/episode/446765"
       }
     ],
     "slug": "ハードワーカー中田",
@@ -35823,7 +35868,8 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -36539,12 +36585,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03217/episode/435655"
+        "url": "https://pocket.shonenmagazine.com/title/03217/episode/435656"
       }
     ],
     "slug": "バジリスク~桜花忍法帖~",
@@ -36564,7 +36610,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -37459,7 +37506,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "COMIC FUZ",
@@ -37477,7 +37524,8 @@
       "2026-10-11",
       "2026-10-25",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -37924,12 +37972,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-10-11",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03355/episode/444361"
+        "url": "https://pocket.shonenmagazine.com/title/03355/episode/444362"
       }
     ],
     "slug": "ハンドレッドノート-ホークアイズ-",
@@ -37942,7 +37990,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -38282,12 +38331,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03272/episode/439791"
+        "url": "https://pocket.shonenmagazine.com/title/03272/episode/439792"
       }
     ],
     "slug": "ぴちぴちピッチaqua",
@@ -38307,7 +38356,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -39150,19 +39200,20 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-11-15",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "少年ジャンプ＋",
         "siteUrl": "https://shonenjumpplus.com/",
-        "url": "https://shonenjumpplus.com/episode/9253191257737711313"
+        "url": "https://shonenjumpplus.com/episode/9253191257982514253"
       }
     ],
     "slug": "ファンタズマリリィ",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/d8548b68e9f208935a08032c7fcb1c21145c6ff7/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Freplaced-thumbnail-series-thumbnail-all%2F9253191258033483047-cec80e5ef4a7c0fc71094cd9eee913b7%3F1794543725",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/2a372db5ac7d757364e3d2363988e503c910df69/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Freplaced-thumbnail-series-thumbnail-all%2F9253191258033483047-cec80e5ef4a7c0fc71094cd9eee913b7%3F1795743241",
     "title": "ファンタズマリリィ",
     "updates": [
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -39534,16 +39585,16 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "少年ジャンプ＋",
         "siteUrl": "https://shonenjumpplus.com/",
-        "url": "https://shonenjumpplus.com/episode/9253191257982514265"
+        "url": "https://shonenjumpplus.com/episode/9253191257982514988"
       }
     ],
     "slug": "ふつうの軽音部",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/1606533e61245f54a9ff295395c49adb9e42e840/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F14079602755590623793-6b0e956490656134a8991faaeb37c198%3F1795064883",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/def64cba2c79a6ebe6454a182f810cddf532aaf1/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F14079602755590623793-6b0e956490656134a8991faaeb37c198%3F1795591267",
     "title": "ふつうの軽音部",
     "updates": [
       "2026-08-23",
@@ -39556,7 +39607,8 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -42289,21 +42341,21 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ヤンマガWeb",
-        "siteUrl": "https://yanmaga.jp/",
-        "url": "https://yanmaga.jp/comics/%E3%81%BE%E3%81%8B%E3%81%AA%E3%81%84%E5%88%91%E4%BA%8B%E3%81%AE%E8%81%B4%E5%8F%96%E3%83%A1%E3%82%B7"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/12207421983615490124"
+      },
+      {
+        "name": "ヤンマガWeb",
+        "siteUrl": "https://yanmaga.jp/",
+        "url": "https://yanmaga.jp/comics/%E3%81%BE%E3%81%8B%E3%81%AA%E3%81%84%E5%88%91%E4%BA%8B%E3%81%AE%E8%81%B4%E5%8F%96%E3%83%A1%E3%82%B7"
       }
     ],
     "slug": "まかない刑事の聴取メシ",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/f047aa007aad41ab99dd6c97332b26a2f775bde2/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F12207421983615471827-804b383f5049ce0f8c1109fc2ca2f8c2%3F1788155948",
+    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/2400.jpg?auto=webp&width=400",
     "title": "まかない刑事の聴取メシ",
     "updates": [
       "2026-08-23",
@@ -42313,7 +42365,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -43425,12 +43478,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "サンデーうぇぶり",
         "siteUrl": "https://www.sunday-webry.com/",
-        "url": "https://www.sunday-webry.com/episode/12207421984548109235"
+        "url": "https://www.sunday-webry.com/episode/12207421984580925606"
       }
     ],
     "slug": "みずぽろ",
@@ -43446,7 +43499,8 @@
       "2026-10-25",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -44934,7 +44988,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガワン",
@@ -44943,7 +44997,7 @@
       }
     ],
     "slug": "モネ先生のカクシゴト!",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1784698911/webp/chapter/357223.webp?hash=0e4PnmfBVGX4jghe_lVlow&expires=1881792000",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1784698911/webp/chapter/357223.webp?hash=3OMulAZmIVP9oI40ercnAQ&expires=1882310400",
     "title": "モネ先生のカクシゴト！？",
     "updates": [
       "2026-09-20",
@@ -44955,7 +45009,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -48206,16 +48261,16 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "少年ジャンプ＋",
         "siteUrl": "https://shonenjumpplus.com/",
-        "url": "https://shonenjumpplus.com/episode/9253191257982514304"
+        "url": "https://shonenjumpplus.com/episode/9253191257982515028"
       }
     ],
     "slug": "ルノリータ",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/1b6678755d47b931acf80106e14cb510df3b90cb/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896629-007a7a5d933296e6e0661f66a89574e3%3F1795064883",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/c8b02087ac13389644cf6d53815a356769060fc8/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896629-007a7a5d933296e6e0661f66a89574e3%3F1795591267",
     "title": "ルノリータ",
     "updates": [
       "2026-08-23",
@@ -48230,7 +48285,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -48915,7 +48971,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -48930,7 +48986,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -48974,12 +49031,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03222/episode/437180"
+        "url": "https://pocket.shonenmagazine.com/title/03222/episode/437181"
       }
     ],
     "slug": "ワールドイズダンシング",
@@ -48999,7 +49056,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -49801,21 +49859,21 @@
   {
     "dayBits": 3,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-11-23",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03391/episode/446699"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/2551460909558669341"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/03391/episode/446701"
       }
     ],
     "slug": "愛してほしいのは俺じゃないのに!~blゲームの悪役令息に転生したのに嫌われなくて困ってます~",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/4f89ae614bd24e623d768dc07eb685fc2600fed7/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F2551460909546921400-78da37c61875654ae96954cf17920597%3F1757982873",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3391/title_grid_wide_20261007134924c8a61bda16e9c7ad0ee9ab73b2ca887b.png",
     "title": "愛してほしいのは俺じゃないのに！ 〜BLゲームの悪役令息に転生したのに嫌われなくて困ってます〜",
     "updates": [
       "2026-08-17",
@@ -49826,7 +49884,8 @@
       "2026-10-26",
       "2026-11-09",
       "2026-11-22",
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-29"
     ]
   },
   {
@@ -50633,7 +50692,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-13",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -50655,7 +50714,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -53435,21 +53495,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02515/episode/439013"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/4856001361380003756"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/02515/episode/440161"
       }
     ],
     "slug": "異世界メイドの三ツ星グルメ現代ごはん作ったら王宮で大バズリしました",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/ef41170052d441cef58a5d686ca218998912fc71/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F4856001361379973849-279194576d6d305e50843b99d8b1b2aa%3F1794210796",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2515/title_grid_wide_2024040810523512b69f6e58b37db5c9d15c5439eb4382.png",
     "title": "異世界メイドの三ツ星グルメ　現代ごはん作ったら王宮で大バズリしました",
     "updates": [
       "2026-08-23",
@@ -53459,7 +53519,8 @@
       "2026-11-01",
       "2026-11-15",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-11-29"
     ]
   },
   {
@@ -56829,16 +56890,16 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "少年ジャンプ＋",
         "siteUrl": "https://shonenjumpplus.com/",
-        "url": "https://shonenjumpplus.com/episode/9253191257737711439"
+        "url": "https://shonenjumpplus.com/episode/9253191257982514999"
       }
     ],
     "slug": "英雄機関",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/add293eb9910e7bdbfadf0d6f0c02926acdc8ae3/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567254826529090-977ee0cea9b68ad6501f8439b97c696f%3F1792104262",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/773b45ad930ca0e109c640ed40e7b4c7a1980266/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106567254826529090-977ee0cea9b68ad6501f8439b97c696f%3F1795591267",
     "title": "英雄機関",
     "updates": [
       "2026-08-30",
@@ -56848,7 +56909,8 @@
       "2026-10-18",
       "2026-10-25",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -57958,7 +58020,7 @@
   {
     "dayBits": 9,
     "firstSeen": "2026-08-26",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ガンガンONLINE",
@@ -57990,7 +58052,8 @@
       "2026-11-01",
       "2026-11-04",
       "2026-11-11",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -59723,21 +59786,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-10-20",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マンガUP!",
-        "siteUrl": "https://www.manga-up.com/",
-        "url": "https://www.manga-up.com/titles/1791"
-      },
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/2723/chapter/134522"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/1791"
       }
     ],
     "slug": "嫁いだ相手には、「永遠に愛する人」がいました",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2723/title_thumbnail_list_single/437228.webp?hash=ky0uq-7fOLWAatlAiYyBuw&expires=1796083200",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1793845809/title_small/1791.webp?hash=agaJ7FuwOvUsZhcoBHw3eQ&expires=2145884400",
     "title": "嫁いだ相手には、「永遠に愛する人」がいました",
     "updates": [
       "2026-10-20",
@@ -59747,7 +59810,8 @@
       "2026-11-10",
       "2026-11-15",
       "2026-11-22",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-11-29"
     ]
   },
   {
@@ -60084,28 +60148,29 @@
   {
     "dayBits": 3,
     "firstSeen": "2026-10-25",
-    "lastSeen": "2026-11-16",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2732/chapter/134900"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1793"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2732/chapter/134897"
       }
     ],
     "slug": "家族と移住した先で隠しキャラ拾いました",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1793846933/title_small/1793.webp?hash=QRqMh5XOwlGY5L67DNzBxg&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2732/title_thumbnail_list_single/438881.webp?hash=MDi5iqDmNTcej3o3S2wVlQ&expires=1796428800",
     "title": "家族と移住した先で隠しキャラ拾いました",
     "updates": [
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-16"
+      "2026-11-16",
+      "2026-11-29"
     ]
   },
   {
@@ -60613,12 +60678,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03287/episode/441506"
+        "url": "https://pocket.shonenmagazine.com/title/03287/episode/441507"
       }
     ],
     "slug": "花田少年史",
@@ -60638,7 +60703,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -63763,21 +63829,21 @@
   {
     "dayBits": 65,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2046/chapter/134477"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1466"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2046/chapter/134474"
       }
     ],
     "slug": "稀代の悪女、三度目の人生で【無才無能】を楽しむ",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1740552827/title_small/1466.webp?hash=UaJcD5KKE_ZCAK_aP-hT9A&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2046/title_thumbnail_list_single/440732.webp?hash=f2OnX9GDQeXmOOWalIzC4A&expires=1796428800",
     "title": "稀代の悪女、三度目の人生で【無才無能】を楽しむ",
     "updates": [
       "2026-08-30",
@@ -63791,7 +63857,8 @@
       "2026-11-01",
       "2026-11-14",
       "2026-11-15",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ]
   },
   {
@@ -65536,7 +65603,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ヤンチャンWeb",
@@ -65552,7 +65619,8 @@
       "2026-09-13",
       "2026-10-04",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -67355,7 +67423,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "COMIC FUZ",
@@ -67374,7 +67442,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -67579,12 +67648,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03064/episode/446109"
+        "url": "https://pocket.shonenmagazine.com/title/03064/episode/446352"
       }
     ],
     "slug": "君と桜の花束を",
@@ -67593,7 +67662,8 @@
     "updates": [
       "2026-11-01",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -71828,7 +71898,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "COMIC FUZ",
@@ -71843,7 +71913,8 @@
       "2026-08-23",
       "2026-08-30",
       "2026-09-06",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -72023,7 +72094,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガワン",
@@ -72032,7 +72103,7 @@
       }
     ],
     "slug": "紅葉と紅葉",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1783317805/webp/chapter/356710.webp?hash=KqHfHHWbVLElhWh5lKrrDA&expires=1881187200",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1783317805/webp/chapter/356710.webp?hash=ut81ZCX8dWSOXhwcX-0Rfg&expires=1882310400",
     "title": "紅葉と紅葉",
     "updates": [
       "2026-08-23",
@@ -72041,7 +72112,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -72924,12 +72996,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02992/episode/424125"
+        "url": "https://pocket.shonenmagazine.com/title/02992/episode/424126"
       }
     ],
     "slug": "黒博物館シリーズ",
@@ -72949,7 +73021,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -73651,21 +73724,21 @@
   {
     "dayBits": 17,
     "firstSeen": "2026-08-20",
-    "lastSeen": "2026-11-26",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マンガUP!",
-        "siteUrl": "https://www.manga-up.com/",
-        "url": "https://www.manga-up.com/titles/1588"
-      },
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/2307/chapter/133757"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/1588"
       }
     ],
     "slug": "婚約したら「君は何もしなくていい」と言われました殿下の溺愛はわかりにくい!",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2307/title_thumbnail_list_single/446144.webp?hash=zav_O0SiczHiKOOVjCHMUg&expires=1796256000",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1754274186/title_small/1588.webp?hash=QQUFLIPi8ScUc3n3wuaILw&expires=2145884400",
     "title": "婚約したら「君は何もしなくていい」と言われました　殿下の溺愛はわかりにくい！",
     "updates": [
       "2026-08-20",
@@ -73680,7 +73753,8 @@
       "2026-11-01",
       "2026-11-12",
       "2026-11-15",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-29"
     ]
   },
   {
@@ -75102,6 +75176,24 @@
     ]
   },
   {
+    "dayBits": 1,
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-11-29",
+    "sites": [
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/1657"
+      }
+    ],
+    "slug": "最強暗殺者のおっさん、世界を救ったら魔王殺しの悪役令嬢を押し付けられて辺境領主になりました",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1766397836/title_small/1657.webp?hash=LM_4Fq3jVrGZy3091XI9qA&expires=2145884400",
+    "title": "最強暗殺者のおっさん、世界を救ったら魔王殺しの悪役令嬢を押し付けられて辺境領主になりました",
+    "updates": [
+      "2026-11-29"
+    ]
+  },
+  {
     "dayBits": 21,
     "firstSeen": "2026-09-22",
     "lastSeen": "2026-11-22",
@@ -75880,21 +75972,21 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ヤンマガWeb",
-        "siteUrl": "https://yanmaga.jp/",
-        "url": "https://yanmaga.jp/comics/%E5%A6%BB%E3%81%A8%E5%83%95%E3%81%AE%E5%B0%8F%E8%A6%8F%E6%A8%A1%E3%81%AA%E8%82%B2%E5%85%90"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/12207421983947538282"
+      },
+      {
+        "name": "ヤンマガWeb",
+        "siteUrl": "https://yanmaga.jp/",
+        "url": "https://yanmaga.jp/comics/%E5%A6%BB%E3%81%A8%E5%83%95%E3%81%AE%E5%B0%8F%E8%A6%8F%E6%A8%A1%E3%81%AA%E8%82%B2%E5%85%90"
       }
     ],
     "slug": "妻と僕の小規模な育児",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/ec9130642ca42debbb8d7e8adeb11c7d88e925c5/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F10834108156644382755-5e0c1d6c392ea09e7ff11dc2a4dde9a5%3F1699239281",
+    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1139.jpg?auto=webp&width=400",
     "title": "妻と僕の小規模な育児",
     "updates": [
       "2026-08-23",
@@ -75906,7 +75998,8 @@
       "2026-10-18",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -78245,6 +78338,24 @@
     ]
   },
   {
+    "dayBits": 1,
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-11-29",
+    "sites": [
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2786/chapter/137585"
+      }
+    ],
+    "slug": "死神ですが守護ります!",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2786/web_list_asset_image/449168.webp?hash=fHQi7Gp6zmipYBmMq52y9w&expires=1796428800",
+    "title": "死神ですが守護ります！",
+    "updates": [
+      "2026-11-29"
+    ]
+  },
+  {
     "dayBits": 8,
     "firstSeen": "2026-08-26",
     "lastSeen": "2026-08-26",
@@ -78598,7 +78709,7 @@
   {
     "dayBits": 9,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "コミックDAYS",
@@ -78608,7 +78719,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02389/episode/441476"
+        "url": "https://pocket.shonenmagazine.com/title/02389/episode/442447"
       }
     ],
     "slug": "私がひとりで生きてくなんて",
@@ -78622,7 +78733,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -79698,12 +79810,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-10-25",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/00943/episode/437033"
+        "url": "https://pocket.shonenmagazine.com/title/00943/episode/438707"
       }
     ],
     "slug": "時間停止勇者―余命3日の設定じゃ世界を救うには短すぎる―",
@@ -79712,7 +79824,8 @@
     "updates": [
       "2026-08-30",
       "2026-09-27",
-      "2026-10-25"
+      "2026-10-25",
+      "2026-11-29"
     ]
   },
   {
@@ -79869,21 +79982,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02941/episode/421565"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/10044607041221031376"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/02941/episode/447220"
       }
     ],
     "slug": "自由気ままな精霊姫",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/e3705ef4938266f0ce62a84dfa5421e3fe828cbd/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F10044607041221003154-d5674d877c5d3642733e3e7f28c99e14%3F1792394871",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2941/title_grid_wide_202507091726086a351f5caef8145ef749aff74333be5f.png",
     "title": "自由気ままな精霊姫",
     "updates": [
       "2026-08-23",
@@ -79900,7 +80013,8 @@
       "2026-11-10",
       "2026-11-15",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-11-29"
     ]
   },
   {
@@ -83404,7 +83518,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-13",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -83426,7 +83540,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -84493,12 +84608,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02215/episode/380754"
+        "url": "https://pocket.shonenmagazine.com/title/02215/episode/380755"
       }
     ],
     "slug": "将太の寿司",
@@ -84518,7 +84633,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -85152,12 +85268,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03336/episode/442576"
+        "url": "https://pocket.shonenmagazine.com/title/03336/episode/442577"
       }
     ],
     "slug": "昭和のグラゼニ",
@@ -85176,7 +85292,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -85287,16 +85404,16 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/01999/episode/426976"
+        "url": "https://pocket.shonenmagazine.com/title/01999/episode/427196"
       }
     ],
     "slug": "焼いてるふたり",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/1999/title_grid_wide_2022120217561719a2bdc11a0055f4415e6729275c0ff7.png",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/1999/title_grid_wide_20261124101352114808a8a5db0399621760c68bfc048c.png",
     "title": "焼いてるふたり",
     "updates": [
       "2026-08-23",
@@ -85312,7 +85429,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -85476,21 +85594,21 @@
   {
     "dayBits": 33,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2607/chapter/134834"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1742"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2607/chapter/134831"
       }
     ],
     "slug": "上城くんのお望みのまま",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1782897521/title_small/1742.webp?hash=8BeWPZvYxDhzZG5rR468hA&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2607/title_thumbnail_list_single/426770.webp?hash=9WV2fJU7COHQfARim0_4dg&expires=1796428800",
     "title": "上城くんのお望みのまま",
     "updates": [
       "2026-08-23",
@@ -85511,7 +85629,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-22",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-29"
     ]
   },
   {
@@ -86515,12 +86634,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03268/episode/446108"
+        "url": "https://pocket.shonenmagazine.com/title/03268/episode/446767"
       }
     ],
     "slug": "新宿解消録テンチョウみいちゃんと山田さん外伝",
@@ -86537,7 +86656,8 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -88763,7 +88883,7 @@
   {
     "dayBits": 65,
     "firstSeen": "2026-08-22",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ガンガンONLINE",
@@ -88795,7 +88915,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -89044,22 +89165,23 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-11-01",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2744/chapter/135665"
+        "url": "https://www.ganganonline.com/title/2744/chapter/135662"
       }
     ],
     "slug": "睡魔ちゃんは寝かしつけたい",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2744/title_thumbnail_list_single/440762.webp?hash=2w3L8tpuRRBIPjQV7PuPEg&expires=1795910400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2744/title_thumbnail_list_single/440762.webp?hash=mR_mZ-ZgYKBX8zAczxE5sw&expires=1796428800",
     "title": "睡魔ちゃんは寝かしつけたい",
     "updates": [
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -89113,7 +89235,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -89129,7 +89251,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -90702,21 +90825,21 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2693/chapter/133067"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1786"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2693/chapter/135554"
       }
     ],
     "slug": "聖剣ちゃんはこじらせている",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1792045549/title_small/1786.webp?hash=-rMEVUIzC8OTWHfkaBBB3A&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2693/title_thumbnail_list_single/432740.webp?hash=I0Ei62K6qWc01Nr1DSv5aw&expires=1796428800",
     "title": "聖剣ちゃんはこじらせている",
     "updates": [
       "2026-09-20",
@@ -90728,7 +90851,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -93682,18 +93806,18 @@
     ]
   },
   {
-    "dayBits": 32,
+    "dayBits": 33,
     "firstSeen": "2026-09-04",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03331/episode/447404"
+        "url": "https://pocket.shonenmagazine.com/title/03331/episode/443468"
       }
     ],
     "slug": "疎まれ宮女は龍王に愛される",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3331/title_grid_wide_202607241218438812412884d9dbc34854f76365ecd227.png",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3331/title_grid_wide_20261125112045fe75122d1b62dbdb092e8a2792f30aa6.png",
     "title": "疎まれ宮女は龍王に愛される",
     "updates": [
       "2026-09-04",
@@ -93707,7 +93831,8 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-29"
     ]
   },
   {
@@ -93938,7 +94063,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -93960,7 +94085,8 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -94154,12 +94280,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02792/episode/413051"
+        "url": "https://pocket.shonenmagazine.com/title/02792/episode/413052"
       }
     ],
     "slug": "蒼き神話マルス",
@@ -94179,7 +94305,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -94223,12 +94350,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/01843/episode/352006"
+        "url": "https://pocket.shonenmagazine.com/title/01843/episode/352007"
       }
     ],
     "slug": "蒼天航路",
@@ -94248,7 +94375,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -97219,12 +97347,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03154/episode/432785"
+        "url": "https://pocket.shonenmagazine.com/title/03154/episode/432786"
       }
     ],
     "slug": "超・学校法人スタア學園",
@@ -97244,7 +97372,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -97824,13 +97953,8 @@
   {
     "dayBits": 35,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/01773/episode/444313"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
@@ -97840,10 +97964,15 @@
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
         "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/01773/episode/444841"
       }
     ],
     "slug": "追放された転生重騎士はゲーム知識で無双する",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1414.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/1773/title_grid_wide_202609181107321fd7d2303e89edbd6c2883258d0a5e88.png",
     "title": "追放された転生重騎士はゲーム知識で無双する",
     "updates": [
       "2026-08-21",
@@ -97875,7 +98004,8 @@
       "2026-11-20",
       "2026-11-22",
       "2026-11-23",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-29"
     ]
   },
   {
@@ -99618,12 +99748,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-10-25",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/00380/episode/434404"
+        "url": "https://pocket.shonenmagazine.com/title/00380/episode/437018"
       }
     ],
     "slug": "転生したらスライムだった件",
@@ -99632,7 +99762,8 @@
     "updates": [
       "2026-08-30",
       "2026-09-27",
-      "2026-10-25"
+      "2026-10-25",
+      "2026-11-29"
     ]
   },
   {
@@ -99658,12 +99789,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-10-25",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/01775/episode/434431"
+        "url": "https://pocket.shonenmagazine.com/title/01775/episode/437037"
       }
     ],
     "slug": "転生したらスライムだった件クレイマンrevenge",
@@ -99672,7 +99803,8 @@
     "updates": [
       "2026-08-30",
       "2026-09-27",
-      "2026-10-25"
+      "2026-10-25",
+      "2026-11-29"
     ]
   },
   {
@@ -101482,7 +101614,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-13",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "コミックライド",
@@ -101499,7 +101631,8 @@
       "2026-10-04",
       "2026-10-11",
       "2026-10-25",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -102380,21 +102513,21 @@
   {
     "dayBits": 65,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2526/chapter/132860"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1702"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2526/chapter/134222"
       }
     ],
     "slug": "藤堂さんと仁愛ちゃん",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1776150453/title_small/1702.webp?hash=1Ei1nXQIq28XZtBrzImj9g&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2526/title_thumbnail_list_single/441860.webp?hash=VlThgZTjKzvY5i5GeMx4-w&expires=1796428800",
     "title": "藤堂さんと仁愛ちゃん",
     "updates": [
       "2026-08-30",
@@ -102408,7 +102541,8 @@
       "2026-11-01",
       "2026-11-14",
       "2026-11-15",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ]
   },
   {
@@ -102918,21 +103052,21 @@
   {
     "dayBits": 17,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-26",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2346/chapter/132845"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1225"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2346/chapter/134252"
       }
     ],
     "slug": "童貞勇者は仲良くシたい",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1703467366/title_small/1225.webp?hash=t6QqCC93bj7vNyBJIjsmWA&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2346/title_thumbnail_list_single/414915.webp?hash=MGAapxyBj9oeacVD4wPuXQ&expires=1796428800",
     "title": "童貞勇者は仲良くシたい",
     "updates": [
       "2026-08-23",
@@ -102956,7 +103090,8 @@
       "2026-11-15",
       "2026-11-19",
       "2026-11-22",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-29"
     ]
   },
   {
@@ -104342,12 +104477,12 @@
   {
     "dayBits": 127,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "少年ジャンプ＋",
         "siteUrl": "https://shonenjumpplus.com/",
-        "url": "https://shonenjumpplus.com/episode/9253191257982514955"
+        "url": "https://shonenjumpplus.com/episode/9253191257982515060"
       }
     ],
     "slug": "猫田びより",
@@ -104457,7 +104592,8 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ]
   },
   {
@@ -104851,12 +104987,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03212/episode/435186"
+        "url": "https://pocket.shonenmagazine.com/title/03212/episode/435187"
       }
     ],
     "slug": "波打際のむろみさん",
@@ -104876,7 +105012,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -104977,7 +105114,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガワン",
@@ -104986,7 +105123,7 @@
       }
     ],
     "slug": "破滅を控えた悪役令嬢が無理してヒロインを演じた結果~怠惰な余生が憧れなのに、第二王子の溺愛ルートに困",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1760411570/webp/chapter/316765.webp?hash=uRtvh0aEeV0uxjZ_M38YKw&expires=1881792000",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1760411570/webp/chapter/316765.webp?hash=NR-W83qbOzQEP_p7vM2mgg&expires=1882310400",
     "title": "破滅を控えた悪役令嬢が無理してヒロインを演じた結果～怠惰な余生が憧れなのに、第二王子の溺愛ルートに困惑中～",
     "updates": [
       "2026-08-30",
@@ -104998,7 +105135,8 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -105397,7 +105535,7 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-09-08",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ガンガンONLINE",
@@ -105420,7 +105558,8 @@
       "2026-10-06",
       "2026-10-11",
       "2026-11-10",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -106706,12 +106845,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/00289/episode/446034"
+        "url": "https://pocket.shonenmagazine.com/title/00289/episode/446284"
       }
     ],
     "slug": "彼女、お借りします",
@@ -106730,7 +106869,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -107658,7 +107798,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "COMIC FUZ",
@@ -107676,7 +107816,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -107705,12 +107846,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "サンデーうぇぶり",
         "siteUrl": "https://www.sunday-webry.com/",
-        "url": "https://www.sunday-webry.com/episode/12207421984548112153"
+        "url": "https://www.sunday-webry.com/episode/12207421984580926982"
       }
     ],
     "slug": "百瀬アキラの初恋破綻中。",
@@ -107729,7 +107870,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -108584,21 +108726,21 @@
   {
     "dayBits": 65,
     "firstSeen": "2026-08-22",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マンガUP!",
-        "siteUrl": "https://www.manga-up.com/",
-        "url": "https://www.manga-up.com/titles/480"
-      },
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/481/chapter/113685"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/480"
       }
     ],
     "slug": "不徳のギルド",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/481/title_thumbnail_list_single/434756.webp?hash=1Wrd29SxPtWgPJ3_QkLfjQ&expires=1796428800",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1565942044/title_small/480.webp?hash=oKK3YxdKsBCtl6iJJVC6JA&expires=2145884400",
     "title": "不徳のギルド",
     "updates": [
       "2026-08-22",
@@ -108620,7 +108762,8 @@
       "2026-11-14",
       "2026-11-15",
       "2026-11-21",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ]
   },
   {
@@ -109001,7 +109144,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -109017,7 +109160,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -109104,6 +109248,24 @@
       "2026-10-25",
       "2026-11-01",
       "2026-11-08"
+    ]
+  },
+  {
+    "dayBits": 1,
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-11-29",
+    "sites": [
+      {
+        "name": "少年ジャンプ＋",
+        "siteUrl": "https://shonenjumpplus.com/",
+        "url": "https://shonenjumpplus.com/episode/9253191258174208955"
+      }
+    ],
+    "slug": "武器にしなよ水野っち!2026年10月期ブロンズルーキー賞",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/e359cc2ff3da7a669f29897567129eb83848edda/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191258174106948-9b8f845ccef80c3865e4eb183fc291a7%3F1795582720",
+    "title": "武器にしなよ水野っち！/2026年10月期ブロンズルーキー賞",
+    "updates": [
+      "2026-11-29"
     ]
   },
   {
@@ -109257,7 +109419,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガワン",
@@ -109266,14 +109428,15 @@
       }
     ],
     "slug": "風の槍",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1722017811/webp/ranking_thumbnail/2002.webp?hash=JLrmEdlNQNjlLzdCSW-kFQ&expires=1881187200",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1722017811/webp/ranking_thumbnail/2002.webp?hash=uFFdqCBdWQrnv0AkFtI9dg&expires=1882310400",
     "title": "風の槍",
     "updates": [
       "2026-08-23",
       "2026-09-06",
       "2026-10-04",
       "2026-10-18",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -109333,7 +109496,7 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "コミックDAYS",
@@ -109343,7 +109506,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03182/episode/441893"
+        "url": "https://pocket.shonenmagazine.com/title/03182/episode/442449"
       }
     ],
     "slug": "復讐が足りない",
@@ -109359,7 +109522,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -110290,12 +110454,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02174/episode/446105"
+        "url": "https://pocket.shonenmagazine.com/title/02174/episode/446763"
       }
     ],
     "slug": "辺境の薬師、都でsランク冒険者となる~英雄村の少年がチート薬で無自覚無双~",
@@ -110310,7 +110474,8 @@
       "2026-10-18",
       "2026-10-25",
       "2026-11-08",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -110567,21 +110732,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2076/chapter/132320"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1538"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2076/chapter/133883"
       }
     ],
     "slug": "捕食者系魔法少女",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1746151977/title_small/1538.webp?hash=X6d9UAZRR5mD3tuJajZRPA&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2076/title_thumbnail_list_single/441368.webp?hash=I8kXvqEmWkatg9YRt4icow&expires=1796428800",
     "title": "捕食者系魔法少女",
     "updates": [
       "2026-08-30",
@@ -110600,7 +110765,8 @@
       "2026-11-08",
       "2026-11-15",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-11-29"
     ]
   },
   {
@@ -112086,12 +112252,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "少年ジャンプ＋",
         "siteUrl": "https://shonenjumpplus.com/",
-        "url": "https://shonenjumpplus.com/episode/9253191257737711571"
+        "url": "https://shonenjumpplus.com/episode/9253191257982515014"
       }
     ],
     "slug": "僕の武器は攻撃力1の針しかない",
@@ -112104,7 +112270,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -112510,23 +112677,29 @@
     ]
   },
   {
-    "dayBits": 8,
+    "dayBits": 9,
     "firstSeen": "2026-11-11",
-    "lastSeen": "2026-11-25",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/2750/chapter/136151"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/1802"
       }
     ],
     "slug": "本当の娘が帰ってきたので養女の私は消えることにしました",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2750/title_thumbnail_list_single/448964.webp?hash=ZChHwicK0nKQYgKR-un9Yg&expires=1796169600",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1794550138/title_small/1802.webp?hash=aguMhQGTJ3H7me5Wb9EvUA&expires=2145884400",
     "title": "本当の娘が帰ってきたので養女の私は消えることにしました",
     "updates": [
       "2026-11-11",
       "2026-11-18",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-29"
     ]
   },
   {
@@ -113593,8 +113766,26 @@
   },
   {
     "dayBits": 1,
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-11-29",
+    "sites": [
+      {
+        "name": "マンガワン",
+        "siteUrl": "https://manga-one.com/",
+        "url": "https://manga-one.com/title/28660"
+      }
+    ],
+    "slug": "魔女は禁忌をひた隠す",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1792139398/webp/chapter/360856.webp?hash=imzevNmuiQRic4MGQxGWyA&expires=1882310400",
+    "title": "魔女は禁忌をひた隠す",
+    "updates": [
+      "2026-11-29"
+    ]
+  },
+  {
+    "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "COMIC FUZ",
@@ -113612,7 +113803,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -114300,12 +114492,12 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-10-25",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03382/episode/445405"
+        "url": "https://pocket.shonenmagazine.com/title/03382/episode/445406"
       }
     ],
     "slug": "魔法騎士レイアース2",
@@ -114316,7 +114508,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -115264,7 +115457,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "竹コミ！",
@@ -115282,7 +115475,8 @@
       "2026-10-11",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -116370,12 +116564,12 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02643/episode/404776"
+        "url": "https://pocket.shonenmagazine.com/title/02643/episode/404777"
       }
     ],
     "slug": "名門!第三野球部",
@@ -116396,7 +116590,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -117527,7 +117722,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-27",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -117542,7 +117737,8 @@
       "2026-09-27",
       "2026-10-25",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -117586,21 +117782,21 @@
   {
     "dayBits": 65,
     "firstSeen": "2026-09-27",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/2705/chapter/134975"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/1784"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/2705/chapter/134972"
       }
     ],
     "slug": "訳あり公爵令嬢の逃亡計画~腹黒竜騎士殿下の執着愛が重すぎて逃げられる気がしません~",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1792045066/title_small/1784.webp?hash=6duqL-3SID3XcFLCFpp6-A&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2705/title_thumbnail_list_single/441866.webp?hash=-Prth0PfSNnPRMBYLlc0oQ&expires=1796428800",
     "title": "訳あり公爵令嬢の逃亡計画～腹黒竜騎士殿下の執着愛が重すぎて逃げられる気がしません～",
     "updates": [
       "2026-09-27",
@@ -117616,7 +117812,8 @@
       "2026-11-14",
       "2026-11-21",
       "2026-11-22",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ]
   },
   {
@@ -118069,7 +118266,7 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ガンガンONLINE",
@@ -118101,7 +118298,8 @@
       "2026-11-08",
       "2026-11-10",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -118900,21 +119098,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マンガUP!",
-        "siteUrl": "https://www.manga-up.com/",
-        "url": "https://www.manga-up.com/titles/1758"
-      },
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/2669/chapter/132950"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/1758"
       }
     ],
     "slug": "幼なじみの王子様がかまってくる",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2669/title_thumbnail_list_single/438560.webp?hash=Atm-rBYxuQS1Bt8iPanrHQ&expires=1796083200",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1787190661/title_small/1758.webp?hash=xOnUKO88rVs0o6dySN9pgw&expires=2145884400",
     "title": "幼なじみの王子様がかまってくる",
     "updates": [
       "2026-08-18",
@@ -118939,7 +119137,8 @@
       "2026-11-15",
       "2026-11-17",
       "2026-11-22",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-11-29"
     ]
   },
   {
@@ -119399,7 +119598,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -119415,7 +119614,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
@@ -119568,7 +119768,7 @@
   {
     "dayBits": 33,
     "firstSeen": "2026-08-28",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ガンガンONLINE",
@@ -119607,7 +119807,8 @@
       "2026-11-13",
       "2026-11-15",
       "2026-11-20",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -120249,21 +120450,21 @@
   {
     "dayBits": 9,
     "firstSeen": "2026-08-30",
-    "lastSeen": "2026-11-18",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "ガンガンONLINE",
-        "siteUrl": "https://www.ganganonline.com/",
-        "url": "https://www.ganganonline.com/title/38/chapter/132329"
-      },
       {
         "name": "マンガUP!",
         "siteUrl": "https://www.manga-up.com/",
         "url": "https://www.manga-up.com/titles/489"
+      },
+      {
+        "name": "ガンガンONLINE",
+        "siteUrl": "https://www.ganganonline.com/",
+        "url": "https://www.ganganonline.com/title/38/chapter/133898"
       }
     ],
     "slug": "裏世界ピクニック",
-    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1567651082/title_small/489.webp?hash=DJGrv_CxiELdbGBcEEADtg&expires=2145884400",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/38/title_thumbnail_list_single/445388.webp?hash=XyrmqwAdThgu6xh2Vmr2zg&expires=1796428800",
     "title": "裏世界ピクニック",
     "updates": [
       "2026-08-30",
@@ -120276,7 +120477,8 @@
       "2026-10-18",
       "2026-10-21",
       "2026-11-04",
-      "2026-11-18"
+      "2026-11-18",
+      "2026-11-29"
     ]
   },
   {
@@ -120535,21 +120737,21 @@
   {
     "dayBits": 9,
     "firstSeen": "2026-08-19",
-    "lastSeen": "2026-11-25",
+    "lastSeen": "2026-11-29",
     "sites": [
-      {
-        "name": "マンガUP!",
-        "siteUrl": "https://www.manga-up.com/",
-        "url": "https://www.manga-up.com/titles/1730"
-      },
       {
         "name": "ガンガンONLINE",
         "siteUrl": "https://www.ganganonline.com/",
         "url": "https://www.ganganonline.com/title/2586/chapter/131765"
+      },
+      {
+        "name": "マンガUP!",
+        "siteUrl": "https://www.manga-up.com/",
+        "url": "https://www.manga-up.com/titles/1730"
       }
     ],
     "slug": "流され令嬢に贈る負け犬王子からの本気のラブソング",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2586/title_thumbnail_list_single/440726.webp?hash=tE7Ahp4UZ9DW-391AR8Fwg&expires=1796169600",
+    "thumbnailUrl": "https://ja-img.manga-up.com/secure/1781762709/title_small/1730.webp?hash=mi-vPLnNhvJbTDN56013cQ&expires=2145884400",
     "title": "流され令嬢に贈る負け犬王子からの本気のラブソング",
     "updates": [
       "2026-08-19",
@@ -120564,7 +120766,8 @@
       "2026-11-01",
       "2026-11-11",
       "2026-11-15",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-29"
     ]
   },
   {
@@ -123726,7 +123929,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -123751,7 +123954,8 @@
       "2026-11-01",
       "2026-11-08",
       "2026-11-15",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-29"
     ]
   },
   {
@@ -123820,7 +124024,7 @@
   {
     "dayBits": 1,
     "firstSeen": "2026-09-20",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-11-29",
     "sites": [
       {
         "name": "マンガUP!",
@@ -123836,7 +124040,8 @@
       "2026-10-04",
       "2026-10-18",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-11-29"
     ]
   },
   {
