@@ -3989,30 +3989,31 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-27",
-    "lastSeen": "2026-10-27",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_000490_S/episodes/KC_0004900003900011_E"
+        "url": "https://comic-walker.com/detail/KC_000490_S/episodes/KC_0004900003900021_E"
       }
     ],
     "slug": "fategrandorder-epicofremnant-亜種特異点ex深海電脳楽土se.ra.ph",
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/000490/resized/8287e170-f536-4fdf-bde3-dacf5ae6e920.jpg",
     "title": "Fate/Grand Order -Epic of Remnant- 亜種特異点EX 深海電脳楽土 SE.RA.PH",
     "updates": [
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-01"
     ]
   },
   {
-    "dayBits": 26,
+    "dayBits": 30,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_002205_S/episodes/KC_0022050003100011_E"
+        "url": "https://comic-walker.com/detail/KC_002205_S/episodes/KC_0022050003100021_E"
       }
     ],
     "slug": "fategrandorder-epicofremnant-亜種特異点i悪性隔絶魔境新宿新宿幻霊事件",
@@ -4021,7 +4022,8 @@
     "updates": [
       "2026-08-31",
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
@@ -6318,6 +6320,24 @@
   },
   {
     "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_021636_S/episodes/KC_0216360000200011_E"
+      }
+    ],
+    "slug": "sdガンダムジージェネレーションエターナル4コマ",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021636/resized/05efe60a-620a-4bb6-a6fb-6c320c626850.jpg",
+    "title": "ＳＤガンダム ジージェネレーション エターナル 4コマ",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 4,
     "firstSeen": "2026-09-15",
     "lastSeen": "2026-11-24",
     "sites": [
@@ -6342,32 +6362,33 @@
   {
     "dayBits": 36,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-10-30",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/13933686331757842019"
+        "url": "https://magcomi.com/episode/13933686331757842022"
       }
     ],
     "slug": "silverdiamond",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/13933686331757842019-a6c70456d46a39b7949feae1c0d08399?1793327844",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/13933686331757842022-f077be7f337c89c1eb11d32240c21c16?1796093271",
     "title": "SILVER DIAMOND",
     "updates": [
       "2026-09-01",
       "2026-09-29",
-      "2026-10-30"
+      "2026-10-30",
+      "2026-12-01"
     ]
   },
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984516805708"
+        "url": "https://tonarinoyj.jp/episode/12207421984579928130"
       }
     ],
     "slug": "six-推しと私のディスタンス-",
@@ -6379,7 +6400,8 @@
       "2026-09-29",
       "2026-10-13",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -8395,20 +8417,21 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-03",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984440039190"
+        "url": "https://comic-action.com/episode/12207421984503290941"
       }
     ],
     "slug": "あけみのbl手帖",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039190-30c2900fafaaa027adc779878d273856?1794459789",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984503290941-63d56fd3c525c2ae22dc96fdcae67de4?1795582645",
     "title": "あけみのBL手帖",
     "updates": [
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -8962,21 +8985,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225794"
+        "url": "https://magcomi.com/episode/12207421984467700275"
       }
     ],
     "slug": "あなたとわたしの死に戻り",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225794-aedf7404c2c2f4eeed1e6f20d0b1d8db?1793614375",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700275-b17d3fce26953c897de18ba3da4b8588?1796032898",
     "title": "あなたとわたしの死に戻り",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -9830,14 +9854,14 @@
     ]
   },
   {
-    "dayBits": 26,
+    "dayBits": 30,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_002553_S/episodes/KC_0025530012500011_E"
+        "url": "https://comic-walker.com/detail/KC_002553_S/episodes/KC_0025530012600011_E"
       }
     ],
     "slug": "アラサーolハマーン様",
@@ -9846,7 +9870,8 @@
     "updates": [
       "2026-08-31",
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
@@ -9923,19 +9948,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-03",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
-        "url": "https://gaugau.futabanet.jp/list/work/Mxz7vSLhAN4tV2wM18pkNa956/episodes/45"
+        "url": "https://gaugau.futabanet.jp/list/work/Mxz7vSLhAN4tV2wM18pkNa956/episodes/47"
       }
     ],
     "slug": "アラサー魔術師のゆる~いハーレムライフ~ブラック社畜が異世界で自由気ままに有給消化~",
     "thumbnailUrl": "https://gaugau.futabanet.jp/images/books/adjusted/8c658467-fca7-4a13-9eba-335d68239f9c.jpg",
     "title": "アラサー魔術師のゆる～いハーレムライフ～ブラック社畜が異世界で自由気ままに有給消化～",
     "updates": [
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -12908,21 +12934,21 @@
   {
     "dayBits": 36,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "webアクション",
-        "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984440039163"
-      },
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
         "url": "https://gaugau.futabanet.jp/list/work/HQNfFVb6n3XDCsMgjQk450Ec8/episodes/113"
+      },
+      {
+        "name": "webアクション",
+        "siteUrl": "https://comic-action.com/",
+        "url": "https://comic-action.com/episode/12207421984503290925"
       }
     ],
     "slug": "エイジング-80歳以上の若者が暮らす島-",
-    "thumbnailUrl": "https://gaugau.futabanet.jp/images/books/adjusted/c98adf7e-e70c-47bb-9aa2-7ff7d5d66552.jpg",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984503290925-dbeb7110d5367080a2a8238fef4b69c7?1795582619",
     "title": "エイジング-80歳以上の若者が暮らす島-",
     "updates": [
       "2026-08-18",
@@ -12939,7 +12965,8 @@
       "2026-11-13",
       "2026-11-17",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-01"
     ]
   },
   {
@@ -13403,7 +13430,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "竹コミ！",
@@ -13419,7 +13446,8 @@
       "2026-10-13",
       "2026-10-20",
       "2026-11-10",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -14000,6 +14028,24 @@
       "2026-11-09",
       "2026-11-11",
       "2026-11-23"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "マグコミ",
+        "siteUrl": "https://magcomi.com/",
+        "url": "https://magcomi.com/episode/12207421984540938594"
+      }
+    ],
+    "slug": "おえどかしばな",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984540938594-cf2998b0965a899ceb3bb8a9429c07d1?1795171366",
+    "title": "おえどかしばな",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -14663,12 +14709,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_019938_S/episodes/KC_0199380000500021_E"
+        "url": "https://comic-walker.com/detail/KC_019938_S/episodes/KC_0199380000600011_E"
       }
     ],
     "slug": "オタくんにだけ優しすぎるアヤメさん",
@@ -14680,7 +14726,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -14853,7 +14900,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックブースト",
@@ -14866,7 +14913,8 @@
     "title": "おっさんのリメイク冒険日記 ～オートキャンプから始まる異世界満喫ライフ～",
     "updates": [
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -15129,14 +15177,14 @@
     ]
   },
   {
-    "dayBits": 64,
+    "dayBits": 68,
     "firstSeen": "2026-08-22",
-    "lastSeen": "2026-10-31",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006095_S/episodes/KC_0060950002700011_E"
+        "url": "https://comic-walker.com/detail/KC_006095_S/episodes/KC_0060950002800011_E"
       }
     ],
     "slug": "オトナを知りたい女友達",
@@ -15147,7 +15195,8 @@
       "2026-09-05",
       "2026-10-03",
       "2026-10-17",
-      "2026-10-31"
+      "2026-10-31",
+      "2026-12-01"
     ]
   },
   {
@@ -15308,6 +15357,24 @@
     "title": "おはよう、おやすみ、また明日。",
     "updates": [
       "2026-08-31"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_007219_S/episodes/KC_0072190002500011_E"
+      }
+    ],
+    "slug": "おひとり様のナナイさん",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/007219/resized/422852bd-9534-407a-9dea-57d3969fc6e4.jpg",
+    "title": "おひとり様のナナイさん",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -15521,7 +15588,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-10-06",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "竹コミ！",
@@ -15535,7 +15602,8 @@
     "updates": [
       "2026-09-01",
       "2026-09-08",
-      "2026-10-06"
+      "2026-10-06",
+      "2026-12-01"
     ]
   },
   {
@@ -15764,12 +15832,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-10-06",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
-        "url": "https://gaugau.futabanet.jp/list/work/Q1KTfOxXENZWtGgjOjljrofAd/episodes/108"
+        "url": "https://gaugau.futabanet.jp/list/work/Q1KTfOxXENZWtGgjOjljrofAd/episodes/112"
       }
     ],
     "slug": "お求めいただいた暴君陛下の悪女です",
@@ -15777,7 +15845,8 @@
     "title": "お求めいただいた暴君陛下の悪女です",
     "updates": [
       "2026-09-29",
-      "2026-10-06"
+      "2026-10-06",
+      "2026-12-01"
     ]
   },
   {
@@ -17167,6 +17236,24 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "がうがうモンスター",
+        "siteUrl": "https://gaugau.futabanet.jp/",
+        "url": "https://gaugau.futabanet.jp/list/work/luhlOQeJdD6IWr5Alp4LhKLrZ/episodes/81"
+      }
+    ],
+    "slug": "かたわれ令嬢が男装する理由",
+    "thumbnailUrl": "https://gaugau.futabanet.jp/images/books/adjusted/b952bce0-efa5-43ac-884e-3de8fcd36a9a.jpg",
+    "title": "かたわれ令嬢が男装する理由",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 16,
     "firstSeen": "2026-08-20",
     "lastSeen": "2026-08-27",
@@ -18082,12 +18169,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-15",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
-        "url": "https://gaugau.futabanet.jp/list/work/gnemilhJnQVb4hjcCPoFi4XSC/episodes/75"
+        "url": "https://gaugau.futabanet.jp/list/work/gnemilhJnQVb4hjcCPoFi4XSC/episodes/77"
       }
     ],
     "slug": "カワセミさんの釣りごはん",
@@ -18096,7 +18183,8 @@
     "updates": [
       "2026-09-15",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -18356,6 +18444,24 @@
       "2026-10-16",
       "2026-11-06",
       "2026-11-20"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_021633_S/episodes/KC_0216330000200011_E"
+      }
+    ],
+    "slug": "きどーせんしがんだむseedお悩み解決!シンインパルス",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021633/resized/a15b1ba9-1ae3-40fb-b854-5af7818cd570.jpg",
+    "title": "きどーせんしがんだむSEED お悩み解決！シン＆インパルス",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -19885,21 +19991,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984467700252"
+        "url": "https://magcomi.com/episode/12207421984304225789"
       }
     ],
     "slug": "クラガリ隙路譚",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700252-6ffb866d750d79c7dfcb1aea72db55d2?1793617278",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225789-18e93cdfd824c49c8e1b1ae9622cb1f3?1796041049",
     "title": "クラガリ隙路譚",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -20666,12 +20773,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_005141_S/episodes/KC_0051410008900041_E"
+        "url": "https://comic-walker.com/detail/KC_005141_S/episodes/KC_0051410009000011_E"
       }
     ],
     "slug": "ゲームオブファミリア-家族戦記-",
@@ -20687,7 +20794,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -21313,12 +21421,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984516805728"
+        "url": "https://tonarinoyj.jp/episode/12207421984579928123"
       }
     ],
     "slug": "ゴールデンエッグ",
@@ -21331,7 +21439,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -21918,12 +22027,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006615_S/episodes/KC_0066150001600031_E"
+        "url": "https://comic-walker.com/detail/KC_006615_S/episodes/KC_0066150001700011_E"
       }
     ],
     "slug": "こちら、終末停滞委員会。",
@@ -21935,7 +22044,8 @@
       "2026-09-29",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -22088,19 +22198,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックガルド",
         "siteUrl": "https://comic-gardo.com/",
-        "url": "https://comic-gardo.com/episode/12207421984504240346"
+        "url": "https://comic-gardo.com/episode/12207421984576399822"
       }
     ],
     "slug": "この異世界にアイドルという概念を!",
-    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984504240346-e4e8eb7302570fa5862e0d24d35b79c6?1794553520",
+    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984576399822-27c522139caa8f040bf276ef7378c4a4?1795686634",
     "title": "この異世界にアイドルという概念を！",
     "updates": [
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -23690,7 +23801,7 @@
       }
     ],
     "slug": "ザコ姫さまは生きのびたい!~処刑の危機は、姫プレイで乗り切ります~",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/1390/title_thumbnail_list_single/383927.webp?hash=eQLNzDDDmpTmcmuI8XTs7g&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/1390/title_thumbnail_list_single/383927.webp?hash=JyQwJQXbPAJRzNVMnUsnWQ&expires=1796688000",
     "title": "ザコ姫さまは生きのびたい! ～処刑の危機は、姫プレイで乗り切ります～",
     "updates": [
       "2026-09-01",
@@ -24487,12 +24598,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "ゼノンプラス",
         "siteUrl": "https://comic-zenon.com/",
-        "url": "https://comic-zenon.com/episode/12207421984513124935"
+        "url": "https://comic-zenon.com/episode/12207421984318179963"
       }
     ],
     "slug": "さるまね",
@@ -24505,7 +24616,8 @@
       "2026-09-29",
       "2026-10-13",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -24603,12 +24715,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/316190246926614300"
+        "url": "https://comic-days.com/episode/316190247005006213"
       }
     ],
     "slug": "サンダー3",
@@ -24623,7 +24735,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -24943,6 +25056,24 @@
       "2026-09-11",
       "2026-10-09",
       "2026-11-13"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "ゼノンプラス",
+        "siteUrl": "https://comic-zenon.com/",
+        "url": "https://comic-zenon.com/episode/12207421984576569377"
+      }
+    ],
+    "slug": "じっくりコトコト",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/2a618c03d701696f2a600df24d487a2e54ca2d0e/enlarge=0;height=504;no_unsharpmask=1;quality=90;version=1;width=504/https%3A%2F%2Fcdn-img.comic-zenon.com%2Fpublic%2Fseries-thumbnail%2F12207421984576315461-3a9246fd4bdc5caf845df752f6ae476d%3F1795690831",
+    "title": "じっくりコトコト",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -26018,12 +26149,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-20",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_020018_S/episodes/KC_0200180000400031_E"
+        "url": "https://comic-walker.com/detail/KC_020018_S/episodes/KC_0200180000500011_E"
       }
     ],
     "slug": "スイッチを押すとき",
@@ -26033,7 +26164,8 @@
       "2026-10-20",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -26652,12 +26784,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_000924_S/episodes/KC_0009240007000011_E"
+        "url": "https://comic-walker.com/detail/KC_000924_S/episodes/KC_0009240007100011_E"
       }
     ],
     "slug": "ストラテジックラバーズ",
@@ -26666,7 +26798,8 @@
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -28324,13 +28457,31 @@
   },
   {
     "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "ゼノンプラス",
+        "siteUrl": "https://comic-zenon.com/",
+        "url": "https://comic-zenon.com/episode/12207421984576569442"
+      }
+    ],
+    "slug": "それだけで",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/7dcde05b1fab88edd6cc5e3ea8e143746a272cec/enlarge=0;height=504;no_unsharpmask=1;quality=90;version=1;width=504/https%3A%2F%2Fcdn-img.comic-zenon.com%2Fpublic%2Fseries-thumbnail%2F12207421984576315484-3dbcc74c5c460ee304718fbd0234fdbe%3F1795690740",
+    "title": "それだけで",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "くらげバンチ",
         "siteUrl": "https://kuragebunch.com/",
-        "url": "https://kuragebunch.com/episode/12207421984378809729"
+        "url": "https://kuragebunch.com/episode/12207421984444036432"
       }
     ],
     "slug": "それでも、親を愛する子供たち",
@@ -28343,7 +28494,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -28484,7 +28636,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミプレ",
@@ -28504,7 +28656,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -28745,7 +28898,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミプレ",
@@ -28769,7 +28922,8 @@
       "2026-10-20",
       "2026-10-27",
       "2026-11-10",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -28793,19 +28947,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-10-06",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984308701996"
+        "url": "https://comic-action.com/episode/12207421984566842143"
       }
     ],
     "slug": "たいへん欲できました",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984308701996-10e41bb037708c970571cf621aed0140?1790824680",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984566842143-e3abe2fcbcd55882276c8c0e85720ff6?1795582887",
     "title": "たいへん欲できました",
     "updates": [
-      "2026-10-06"
+      "2026-10-06",
+      "2026-12-01"
     ]
   },
   {
@@ -30500,7 +30655,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-20",
-    "lastSeen": "2026-10-20",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックブースト",
@@ -30512,7 +30667,8 @@
     "thumbnailUrl": "https://cdn.comic-boost.com/contents/thum/S0143_kv_sp.jpg",
     "title": "チートで家庭菜園～多分私が精霊姫だけど、他に名乗り出た者がいるので、家庭菜園しちゃいます～",
     "updates": [
-      "2026-10-20"
+      "2026-10-20",
+      "2026-12-01"
     ]
   },
   {
@@ -31531,7 +31687,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックブースト",
@@ -31544,7 +31700,8 @@
     "title": "ツンリゼ～ツンデレ悪役令嬢リーゼロッテと実況の遠藤くんと解説の小林さん～",
     "updates": [
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -33009,7 +33166,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-15",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミプレ",
@@ -33025,7 +33182,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -35216,12 +35374,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_000231_S/episodes/KC_0002310027800011_E"
+        "url": "https://comic-walker.com/detail/KC_000231_S/episodes/KC_0002310027900011_E"
       }
     ],
     "slug": "ねこに転生したおじさん",
@@ -35241,7 +35399,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -35557,12 +35716,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008598_S/episodes/KC_0085980000900011_E"
+        "url": "https://comic-walker.com/detail/KC_008598_S/episodes/KC_0085980001000011_E"
       }
     ],
     "slug": "ノアの渡航券",
@@ -35574,7 +35733,8 @@
       "2026-09-22",
       "2026-10-06",
       "2026-10-27",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -35963,21 +36123,21 @@
   {
     "dayBits": 12,
     "firstSeen": "2026-08-26",
-    "lastSeen": "2026-11-25",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "コミックDAYS",
-        "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/316190247044328269"
-      },
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
         "url": "https://pocket.shonenmagazine.com/title/01990/episode/438690"
+      },
+      {
+        "name": "コミックDAYS",
+        "siteUrl": "https://comic-days.com/",
+        "url": "https://comic-days.com/episode/316190247127301820"
       }
     ],
     "slug": "バーサス",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/1990/title_grid_wide_20221104192017f959b245acf96cdf42817df8ce04045c.png",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/ec20a1083d79729ba0563670ac26bb554ab3cec3/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F316190246951632739-fd60de6b60941920bc6a3e1f52414d40%3F1793066429",
     "title": "バーサス",
     "updates": [
       "2026-08-26",
@@ -35986,7 +36146,8 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-01"
     ]
   },
   {
@@ -36220,12 +36381,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/3269754496617244150"
+        "url": "https://comic-days.com/episode/3269754496617244163"
       }
     ],
     "slug": "ハイスぺ弁護士との同居生活は最低で最高です。",
@@ -36233,7 +36394,8 @@
     "title": "ハイスぺ弁護士との同居生活は最低で最高です。",
     "updates": [
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -36742,14 +36904,14 @@
     ]
   },
   {
-    "dayBits": 26,
+    "dayBits": 30,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_000621_S/episodes/KC_0006210021200011_E"
+        "url": "https://comic-walker.com/detail/KC_000621_S/episodes/KC_0006210021300011_E"
       }
     ],
     "slug": "はじめてのギャル",
@@ -36758,7 +36920,8 @@
     "updates": [
       "2026-08-31",
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
@@ -37092,22 +37255,23 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-15",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックガルド",
         "siteUrl": "https://comic-gardo.com/",
-        "url": "https://comic-gardo.com/episode/12207421984444106165"
+        "url": "https://comic-gardo.com/episode/12207421984576399752"
       }
     ],
     "slug": "ハズレ枠の【状態異常スキル】で最強になった俺がすべてを蹂躙するまで",
-    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984444106165-6e3d2f70c2ad4d114c12a8e824472326?1793248785",
+    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984576399752-ee19662452398a1ab425d4667a526052?1795768308",
     "title": "ハズレ枠の【状態異常スキル】で最強になった俺がすべてを蹂躙するまで",
     "updates": [
       "2026-09-15",
       "2026-09-29",
       "2026-10-20",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -37176,12 +37340,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-20",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_021438_S/episodes/KC_0214380000300011_E"
+        "url": "https://comic-walker.com/detail/KC_021438_S/episodes/KC_0214380000300021_E"
       }
     ],
     "slug": "ハッパーズディライトガールズ",
@@ -37191,7 +37355,8 @@
       "2026-10-20",
       "2026-10-27",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -37437,12 +37602,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_001385_S/episodes/KC_0013850006300021_E"
+        "url": "https://comic-walker.com/detail/KC_001385_S/episodes/KC_0013850006400011_E"
       }
     ],
     "slug": "ハニートラップ・シェアハウス",
@@ -37454,7 +37619,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -39606,12 +39772,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/2550912965592648892"
+        "url": "https://comic-days.com/episode/2550912965592648896"
       }
     ],
     "slug": "フェルマーの料理",
@@ -39625,7 +39791,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -39736,6 +39903,24 @@
       "2026-10-30",
       "2026-11-13",
       "2026-11-27"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_021734_S/episodes/KC_0217340000200011_E"
+      }
+    ],
+    "slug": "ふたりの距離の測りかた",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021734/resized/970e8b87-2690-4457-8055-06ecc04273d6.jpg",
+    "title": "ふたりの距離の測りかた",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -40191,12 +40376,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008463_S/episodes/KC_0084630001200021_E"
+        "url": "https://comic-walker.com/detail/KC_008463_S/episodes/KC_0084630001300011_E"
       }
     ],
     "slug": "プラス的異世界の過ごし方",
@@ -40209,7 +40394,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -40786,12 +40972,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006707_S/episodes/KC_0067070008000011_E"
+        "url": "https://comic-walker.com/detail/KC_006707_S/episodes/KC_0067070008100011_E"
       }
     ],
     "slug": "フルメタル・パニック!σ",
@@ -40812,7 +40998,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -41497,12 +41684,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006080_S/episodes/KC_0060800002200021_E"
+        "url": "https://comic-walker.com/detail/KC_006080_S/episodes/KC_0060800002200031_E"
       }
     ],
     "slug": "ほうかごがかり",
@@ -41513,7 +41700,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -41855,12 +42043,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008768_S/episodes/KC_0087680003200011_E"
+        "url": "https://comic-walker.com/detail/KC_008768_S/episodes/KC_0087680003300011_E"
       }
     ],
     "slug": "ぼくは今日も猫のふり",
@@ -41881,7 +42069,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -42098,21 +42287,21 @@
   {
     "dayBits": 68,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-21",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "webアクション",
-        "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984440039136"
-      },
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
         "url": "https://gaugau.futabanet.jp/list/work/BqEB8F3lcshBdXnN4dLtXaQ83/episodes/61"
+      },
+      {
+        "name": "webアクション",
+        "siteUrl": "https://comic-action.com/",
+        "url": "https://comic-action.com/episode/12207421984503290904"
       }
     ],
     "slug": "ホストと社畜",
-    "thumbnailUrl": "https://gaugau.futabanet.jp/images/books/adjusted/24296a91-db22-4a59-97a4-1e4f882a9a93.jpg",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984503290904-52a4b624f03c811da8839ce49872cc01?1795582974",
     "title": "ホストと社畜",
     "updates": [
       "2026-08-18",
@@ -42125,7 +42314,8 @@
       "2026-11-03",
       "2026-11-07",
       "2026-11-17",
-      "2026-11-21"
+      "2026-11-21",
+      "2026-12-01"
     ]
   },
   {
@@ -43310,16 +43500,16 @@
   {
     "dayBits": 36,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-13",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/3270296674393838936"
+        "url": "https://magcomi.com/episode/3270296674393838942"
       }
     ],
     "slug": "まもって守護月天!",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/3270296674393838936-5de1ac0cf1b10c7b0800a853fb93064b?1794539255",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/3270296674393838942-b270b52bf1eb698f6a93c1c6ab442e54?1796093229",
     "title": "まもって守護月天！",
     "updates": [
       "2026-09-01",
@@ -43327,7 +43517,8 @@
       "2026-09-29",
       "2026-10-09",
       "2026-10-30",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-12-01"
     ]
   },
   {
@@ -44011,7 +44202,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミプレ",
@@ -44026,7 +44217,8 @@
       "2026-09-01",
       "2026-09-08",
       "2026-09-29",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -45241,20 +45433,21 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984289821734"
+        "url": "https://magcomi.com/episode/12207421984289821738"
       }
     ],
     "slug": "モテ要素の多い婚約者に天使の鉄拳thecomic",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984289821734-24a0e5b95d60ed5d205826ac6f7a4845?1790325133",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984289821738-70864b5dd2e83b64619cea8effb6a18c?1790325152",
     "title": "モテ要素の多い婚約者に天使の鉄拳 THE COMIC",
     "updates": [
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -45639,7 +45832,7 @@
       }
     ],
     "slug": "モンスターがあふれる世界になったので、好きに生きたいと思います",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/73/title_thumbnail_list_single/433277.webp?hash=fmsdv0wsPZXfN30gCMpaGQ&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/73/title_thumbnail_list_single/433277.webp?hash=KLSje3LaRUkNxMG-oCJoaA&expires=1796688000",
     "title": "モンスターがあふれる世界になったので、好きに生きたいと思います",
     "updates": [
       "2026-08-18",
@@ -48279,12 +48472,12 @@
   {
     "dayBits": 21,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-01",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_005531_S/episodes/KC_0055310002900011_E"
+        "url": "https://comic-walker.com/detail/KC_005531_S/episodes/KC_0055310003000011_E"
       }
     ],
     "slug": "リリィズコンプレックス",
@@ -48293,7 +48486,8 @@
     "updates": [
       "2026-09-01",
       "2026-10-01",
-      "2026-11-01"
+      "2026-11-01",
+      "2026-12-01"
     ]
   },
   {
@@ -50628,12 +50822,12 @@
   {
     "dayBits": 12,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008679_S/episodes/KC_0086790000900021_E"
+        "url": "https://comic-walker.com/detail/KC_008679_S/episodes/KC_0086790001000011_E"
       }
     ],
     "slug": "悪女ランキング",
@@ -50645,7 +50839,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -50782,16 +50977,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984503290963"
+        "url": "https://comic-action.com/episode/12207421984539827771"
       }
     ],
     "slug": "悪魔と俺と",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984503290963-df65457e94cedc410e0cad8f843f5dda?1794981587",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984539827771-dfbb349ed5ebfb564038a25f3d660490?1795593496",
     "title": "悪魔と俺と",
     "updates": [
       "2026-08-25",
@@ -50804,7 +50999,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -51289,12 +51485,12 @@
   {
     "dayBits": 36,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-10-06",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006766_S/episodes/KC_0067660002500011_E"
+        "url": "https://comic-walker.com/detail/KC_006766_S/episodes/KC_0067660002600011_E"
       }
     ],
     "slug": "悪役令嬢のショコラティエは推しの攻略に有効でした",
@@ -51305,7 +51501,8 @@
       "2026-09-01",
       "2026-09-04",
       "2026-09-15",
-      "2026-10-06"
+      "2026-10-06",
+      "2026-12-01"
     ]
   },
   {
@@ -52079,7 +52276,7 @@
       }
     ],
     "slug": "闇堕ち勇者の背信配信~追放され、隠しボス部屋に放り込まれた結果、ボスと探索者狩り配信を始める~@co",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1722405132/webp/ranking_thumbnail/3020.webp?hash=mrY0DIgWOClWk0AevKr_Vw&expires=1882483200",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1722405132/webp/ranking_thumbnail/3020.webp?hash=CSf6dXJWvnOaB_U3feDvIg&expires=1882569600",
     "title": "闇堕ち勇者の背信配信~追放され、隠しボス部屋に放り込まれた結果、ボスと探索者狩り配信を始める~@comic",
     "updates": [
       "2026-08-18",
@@ -52745,12 +52942,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-08",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_007146_S/episodes/KC_0071460001400011_E"
+        "url": "https://comic-walker.com/detail/KC_007146_S/episodes/KC_0071460001500011_E"
       }
     ],
     "slug": "異世界サイハテ温泉紀行",
@@ -52759,7 +52956,8 @@
     "updates": [
       "2026-09-08",
       "2026-11-10",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -53077,12 +53275,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-22",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
-        "url": "https://gaugau.futabanet.jp/list/work/5dce973e77656110b1020000/episodes/249"
+        "url": "https://gaugau.futabanet.jp/list/work/5dce973e77656110b1020000/episodes/250"
       }
     ],
     "slug": "異世界でもふもふなでなでするためにがんばってます。",
@@ -53093,7 +53291,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -53391,27 +53590,28 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225772"
+        "url": "https://magcomi.com/episode/12207421984467700232"
       }
     ],
     "slug": "異世界に来たけど、生活魔法しか使えませんthecomic",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225772-0b6c1e8a9f01a80158dfdd672cb79ea5?1793614337",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700232-675d18ae2510ddbb21ba213ca8cb6dac?1796034103",
     "title": "異世界に来たけど、生活魔法しか使えません THE COMIC",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
     "dayBits": 4,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-10-27",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックブースト",
@@ -53424,7 +53624,8 @@
     "title": "異世界に来たみたいだけど如何すれば良いのだろう～社畜SEのマイペース冒険記～",
     "updates": [
       "2026-09-29",
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-01"
     ]
   },
   {
@@ -53771,18 +53972,18 @@
     "lastSeen": "2026-12-01",
     "sites": [
       {
-        "name": "コミックDAYS",
-        "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/12207421983593272337"
-      },
-      {
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
         "url": "https://yanmaga.jp/comics/%E7%95%B0%E4%B8%96%E7%95%8C%E3%83%9E%E3%83%B3%E3%83%81%E3%82%AD%E3%83%B3"
+      },
+      {
+        "name": "コミックDAYS",
+        "siteUrl": "https://comic-days.com/",
+        "url": "https://comic-days.com/episode/12207421983593272340"
       }
     ],
     "slug": "異世界マンチキン",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1542.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/b2b7c9e6c50f4cdbca2577a4ac13a7435b6d6123/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F10834108156681562534-00917501d0d17f76453138c5cbde64ff%3F1782891061",
     "title": "異世界マンチキン",
     "updates": [
       "2026-09-01",
@@ -53818,21 +54019,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-29",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "コミックDAYS",
-        "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/4856001361380003756"
-      },
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
         "url": "https://pocket.shonenmagazine.com/title/02515/episode/440161"
+      },
+      {
+        "name": "コミックDAYS",
+        "siteUrl": "https://comic-days.com/",
+        "url": "https://comic-days.com/episode/4856001361380005984"
       }
     ],
     "slug": "異世界メイドの三ツ星グルメ現代ごはん作ったら王宮で大バズリしました",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2515/title_grid_wide_2024040810523512b69f6e58b37db5c9d15c5439eb4382.png",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/ef41170052d441cef58a5d686ca218998912fc71/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F4856001361379973849-279194576d6d305e50843b99d8b1b2aa%3F1794210796",
     "title": "異世界メイドの三ツ星グルメ　現代ごはん作ったら王宮で大バズリしました",
     "updates": [
       "2026-08-23",
@@ -53843,7 +54044,8 @@
       "2026-11-15",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-01"
     ]
   },
   {
@@ -54768,6 +54970,24 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_006509_S/episodes/KC_0065090001300011_E"
+      }
+    ],
+    "slug": "異世界転生したけど、七合目モブだったので普通に生きる。",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/006509/resized/2a38dc62-3ec7-4bcc-b668-3a8bd8ad677e.jpg",
+    "title": "異世界転生したけど、七合目モブだったので普通に生きる。",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 2,
     "firstSeen": "2026-08-17",
     "lastSeen": "2026-11-16",
@@ -55529,14 +55749,14 @@
     ]
   },
   {
-    "dayBits": 26,
+    "dayBits": 30,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_002741_S/episodes/KC_0027410006600011_E"
+        "url": "https://comic-walker.com/detail/KC_002741_S/episodes/KC_0027410006700011_E"
       }
     ],
     "slug": "一式さんは恋を知りたい。",
@@ -55545,7 +55765,8 @@
     "updates": [
       "2026-08-31",
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
@@ -56666,14 +56887,14 @@
     ]
   },
   {
-    "dayBits": 16,
+    "dayBits": 20,
     "firstSeen": "2026-09-03",
-    "lastSeen": "2026-10-15",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008766_S/episodes/KC_0087660000600011_E"
+        "url": "https://comic-walker.com/detail/KC_008766_S/episodes/KC_0087660000800011_E"
       }
     ],
     "slug": "雨森潤奈は湿度が高い",
@@ -56681,7 +56902,8 @@
     "title": "雨森潤奈は湿度が高い",
     "updates": [
       "2026-09-03",
-      "2026-10-15"
+      "2026-10-15",
+      "2026-12-01"
     ]
   },
   {
@@ -57312,23 +57534,24 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984454510612"
+        "url": "https://tonarinoyj.jp/episode/12207421984570878731"
       }
     ],
     "slug": "英雄少女と呪われの銀姫",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/b623a37dfdf15be534f867f65fa354a6a6a2bea0/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Freplaced-thumbnail-series-thumbnail-all%2F12207421984459648309-be4f61287eb71b4092971921a46c83cb%3F1793458244",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/8fc24c6fadbd432719a1a3931bada77e4bf9b40d/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Fseries-thumbnail%2F2551460910044574466-c96a26c2aa8ac699a0f8a1c8e9f6cf3a%3F1796030915",
     "title": "英雄少女と呪われの銀姫",
     "updates": [
       "2026-08-18",
       "2026-09-01",
       "2026-09-15",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -58520,12 +58743,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "くらげバンチ",
         "siteUrl": "https://kuragebunch.com/",
-        "url": "https://kuragebunch.com/episode/12207421983837485900"
+        "url": "https://kuragebunch.com/episode/12207421984476739379"
       }
     ],
     "slug": "臆病公爵と人見知り令嬢の婚約",
@@ -58533,7 +58756,8 @@
     "title": "臆病公爵と人見知り令嬢の婚約",
     "updates": [
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -58926,16 +59150,16 @@
   {
     "dayBits": 22,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984475669011"
+        "url": "https://tonarinoyj.jp/episode/12207421984582856136"
       }
     ],
     "slug": "俺だけ不遇スキルの異世界召喚叛逆記~最弱スキル【吸収】が全てを飲み込むまで~",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/a526c0267ed4aaa21be3439e54950d74b63f462d/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Fseries-thumbnail%2F316112896809499003-e569ebb3e18d5d44749501f156c7beaf%3F1785741020",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/1bd14f52d6b292190413b4f45632a91a22904cbd/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Freplaced-thumbnail-series-thumbnail-all%2F12207421984597643774-4644bde1b01ef845faaf7a240308b420%3F1796092923",
     "title": "俺だけ不遇スキルの異世界召喚叛逆記～最弱スキル【吸収】が全てを飲み込むまで～",
     "updates": [
       "2026-08-18",
@@ -58950,7 +59174,8 @@
       "2026-10-20",
       "2026-10-27",
       "2026-11-03",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -59032,21 +59257,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984308702011"
+        "url": "https://comic-action.com/episode/12207421984440039200"
       }
     ],
     "slug": "俺ではない炎上",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984308702011-dba7696cedae48a8396381a46833010f?1793152435",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039200-45d00419bb9443f65e748d4edfeabef2?1795582915",
     "title": "俺ではない炎上",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -59218,12 +59444,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "くらげバンチ",
         "siteUrl": "https://kuragebunch.com/",
-        "url": "https://kuragebunch.com/episode/12207421984345621055"
+        "url": "https://kuragebunch.com/episode/12207421984411501278"
       }
     ],
     "slug": "俺のワクチンだけがゾンビ化した世界を救える",
@@ -59235,7 +59461,8 @@
       "2026-09-22",
       "2026-10-13",
       "2026-10-27",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -60142,7 +60369,7 @@
       }
     ],
     "slug": "嫁いだ相手には、「永遠に愛する人」がいました",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2723/title_thumbnail_list_single/437228.webp?hash=1UQargSJ8bHMxZ1IfYrFZA&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2723/title_thumbnail_list_single/437228.webp?hash=6A01XGTIJP5cNMcuoe07qA&expires=1796688000",
     "title": "嫁いだ相手には、「永遠に愛する人」がいました",
     "updates": [
       "2026-10-20",
@@ -60200,7 +60427,7 @@
       }
     ],
     "slug": "嫁をダンジョンで殺したい",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1790588640/webp/chapter/359935.webp?hash=gy2GhhHJvwtPECaDCch7TQ&expires=1882483200",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1790588640/webp/chapter/359935.webp?hash=Xf83p2W95dZoZADPEgYo5A&expires=1882569600",
     "title": "嫁をダンジョンで殺したい",
     "updates": [
       "2026-11-03",
@@ -60444,21 +60671,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984467700178"
+        "url": "https://magcomi.com/episode/12207421984594547470"
       }
     ],
     "slug": "家政婦のクマさん",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700178-d5a82f916abfc4c4cb7d744ea81d15a9?1793621941",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984594547470-79ea23be11f72824584616d22cc20f18?1796032883",
     "title": "家政婦のクマさん",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -60560,6 +60788,24 @@
     "updates": [
       "2026-08-25",
       "2026-09-08"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "となりのヤングジャンプ",
+        "siteUrl": "https://tonarinoyj.jp/",
+        "url": "https://tonarinoyj.jp/episode/12207421984544056538"
+      }
+    ],
+    "slug": "家庭教師ならどり~むまで",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/1804b0fd8b282dcc0802604c636876ce9f133332/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Fseries-thumbnail%2F12207421984544055935-9f4b5bc4d4c5572c1182a4f68ba3b75e%3F1795775758",
+    "title": "家庭教師ならどり～むまで",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -61115,6 +61361,24 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "webアクション",
+        "siteUrl": "https://comic-action.com/",
+        "url": "https://comic-action.com/episode/12207421984566842178"
+      }
+    ],
+    "slug": "過眠のデシ",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984566842178-b80ab108686dc9d509376cdd091044cd?1795584525",
+    "title": "過眠のデシ",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 64,
     "firstSeen": "2026-09-12",
     "lastSeen": "2026-11-14",
@@ -61518,12 +61782,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_020406_S/episodes/KC_0204060000400041_E"
+        "url": "https://comic-walker.com/detail/KC_020406_S/episodes/KC_0204060000500011_E"
       }
     ],
     "slug": "壊崩のベレンガリア~不本意なあだ名で呼ばれていましたが死に戻ったので自由に生きます~",
@@ -61537,7 +61801,8 @@
       "2026-10-27",
       "2026-11-03",
       "2026-11-10",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -61611,19 +61876,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-09-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006249_S/episodes/KC_0062490001100011_E"
+        "url": "https://comic-walker.com/detail/KC_006249_S/episodes/KC_0062490001200011_E"
       }
     ],
     "slug": "怪異、はじめました。",
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/006249/resized/a1c909af-3a94-4552-88bb-e68440f4916f.jpg",
     "title": "怪異、はじめました。",
     "updates": [
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-01"
     ]
   },
   {
@@ -63713,6 +63979,24 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_021634_S/episodes/KC_0216340000200011_E"
+      }
+    ],
+    "slug": "機動新世紀ガンダムxflash",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021634/resized/42093ab4-d135-4154-9cb9-178a9b8aa152.jpg",
+    "title": "機動新世紀ガンダムX FLASH",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 16,
     "firstSeen": "2026-08-20",
     "lastSeen": "2026-11-12",
@@ -63733,45 +64017,65 @@
     ]
   },
   {
-    "dayBits": 8,
+    "dayBits": 12,
     "firstSeen": "2026-09-30",
-    "lastSeen": "2026-09-30",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_001429_S/episodes/KC_0014290011500011_E"
+        "url": "https://comic-walker.com/detail/KC_001429_S/episodes/KC_0014290011600011_E"
       }
     ],
     "slug": "機動戦士zガンダムdefine",
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/001429/resized/0050665b-a2fb-45b0-afa5-773a0b235e14.jpg",
     "title": "機動戦士Zガンダム Define",
     "updates": [
-      "2026-09-30"
+      "2026-09-30",
+      "2026-12-01"
     ]
   },
   {
-    "dayBits": 16,
-    "firstSeen": "2026-10-29",
-    "lastSeen": "2026-10-29",
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_002636_S/episodes/KC_0026360004500011_E"
+        "url": "https://comic-walker.com/detail/KC_021632_S/episodes/KC_0216320000200011_E"
+      }
+    ],
+    "slug": "機動戦士ガンダムexvs.ガールズonエクストリーム",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021632/resized/49346216-3944-4256-9e95-0f5a3c6af15a.jpg",
+    "title": "機動戦士ガンダム EXVS. ガールズonエクストリーム",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 20,
+    "firstSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_002636_S/episodes/KC_0026360004600011_E"
       }
     ],
     "slug": "機動戦士ガンダムピューリッツァーーアムロ・レイは極光の彼方へー",
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/002636/resized/cf16a611-e727-4b5d-a8bf-f0d64e846bcf.jpg",
     "title": "機動戦士ガンダム ピューリッツァー ーアムロ・レイは極光の彼方へー",
     "updates": [
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミプレ",
@@ -63786,18 +64090,19 @@
       "2026-09-01",
       "2026-09-08",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
-    "dayBits": 24,
+    "dayBits": 28,
     "firstSeen": "2026-09-30",
-    "lastSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006156_S/episodes/KC_0061560002600011_E"
+        "url": "https://comic-walker.com/detail/KC_006156_S/episodes/KC_0061560002700011_E"
       }
     ],
     "slug": "機動戦士ガンダムポケットの中の戦争",
@@ -63805,7 +64110,8 @@
     "title": "機動戦士ガンダム　ポケットの中の戦争",
     "updates": [
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
@@ -63827,6 +64133,24 @@
       "2026-09-16",
       "2026-10-10",
       "2026-10-17"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_021635_S/episodes/KC_0216350000200011_E"
+      }
+    ],
+    "slug": "機動戦士ガンダム紫煙はミノフスキーの影響を受けない",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021635/resized/8046a9f5-1eb2-45b8-bd18-cff4193e8f08.jpg",
+    "title": "機動戦士ガンダム 紫煙はミノフスキーの影響を受けない",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -63870,6 +64194,60 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_002492_S/episodes/KC_0024920000100011_E"
+      }
+    ],
+    "slug": "機動戦士ガンダム閃光のハサウェイ",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/002492/resized/5e934fbe-8607-4a7f-bf10-96ea1a21ab28.jpg",
+    "title": "機動戦士ガンダム 閃光のハサウェイ",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_006402_S/episodes/KC_0064020003000011_E"
+      }
+    ],
+    "slug": "機動戦士ガンダムf90クラスター",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/006402/resized/54c46d74-07e1-43e5-9bbb-b1da5a78f027.jpg",
+    "title": "機動戦士ガンダムF90クラスター",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_006403_S/episodes/KC_0064030001800011_E"
+      }
+    ],
+    "slug": "機動戦士ガンダムf91エターナルウインド",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/006403/resized/9f1dfcef-9cdf-4938-bd07-f1e37d6b06d7.jpg",
+    "title": "機動戦士ガンダムF91 エターナルウインド",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 64,
     "firstSeen": "2026-08-22",
     "lastSeen": "2026-11-28",
@@ -63902,14 +64280,32 @@
     ]
   },
   {
-    "dayBits": 51,
-    "firstSeen": "2026-10-01",
-    "lastSeen": "2026-11-16",
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006775_S/episodes/KC_0067750001000021_E"
+        "url": "https://comic-walker.com/detail/KC_006404_S/episodes/KC_0064040000200011_E"
+      }
+    ],
+    "slug": "機動戦士ガンダムseedfreedomastray",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/006404/resized/7a38e8f1-9063-4145-bec0-0d917030c0b0.jpg",
+    "title": "機動戦士ガンダムSEED FREEDOM ASTRAY",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 55,
+    "firstSeen": "2026-10-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_006775_S/episodes/KC_0067750001100011_E"
       }
     ],
     "slug": "機動戦士ガンダムエイト",
@@ -63919,18 +64315,19 @@
       "2026-10-01",
       "2026-10-16",
       "2026-11-01",
-      "2026-11-16"
+      "2026-11-16",
+      "2026-12-01"
     ]
   },
   {
-    "dayBits": 26,
+    "dayBits": 30,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_001099_S/episodes/KC_0010990063400011_E"
+        "url": "https://comic-walker.com/detail/KC_001099_S/episodes/KC_0010990063500011_E"
       }
     ],
     "slug": "機動戦士ガンダムさん",
@@ -63939,18 +64336,37 @@
     "updates": [
       "2026-08-31",
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
-    "dayBits": 24,
-    "firstSeen": "2026-09-30",
-    "lastSeen": "2026-10-29",
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_002207_S/episodes/KC_0022070008100011_E"
+        "url": "https://comic-walker.com/detail/KC_006405_S/episodes/KC_0064050002400011_E"
+      }
+    ],
+    "slug": "機動戦士クロスボーン・ガンダムゼーロイバー",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/006405/resized/efe37566-81e3-45e8-8a1d-628394150c2e.jpg",
+    "title": "機動戦士クロスボーン・ガンダム ゼーロイバー",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 28,
+    "firstSeen": "2026-09-30",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_002207_S/episodes/KC_0022070008100031_E"
       }
     ],
     "slug": "機動戦士ムーンガンダム",
@@ -63958,7 +64374,8 @@
     "title": "機動戦士ムーンガンダム",
     "updates": [
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
@@ -66141,21 +66558,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225758"
+        "url": "https://magcomi.com/episode/12207421984467700202"
       }
     ],
     "slug": "享年82歳の異世界転生!~ハズレ属性でも、スキルだけで無双します~",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225758-8cd00c013914aa452f94058deaf3efe3?1793615666",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700202-b10ec143ecb2229c8967669879f828a2?1796032665",
     "title": "享年82歳の異世界転生!?〜ハズレ属性でも、スキルだけで無双します〜",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -66563,12 +66981,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-22",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
-        "url": "https://gaugau.futabanet.jp/list/work/62c794c27765610f03000000/episodes/93"
+        "url": "https://gaugau.futabanet.jp/list/work/62c794c27765610f03000000/episodes/94"
       }
     ],
     "slug": "狂戦士なモブ、無自覚に本編を破壊する",
@@ -66578,7 +66996,8 @@
       "2026-09-22",
       "2026-10-13",
       "2026-10-20",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -67276,7 +67695,7 @@
       }
     ],
     "slug": "金装のヴェルメイユ~崖っぷち魔術師は最強の厄災と魔法世界を突き進む~",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/1471/title_thumbnail_list_single/417675.webp?hash=7EB8CmbCOuFFGoXhikTN2w&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/1471/title_thumbnail_list_single/417675.webp?hash=FA9Fc93YeO5pJlBDYu461g&expires=1796688000",
     "title": "金装のヴェルメイユ ～崖っぷち魔術師は最強の厄災と魔法世界を突き進む～",
     "updates": [
       "2026-09-29",
@@ -67638,12 +68057,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_001391_S/episodes/KC_0013910004900041_E"
+        "url": "https://comic-walker.com/detail/KC_001391_S/episodes/KC_0013910005000011_E"
       }
     ],
     "slug": "空っぽ聖女として捨てられたはずが、嫁ぎ先の皇帝陛下に溺愛されています",
@@ -67660,7 +68079,8 @@
       "2026-10-20",
       "2026-10-27",
       "2026-11-03",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -68097,19 +68517,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-03",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_007112_S/episodes/KC_0071120000800011_E"
+        "url": "https://comic-walker.com/detail/KC_007112_S/episodes/KC_0071120000800021_E"
       }
     ],
     "slug": "君と僕のインモラルリピート",
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/007112/resized/6d79ed1c-d8e2-477a-b29b-94f67e7dd750.jpg",
     "title": "君と僕のインモラルリピート",
     "updates": [
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -68800,21 +69221,21 @@
   {
     "dayBits": 36,
     "firstSeen": "2026-08-28",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "コミックDAYS",
-        "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/2550912965721539335"
-      },
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
         "url": "https://pocket.shonenmagazine.com/title/03076/episode/437285"
+      },
+      {
+        "name": "コミックDAYS",
+        "siteUrl": "https://comic-days.com/",
+        "url": "https://comic-days.com/episode/2550912965721540234"
       }
     ],
     "slug": "契約婚した相手が鬼宰相でしたが、この度宰相室専任補佐官に任命された地味文官(変装中)は私です。",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3076/title_grid_wide_2025120211551681c8c3284299e15f5f6cddc53b47a00e.png",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/7e068a7bc8ad21b0e0694b440a16a82b53341e97/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F2550912965721526933-b6ed055af9cf8a90626b6715636252d1%3F1794210000",
     "title": "契約婚した相手が鬼宰相でしたが、この度宰相室専任補佐官に任命された地味文官（変装中）は私です。",
     "updates": [
       "2026-08-28",
@@ -68831,7 +69252,8 @@
       "2026-11-17",
       "2026-11-20",
       "2026-11-24",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-01"
     ]
   },
   {
@@ -69623,12 +70045,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/2550912964768533362"
+        "url": "https://comic-days.com/episode/2550912964768534582"
       }
     ],
     "slug": "嫌われ者の令嬢は、私が愛しましょう。~いまさら溺愛してきても、もう遅いです!~",
@@ -69636,7 +70058,8 @@
     "title": "嫌われ者の令嬢は、私が愛しましょう。～いまさら溺愛してきても、もう遅いです！～",
     "updates": [
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -69694,7 +70117,7 @@
       }
     ],
     "slug": "犬田さん",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2256/title_thumbnail_list_single/418002.webp?hash=SyMK1WYdgXHstXuV4suHaw&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2256/title_thumbnail_list_single/418002.webp?hash=hOgjtlnDaJJ2Pg7BmF7cSg&expires=1796688000",
     "title": "犬田さん",
     "updates": [
       "2026-08-18",
@@ -70422,22 +70845,23 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-15",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックガルド",
         "siteUrl": "https://comic-gardo.com/",
-        "url": "https://comic-gardo.com/episode/12207421984504240309"
+        "url": "https://comic-gardo.com/episode/12207421984576399776"
       }
     ],
     "slug": "現代ダンジョンライフの続きは異世界オープンワールドで!",
-    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984504240309-4454d133972055a5ab1f7aae31943374?1794447232",
+    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984576399776-449d760404b5be31ab86eb892bb8cf5c?1795686436",
     "title": "現代ダンジョンライフの続きは異世界オープンワールドで！",
     "updates": [
       "2026-09-15",
       "2026-10-13",
       "2026-10-27",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -70662,22 +71086,23 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-22",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックガルド",
         "siteUrl": "https://comic-gardo.com/",
-        "url": "https://comic-gardo.com/episode/12207421984483962828"
+        "url": "https://comic-gardo.com/episode/12207421984576399796"
       }
     ],
     "slug": "古代魔法〈アンティカマギア〉はあまりにも",
-    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984483962828-2bc28fe195265889d02b7c6a97bfb791?1793919607",
+    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984576399796-c8686e40cd54b52db14787c6c195e3ae?1795686612",
     "title": "古代魔法〈アンティカマギア〉はあまりにも",
     "updates": [
       "2026-09-22",
       "2026-10-13",
       "2026-10-27",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -71219,7 +71644,7 @@
       }
     ],
     "slug": "後宮の髪結師は月に添う",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1761295679/webp/chapter/319528.webp?hash=kVDfvXg0efqR6NounoK0oA&expires=1882483200",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1761295679/webp/chapter/319528.webp?hash=KtIcIbwqZ9LnGADQq6oppA&expires=1882569600",
     "title": "後宮の髪結師は月に添う",
     "updates": [
       "2026-08-25",
@@ -72079,6 +72504,24 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_021682_S/episodes/KC_0216820000200021_E"
+      }
+    ],
+    "slug": "好きな人がどうしようもない変態でもラブコメできますか",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021682/resized/92cfb8d1-d3ab-423f-b962-693176d67a86.jpg",
+    "title": "好きな人がどうしようもない変態でもラブコメできますか？",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 8,
     "firstSeen": "2026-09-09",
     "lastSeen": "2026-11-11",
@@ -72414,12 +72857,12 @@
   {
     "dayBits": 6,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984544056473"
+        "url": "https://tonarinoyj.jp/episode/12207421984576263512"
       }
     ],
     "slug": "皇帝の孫に転生する皇帝",
@@ -72442,7 +72885,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -73690,6 +74134,24 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "ゼノンプラス",
+        "siteUrl": "https://comic-zenon.com/",
+        "url": "https://comic-zenon.com/episode/12207421984576569364"
+      }
+    ],
+    "slug": "骨から髄まで",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/11fde13e82619adc6eecbda5f95f9bf8b2397326/enlarge=0;height=504;no_unsharpmask=1;quality=90;version=1;width=504/https%3A%2F%2Fcdn-img.comic-zenon.com%2Fpublic%2Fseries-thumbnail%2F12207421984576315458-247d25596208e00b428e62676a33b0ac%3F1795690892",
+    "title": "骨から髄まで",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 8,
     "firstSeen": "2026-11-18",
     "lastSeen": "2026-11-18",
@@ -73922,16 +74384,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "くらげバンチ",
         "siteUrl": "https://kuragebunch.com/",
-        "url": "https://kuragebunch.com/episode/12207421984246325893"
+        "url": "https://kuragebunch.com/episode/12207421984345651996"
       }
     ],
     "slug": "今日から始める幼なじみ",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/e21dbee3d04da4a27042f614cfbe81479e25e379/enlarge=0;height=1000;no_unsharpmask=1;quality=90;version=1;width=720/https%3A%2F%2Fcdn-img.kuragebunch.com%2Fpublic%2Fseries-sub-thumbnail-vertical-with-logo%2F3269632237304153586-1617952ebd4fea2b5dc6eba558f8338c%3F1782977809",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/695c0353ce8ef5dd5e6090a908bd99af5f4ce66f/enlarge=0;height=1000;no_unsharpmask=1;quality=90;version=1;width=720/https%3A%2F%2Fcdn-img.kuragebunch.com%2Fpublic%2Fseries-sub-thumbnail-vertical-with-logo%2F3269632237304153586-1617952ebd4fea2b5dc6eba558f8338c%3F1795736201",
     "title": "今日から始める幼なじみ",
     "updates": [
       "2026-08-18",
@@ -73939,7 +74401,8 @@
       "2026-09-15",
       "2026-09-29",
       "2026-10-20",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -74368,7 +74831,7 @@
       }
     ],
     "slug": "婚約者を捨てたら、楽しい魔法学校の生活が待っていました!",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2574/title_thumbnail_list_single/438944.webp?hash=TT-HfXNBeD8QZ-ai4gFuGA&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2574/title_thumbnail_list_single/438944.webp?hash=ECN4QetmFXG3JhDMEKE3VA&expires=1796688000",
     "title": "婚約者を捨てたら、楽しい魔法学校の生活が待っていました！",
     "updates": [
       "2026-08-25",
@@ -74834,12 +75297,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-13",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008259_S/episodes/KC_0082590001200011_E"
+        "url": "https://comic-walker.com/detail/KC_008259_S/episodes/KC_0082590001300011_E"
       }
     ],
     "slug": "婚約破棄され捨てられるらしいので、軍人令嬢はじめます",
@@ -74852,7 +75315,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -74973,7 +75437,7 @@
       }
     ],
     "slug": "昏き宮殿の死者の王~始祖の吸血鬼と闇を狩る女騎士~",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2544/title_thumbnail_list_single/434714.webp?hash=frA6Tik4FMkFPe20xMQLHg&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2544/title_thumbnail_list_single/434714.webp?hash=1vVUWefZt9uKvLm26W1Bfg&expires=1796688000",
     "title": "昏き宮殿の死者の王　～始祖の吸血鬼と闇を狩る女騎士～",
     "updates": [
       "2026-08-18",
@@ -75105,16 +75569,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984475669020"
+        "url": "https://tonarinoyj.jp/episode/12207421984576263516"
       }
     ],
     "slug": "左遷された第三王女は『辺境改革』を始めます!!",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/8852a4cd3a9354815479edaf16a42d5a7911b378/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Fseries-thumbnail%2F2550912965213702995-28b97d633eeab9e3ec1b27cc588415a8%3F1767777061",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/788a7ef6317be512d27517ff1a6a7c1950f17cad/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Freplaced-thumbnail-series-thumbnail-all%2F12207421984597606580-eb865599041d4b76479b2dd94ebea31e%3F1796091824",
     "title": "左遷された第三王女は『辺境改革』を始めます!!",
     "updates": [
       "2026-08-25",
@@ -75123,7 +75587,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -75467,33 +75932,34 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックガルド",
         "siteUrl": "https://comic-gardo.com/",
-        "url": "https://comic-gardo.com/episode/12207421984503274219"
+        "url": "https://comic-gardo.com/episode/12207421984576399841"
       }
     ],
     "slug": "最強の剣聖、美少女メイドに転生し箒で無双する",
-    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984503274219-143d89213da9a54549c9e7b19800def2?1794293281",
+    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984576399841-fca8bd6174d21af7dfecc4d6c35996b9?1795686659",
     "title": "最強の剣聖、美少女メイドに転生し箒で無双する",
     "updates": [
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-10-13",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984350205587"
+        "url": "https://tonarinoyj.jp/episode/12207421984576263508"
       }
     ],
     "slug": "最強の剣聖と賢者のもとに転生した俺は無自覚無双する",
@@ -75502,7 +75968,8 @@
     "updates": [
       "2026-08-18",
       "2026-09-08",
-      "2026-10-13"
+      "2026-10-13",
+      "2026-12-01"
     ]
   },
   {
@@ -75914,12 +76381,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_005410_S/episodes/KC_0054100003000041_E"
+        "url": "https://comic-walker.com/detail/KC_005410_S/episodes/KC_0054100003100011_E"
       }
     ],
     "slug": "最強落第貴族の剣魔極めし暗闘譚",
@@ -75931,7 +76398,8 @@
       "2026-09-29",
       "2026-10-13",
       "2026-10-27",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -76113,12 +76581,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_019049_S/episodes/KC_0190490001000011_E"
+        "url": "https://comic-walker.com/detail/KC_019049_S/episodes/KC_0190490001100011_E"
       }
     ],
     "slug": "最弱と呼ばれた剣闘士のゲーム知識無双ー女尊男卑世界のコロシアムで成り上がるー",
@@ -76130,7 +76598,8 @@
       "2026-09-22",
       "2026-10-06",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -77153,12 +77622,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006661_S/episodes/KC_0066610001600011_E"
+        "url": "https://comic-walker.com/detail/KC_006661_S/episodes/KC_0066610001700011_E"
       }
     ],
     "slug": "三原ソフィアは怖ガール",
@@ -77167,7 +77636,26 @@
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "webアクション",
+        "siteUrl": "https://comic-action.com/",
+        "url": "https://comic-action.com/episode/12207421984540006173"
+      }
+    ],
+    "slug": "三国志",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984540006173-2dac5cc74873746dcd07d1787dbe8495?1795503727",
+    "title": "三国志",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -77678,12 +78166,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_001231_S/episodes/KC_0012310005700021_E"
+        "url": "https://comic-walker.com/detail/KC_001231_S/episodes/KC_0012310005800011_E"
       }
     ],
     "slug": "四姉妹は夜をおまちかね",
@@ -77693,7 +78181,8 @@
       "2026-09-01",
       "2026-10-06",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -77928,6 +78417,24 @@
     "updates": [
       "2026-08-19",
       "2026-08-26"
+    ]
+  },
+  {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "コミックブースト",
+        "siteUrl": "https://comic-boost.com/",
+        "url": "https://comic-boost.com/content/01320001"
+      }
+    ],
+    "slug": "姉に婚約者を寝取られたので訳あり令息と結婚して辺境へと向かいます~苦労の先に待っていたのは、まさかの",
+    "thumbnailUrl": "https://cdn.comic-boost.com/contents/thum/S0132_kv_sp.jpg",
+    "title": "姉に婚約者を寝取られたので訳あり令息と結婚して辺境へと向かいます～苦労の先に待っていたのは、まさかの溺愛と幸せでした～",
+    "updates": [
+      "2026-12-01"
     ]
   },
   {
@@ -78359,7 +78866,7 @@
   {
     "dayBits": 84,
     "firstSeen": "2026-08-27",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マガポケ",
@@ -78369,7 +78876,7 @@
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/316112896866390887"
+        "url": "https://comic-days.com/episode/316112896954645742"
       }
     ],
     "slug": "死に戻りの幸薄令嬢、今世では最恐ラスボスお義兄様に溺愛されてます",
@@ -78387,7 +78894,8 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-19",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -79552,7 +80060,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "竹コミ！",
@@ -79567,7 +80075,8 @@
       "2026-09-01",
       "2026-09-08",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -80148,12 +80657,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "くらげバンチ",
         "siteUrl": "https://kuragebunch.com/",
-        "url": "https://kuragebunch.com/episode/12207421984406567794"
+        "url": "https://kuragebunch.com/episode/12207421984406567808"
       }
     ],
     "slug": "事故物件で猫を飼う",
@@ -80174,7 +80683,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -80439,21 +80949,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-29",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "コミックDAYS",
-        "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/10044607041221031376"
-      },
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
         "url": "https://pocket.shonenmagazine.com/title/02941/episode/447220"
+      },
+      {
+        "name": "コミックDAYS",
+        "siteUrl": "https://comic-days.com/",
+        "url": "https://comic-days.com/episode/10044607041221031938"
       }
     ],
     "slug": "自由気ままな精霊姫",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2941/title_grid_wide_202507091726086a351f5caef8145ef749aff74333be5f.png",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/e3705ef4938266f0ce62a84dfa5421e3fe828cbd/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F10044607041221003154-d5674d877c5d3642733e3e7f28c99e14%3F1792394871",
     "title": "自由気ままな精霊姫",
     "updates": [
       "2026-08-23",
@@ -80471,7 +80981,8 @@
       "2026-11-15",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-01"
     ]
   },
   {
@@ -80604,7 +81115,7 @@
       }
     ],
     "slug": "失格紋の最強賢者~世界最強の賢者が更に強くなるために転生しました~",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/52/title_thumbnail_list_single/432353.webp?hash=qgoyjpMsMyWLQFJEmUIe4g&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/52/title_thumbnail_list_single/432353.webp?hash=AcG41CyvJJY-9KV620jTeg&expires=1796688000",
     "title": "失格紋の最強賢者 ～世界最強の賢者が更に強くなるために転生しました～",
     "updates": [
       "2026-08-18",
@@ -81054,7 +81565,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マガポケ",
@@ -81064,7 +81575,7 @@
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/2550912965708209234"
+        "url": "https://comic-days.com/episode/2550912965708210025"
       }
     ],
     "slug": "捨てられ聖女は契約結婚を満喫中。後悔してるだから何",
@@ -81077,7 +81588,8 @@
       "2026-10-20",
       "2026-11-03",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -81954,6 +82466,24 @@
   },
   {
     "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "マグコミ",
+        "siteUrl": "https://magcomi.com/",
+        "url": "https://magcomi.com/episode/12207421984594547341"
+      }
+    ],
+    "slug": "手をあわせて、恋え",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984594547341-b6f292b62d38ec7399bf47913870d753?1796034473",
+    "title": "手をあわせて、恋え",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
+    "dayBits": 4,
     "firstSeen": "2026-11-24",
     "lastSeen": "2026-11-24",
     "sites": [
@@ -82155,12 +82685,12 @@
   {
     "dayBits": 21,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_019659_S/episodes/KC_0196590000600021_E"
+        "url": "https://comic-walker.com/detail/KC_019659_S/episodes/KC_0196590000700011_E"
       }
     ],
     "slug": "首鬼(くびき)のニコnicothecollareddemon",
@@ -82172,7 +82702,8 @@
       "2026-10-01",
       "2026-10-15",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-12-01"
     ]
   },
   {
@@ -82229,20 +82760,21 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984284992408"
+        "url": "https://magcomi.com/episode/12207421984284992412"
       }
     ],
     "slug": "首無の如き祟るもの",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984284992408-ffa42c4abaed84f7e4ac158f5237eef7?1790227977",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984284992412-f044a8cc65d189b2baa8879163c76b76?1790228056",
     "title": "首無の如き祟るもの",
     "updates": [
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -82274,12 +82806,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-22",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
-        "url": "https://gaugau.futabanet.jp/list/work/64e81668a53aefb783000000/episodes/72"
+        "url": "https://gaugau.futabanet.jp/list/work/64e81668a53aefb783000000/episodes/73"
       }
     ],
     "slug": "呪いで猫にされた悪女、王太子に拾われる。",
@@ -82291,7 +82823,8 @@
       "2026-10-06",
       "2026-10-13",
       "2026-10-20",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -83214,12 +83747,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008495_S/episodes/KC_0084950000900021_E"
+        "url": "https://comic-walker.com/detail/KC_008495_S/episodes/KC_0084950001000011_E"
       }
     ],
     "slug": "住んでる場所が田舎すぎて、ダンジョン探索者が俺一人なんだが",
@@ -83231,7 +83764,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -84438,20 +84972,21 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984308701893"
+        "url": "https://comic-action.com/episode/12207421984440039131"
       }
     ],
     "slug": "女子の恋バナが絶対おかしい件",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984308701893-cfe91f9be906c26c36f9395e446ba645?1793151294",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039131-25ef173068f76fad162318758a0ad499?1795582957",
     "title": "女子の恋バナが絶対おかしい件",
     "updates": [
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -85116,7 +85651,7 @@
   {
     "dayBits": 36,
     "firstSeen": "2026-08-28",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
@@ -85126,7 +85661,7 @@
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
-        "url": "https://gaugau.futabanet.jp/list/work/WMm0JCp2pysJc68hfJxQr9gyr/episodes/71"
+        "url": "https://gaugau.futabanet.jp/list/work/WMm0JCp2pysJc68hfJxQr9gyr/episodes/72"
       }
     ],
     "slug": "小3アシベqqゴマちゃん",
@@ -85143,7 +85678,8 @@
       "2026-10-23",
       "2026-11-03",
       "2026-11-13",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -85314,21 +85850,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-08",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "webアクション",
-        "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984374006900"
-      },
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
         "url": "https://gaugau.futabanet.jp/list/work/PlYIwRcDL0IE5j2656vSMGYIw/episodes/37"
+      },
+      {
+        "name": "webアクション",
+        "siteUrl": "https://comic-action.com/",
+        "url": "https://comic-action.com/episode/12207421984440039145"
       }
     ],
     "slug": "小林さんちのメイドラゴン",
-    "thumbnailUrl": "https://gaugau.futabanet.jp/images/books/adjusted/2c02c208-ea7a-4c05-b71a-a26da263044f.jpg",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039145-83d6b06ee93c7609dd329629246261b6?1795590467",
     "title": "小林さんちのメイドラゴン",
     "updates": [
       "2026-08-18",
@@ -85338,7 +85874,8 @@
       "2026-10-11",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-08"
+      "2026-11-08",
+      "2026-12-01"
     ]
   },
   {
@@ -85392,21 +85929,21 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "webアクション",
-        "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984308701860"
-      },
       {
         "name": "がうがうモンスター",
         "siteUrl": "https://gaugau.futabanet.jp/",
         "url": "https://gaugau.futabanet.jp/list/work/nGLwSvMnphVTDEM4oT6hHyn8v/episodes/37"
+      },
+      {
+        "name": "webアクション",
+        "siteUrl": "https://comic-action.com/",
+        "url": "https://comic-action.com/episode/12207421984440039120"
       }
     ],
     "slug": "小林さんちのメイドラゴンお篭りぐらしのファフニール",
-    "thumbnailUrl": "https://gaugau.futabanet.jp/images/books/adjusted/0b687314-0e89-4fd6-bdba-d5bf3e69feb7.jpg",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039120-d7c28e2fe16e1dbd9ae3b68d1ddca263?1795584568",
     "title": "小林さんちのメイドラゴン お篭りぐらしのファフニール",
     "updates": [
       "2026-09-01",
@@ -85414,7 +85951,8 @@
       "2026-10-06",
       "2026-10-25",
       "2026-11-03",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-12-01"
     ]
   },
   {
@@ -86333,12 +86871,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "ゼノンプラス",
         "siteUrl": "https://comic-zenon.com/",
-        "url": "https://comic-zenon.com/episode/10834108156688952050"
+        "url": "https://comic-zenon.com/episode/10834108156688952054"
       }
     ],
     "slug": "織田シナモン信長",
@@ -86359,7 +86897,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -86870,12 +87409,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_003255_S/episodes/KC_0032550005600011_E"
+        "url": "https://comic-walker.com/detail/KC_003255_S/episodes/KC_0032550005700011_E"
       }
     ],
     "slug": "新・魔法科高校の劣等生キグナスの乙女たち",
@@ -86885,7 +87424,8 @@
       "2026-09-01",
       "2026-09-15",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -87555,20 +88095,21 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984308702036"
+        "url": "https://comic-action.com/episode/12207421984440039215"
       }
     ],
     "slug": "真田芽依はアイドルの嘘を信じてる",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984308702036-a60b975f8bf2d1e60c71b634072a93c2?1793152473",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039215-c117ccefa5b3a4483ce001ca12b68df3?1795584296",
     "title": "真田芽依はアイドルの嘘を信じてる",
     "updates": [
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -88209,19 +88750,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-29",
-    "lastSeen": "2026-09-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006245_S/episodes/KC_0062450001200021_E"
+        "url": "https://comic-walker.com/detail/KC_006245_S/episodes/KC_0062450001400011_E"
       }
     ],
     "slug": "神仙桃娘宮廷の贄",
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/006245/resized/41e0d689-a2f8-4299-89cd-1c471a53e42e.jpg",
     "title": "神仙桃娘 宮廷の贄",
     "updates": [
-      "2026-09-29"
+      "2026-09-29",
+      "2026-12-01"
     ]
   },
   {
@@ -88440,12 +88982,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006691_S/episodes/KC_0066910001800011_E"
+        "url": "https://comic-walker.com/detail/KC_006691_S/episodes/KC_0066910001900011_E"
       }
     ],
     "slug": "身代わり秒バレ令嬢の契約結婚なのに、騎士公爵が「絶対に離婚しない」と溺愛してくる",
@@ -88454,7 +88996,8 @@
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -88683,20 +89226,21 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984308701884"
+        "url": "https://comic-action.com/episode/12207421984440039127"
       }
     ],
     "slug": "人魚姫の靴屋さん",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984308701884-ce2164acc8ab960c018fb9dc78626d72?1793151252",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039127-a7ca01c0dc368f8f487bfcf2fef49363?1795584547",
     "title": "人魚姫の靴屋さん",
     "updates": [
       "2026-09-01",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -88861,7 +89405,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "竹コミ！",
@@ -88879,7 +89423,8 @@
       "2026-10-13",
       "2026-10-20",
       "2026-11-10",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -90096,14 +90641,14 @@
     ]
   },
   {
-    "dayBits": 26,
+    "dayBits": 30,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-29",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_003022_S/episodes/KC_0030220006400011_E"
+        "url": "https://comic-walker.com/detail/KC_003022_S/episodes/KC_0030220006500011_E"
       }
     ],
     "slug": "世界最速のレベルアップ",
@@ -90112,7 +90657,8 @@
     "updates": [
       "2026-08-31",
       "2026-09-30",
-      "2026-10-29"
+      "2026-10-29",
+      "2026-12-01"
     ]
   },
   {
@@ -90488,12 +91034,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_021692_S/episodes/KC_0216920000200021_E"
+        "url": "https://comic-walker.com/detail/KC_021692_S/episodes/KC_0216920000200031_E"
       }
     ],
     "slug": "星北きららはキラめきたい!",
@@ -90501,7 +91047,8 @@
     "title": "星北きららはキラめきたい！",
     "updates": [
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -91054,12 +91601,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006772_S/episodes/KC_0067720001900021_E"
+        "url": "https://comic-walker.com/detail/KC_006772_S/episodes/KC_0067720002000011_E"
       }
     ],
     "slug": "精霊に「お前は主人にふさわしくない、契約破棄してくれ!」と言われたので、欲しがっている妹に譲ります",
@@ -91072,7 +91619,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -91475,21 +92023,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225766"
+        "url": "https://magcomi.com/episode/12207421984594547408"
       }
     ],
     "slug": "聖女が来るから「君を愛することはない」と言われたのでお飾り王妃に徹していたら、聖女が5歳だったので全",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225766-6e2f0918dbddbfea6dd3407eeb9e9ebd?1793619495",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984594547408-22e86a2cd945ff3ca734832a0a731c6f?1796032951",
     "title": "聖女が来るから「君を愛することはない」と言われたのでお飾り王妃に徹していたら、聖女が5歳だったので全力で愛します!!",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -92332,12 +92881,12 @@
   {
     "dayBits": 21,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-15",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_001519_S/episodes/KC_0015190043500011_E"
+        "url": "https://comic-walker.com/detail/KC_001519_S/episodes/KC_0015190043600011_E"
       }
     ],
     "slug": "青春鉄道(株)",
@@ -92349,13 +92898,14 @@
       "2026-10-01",
       "2026-10-15",
       "2026-11-01",
-      "2026-11-15"
+      "2026-11-15",
+      "2026-12-01"
     ]
   },
   {
     "dayBits": 12,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "がうがうモンスター",
@@ -92365,11 +92915,11 @@
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984440039153"
+        "url": "https://comic-action.com/episode/12207421984503290910"
       }
     ],
     "slug": "青春爆走!",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039153-12a87615113421b20695b94e3ecfa68b?1794460669",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984503290910-a7aab39f3fb9e53d6f7fe01319ce7878?1795584168",
     "title": "青春爆走！",
     "updates": [
       "2026-08-18",
@@ -92379,7 +92929,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -92462,12 +93013,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-10-27",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_005147_S/episodes/KC_0051470004600031_E"
+        "url": "https://comic-walker.com/detail/KC_005147_S/episodes/KC_0051470004700011_E"
       }
     ],
     "slug": "青薔薇アンティークの小公女",
@@ -92481,7 +93032,8 @@
       "2026-09-22",
       "2026-10-13",
       "2026-10-20",
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-01"
     ]
   },
   {
@@ -92939,16 +93491,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984440039195"
+        "url": "https://comic-action.com/episode/12207421984503290932"
       }
     ],
     "slug": "接客修行!!菩薩ちゃん",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984440039195-e1a77a012b00d7bc7e0b6d40a792ba11?1794376659",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984503290932-8434b9a3406486facd5331c5e5063bd4?1795584187",
     "title": "接客修行!! 菩薩ちゃん",
     "updates": [
       "2026-08-18",
@@ -92957,7 +93509,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -93009,9 +93562,9 @@
     "lastSeen": "2026-12-01",
     "sites": [
       {
-        "name": "コミックDAYS",
-        "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/12207421983645810008"
+        "name": "ヤンマガWeb",
+        "siteUrl": "https://yanmaga.jp/",
+        "url": "https://yanmaga.jp/comics/%E9%9B%AA%E3%81%A8%E5%A2%A8"
       },
       {
         "name": "マガポケ",
@@ -93019,13 +93572,13 @@
         "url": "https://pocket.shonenmagazine.com/title/02359/episode/442938"
       },
       {
-        "name": "ヤンマガWeb",
-        "siteUrl": "https://yanmaga.jp/",
-        "url": "https://yanmaga.jp/comics/%E9%9B%AA%E3%81%A8%E5%A2%A8"
+        "name": "コミックDAYS",
+        "siteUrl": "https://comic-days.com/",
+        "url": "https://comic-days.com/episode/12207421983645810017"
       }
     ],
     "slug": "雪と墨",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1509.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/db369787e4d8562d72bd80a110f5a2c16377cd29/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F3270375685460736698-24be1b81444f612628d7c89709df0235%3F1699336126",
     "title": "雪と墨",
     "updates": [
       "2026-08-25",
@@ -93248,12 +93801,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/12207421984094176005"
+        "url": "https://comic-days.com/episode/12207421984094176008"
       }
     ],
     "slug": "絶対死なないステラ姫",
@@ -93269,7 +93822,8 @@
       "2026-10-27",
       "2026-11-03",
       "2026-11-10",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -93479,21 +94033,21 @@
   {
     "dayBits": 12,
     "firstSeen": "2026-08-26",
-    "lastSeen": "2026-11-25",
+    "lastSeen": "2026-12-01",
     "sites": [
-      {
-        "name": "コミックDAYS",
-        "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/2550912965979703339"
-      },
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
         "url": "https://pocket.shonenmagazine.com/title/03184/episode/434536"
+      },
+      {
+        "name": "コミックDAYS",
+        "siteUrl": "https://comic-days.com/",
+        "url": "https://comic-days.com/episode/2551460909713838602"
       }
     ],
     "slug": "千年の花嫁",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3184/title_grid_wide_20260309172013237c25bef4706353f584362881864c5d.png",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/a252f4ff159fda04184c549af0778abb17d65b0e/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F2550912965979524030-720c672543627cb07d3fe1ac9d817c00%3F1793068682",
     "title": "千年の花嫁",
     "updates": [
       "2026-08-26",
@@ -93502,7 +94056,8 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-01"
     ]
   },
   {
@@ -93765,7 +94320,7 @@
       }
     ],
     "slug": "戦隊レッド異世界で冒険者になる",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/1267/title_thumbnail_list_single/435443.webp?hash=Qg7yPRPIhKhtIyV04r3ZWg&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/1267/title_thumbnail_list_single/435443.webp?hash=w5mhXXQwel6Su4fr6M3vjA&expires=1796688000",
     "title": "戦隊レッド 異世界で冒険者になる",
     "updates": [
       "2026-08-25",
@@ -93857,23 +94412,24 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-15",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックガルド",
         "siteUrl": "https://comic-gardo.com/",
-        "url": "https://comic-gardo.com/episode/12207421984503274225"
+        "url": "https://comic-gardo.com/episode/12207421984576399858"
       }
     ],
     "slug": "洗脳スキルで異世界無双!~スキルがバレたら処刑されるので健全誠実に生きようとしたら、なぜか美少女たち",
-    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984503274225-ff063b6241431347d2b48f28b87a6814?1794458700",
+    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984576399858-9949e8665cab8b486aab10b0c02d0a73?1795768347",
     "title": "洗脳スキルで異世界無双！？　～スキルがバレたら処刑されるので健全誠実に生きようとしたら、なぜか美少女たちに愛されている件について～",
     "updates": [
       "2026-09-15",
       "2026-09-22",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -94125,12 +94681,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_019979_S/episodes/KC_0199790000400031_E"
+        "url": "https://comic-walker.com/detail/KC_019979_S/episodes/KC_0199790000500011_E"
       }
     ],
     "slug": "前世従者だった公爵さまに溺愛されています",
@@ -94146,7 +94702,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-10-27",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -94170,16 +94727,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "ゼノンプラス",
         "siteUrl": "https://comic-zenon.com/",
-        "url": "https://comic-zenon.com/episode/12207421984309267477"
+        "url": "https://comic-zenon.com/episode/12207421984475905694"
       }
     ],
     "slug": "前田慶次かぶき旅",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/687e51ee0354eed6739d14ada5614f809191a129/enlarge=0;height=504;no_unsharpmask=1;quality=90;version=1;width=504/https%3A%2F%2Fcdn-img.comic-zenon.com%2Fpublic%2Fseries-thumbnail%2F10834108156692660025-af1205e190a8ce29c3d49daaed20dc7d%3F1782192422",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/5d8ff386601c2c250f219493e2c994c32ef49c1a/enlarge=0;height=580;no_unsharpmask=1;quality=90;version=1;width=1056/https%3A%2F%2Fcdn-img.comic-zenon.com%2Fpublic%2Fuploaded-content%2Fslideshow%2F93439f86511894402e06982dbbdda646",
     "title": "前田慶次 かぶき旅",
     "updates": [
       "2026-08-18",
@@ -94188,7 +94745,8 @@
       "2026-09-29",
       "2026-10-13",
       "2026-10-27",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -95923,21 +96481,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225783"
+        "url": "https://magcomi.com/episode/12207421984467700248"
       }
     ],
     "slug": "大商家の愛娘(幼女)ですが、毎日元気いっぱいに暮らしていたら攻略対象の過去トラウマを一掃しちゃってた",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225783-3709e0c1afb501684d831759e85dbeaa?1793614321",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700248-2fc5c7108d0bda5c23c5943c617436b2?1796032500",
     "title": "大商家の愛娘（幼女）ですが、毎日元気いっぱいに暮らしていたら攻略対象の過去トラウマを一掃しちゃってたみたいです THE COMIC",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -96600,21 +97159,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225777"
+        "url": "https://magcomi.com/episode/12207421984467700243"
       }
     ],
     "slug": "探偵令嬢ジュリア・モリアーティ~性別も身分も変わりましたが、転生先でも探偵業再開します~",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225777-b2e7c6ec48e2f026203cea7470e3078b?1793614270",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700243-e42c56a155fcb9b1046dea072f92f8b9?1796032729",
     "title": "探偵令嬢ジュリア・モリアーティ～性別も身分も変わりましたが、転生先でも探偵業再開します～",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -97217,7 +97777,7 @@
   {
     "dayBits": 5,
     "firstSeen": "2026-08-23",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マガポケ",
@@ -97227,7 +97787,7 @@
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/12207421984094267199"
+        "url": "https://comic-days.com/episode/12207421984094267203"
       }
     ],
     "slug": "地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。",
@@ -97256,7 +97816,8 @@
       "2026-11-08",
       "2026-11-10",
       "2026-11-15",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -99221,7 +99782,7 @@
       }
     ],
     "slug": "底辺戦士、チート魔導師に転職する!",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/679/title_thumbnail_list_single/399498.webp?hash=rFr1-ae3NfNcAV9MHvZ-XQ&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/679/title_thumbnail_list_single/399498.webp?hash=TwXuzhZ6D2aik4QZb3azQw&expires=1796688000",
     "title": "底辺戦士、チート魔導師に転職する!",
     "updates": [
       "2026-08-18",
@@ -99779,7 +100340,7 @@
       }
     ],
     "slug": "天国2.0",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1753250411/webp/chapter/300271.webp?hash=M8xq5P7GY71ZZzLsrop8tQ&expires=1882483200",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1753250411/webp/chapter/300271.webp?hash=AVavB6LRa93wHzJz3hNRuQ&expires=1882569600",
     "title": "天国2.0",
     "updates": [
       "2026-08-18",
@@ -100202,12 +100763,12 @@
   {
     "dayBits": 22,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984516805748"
+        "url": "https://tonarinoyj.jp/episode/12207421984582856141"
       }
     ],
     "slug": "転生ゴブリンだけど質問ある",
@@ -100222,7 +100783,8 @@
       "2026-10-19",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -100246,12 +100808,12 @@
   {
     "dayBits": 12,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_001662_S/episodes/KC_0016620005400031_E"
+        "url": "https://comic-walker.com/detail/KC_001662_S/episodes/KC_0016620005500011_E"
       }
     ],
     "slug": "転生コロシアム~最弱スキルで最強の女たちを攻略して奴隷ハーレム作ります~",
@@ -100265,7 +100827,8 @@
       "2026-10-20",
       "2026-11-03",
       "2026-11-10",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -100406,7 +100969,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックブースト",
@@ -100418,7 +100981,8 @@
     "thumbnailUrl": "https://cdn.comic-boost.com/contents/thum/S0029_kv_sp.jpg",
     "title": "転生したら剣でした",
     "updates": [
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -101105,12 +101669,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_002921_S/episodes/KC_0029210003200011_E"
+        "url": "https://comic-walker.com/detail/KC_002921_S/episodes/KC_0029210003200021_E"
       }
     ],
     "slug": "転生社畜のチート菜園~万能スキルと便利な使い魔妖精を駆使してたら、気づけば大陸一の生産拠点ができてい",
@@ -101120,7 +101684,8 @@
       "2026-09-01",
       "2026-10-06",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -101211,21 +101776,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225741"
+        "url": "https://magcomi.com/episode/12207421984594547376"
       }
     ],
     "slug": "転生少女はまず一歩からはじめたい~魔物がいるとか聞いてない!~",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225741-92b3998352fcf5197f9dd35a8ee3a703?1793614399",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984594547376-4d68ab4e186c13faca94289f2c484577?1796034769",
     "title": "転生少女はまず一歩からはじめたい～魔物がいるとか聞いてない！～",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -101600,16 +102166,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984467700171"
+        "url": "https://magcomi.com/episode/12207421984531648035"
       }
     ],
     "slug": "転生幼女はあきらめない",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700171-c148bdbf762ff9584285467322143e39?1794821928",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984531648035-0598cba48800cfeabf277549626ec363?1796032689",
     "title": "転生幼女はあきらめない",
     "updates": [
       "2026-08-18",
@@ -101617,7 +102183,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -101982,19 +102549,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984480485123"
+        "url": "https://tonarinoyj.jp/episode/12207421984576263523"
       }
     ],
     "slug": "田舎者のおっさんは無自覚に無双する~たった一人で門番をしてたら、いつの間にか最強になっていた~",
     "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/fe6961346cc5b15d2c96ca1de257e55d21a5b4b5/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Fseries-thumbnail%2F12207421984480439052-8b4d5207554576667c7e9fb0a054ea6b%3F1794820860",
     "title": "田舎者のおっさんは無自覚に無双する～たった一人で門番をしてたら、いつの間にか最強になっていた～",
     "updates": [
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -102042,7 +102610,7 @@
   {
     "dayBits": 127,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "ツイ４",
@@ -102152,7 +102720,8 @@
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ]
   },
   {
@@ -102311,7 +102880,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-10-06",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックブースト",
@@ -102324,7 +102893,8 @@
     "title": "奴隷商人しか選択肢がないですよ？～ハーレム？なにそれおいしいの？～",
     "updates": [
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -102723,21 +103293,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984304225733"
+        "url": "https://magcomi.com/episode/12207421984467700165"
       }
     ],
     "slug": "東京つけものがたり",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984304225733-e24702f4c024c5132352f043cd8aa624?1793614242",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700165-0ec9244b8c0e38197d560328f51bc308?1796032761",
     "title": "東京つけものがたり",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -102863,14 +103434,14 @@
     ]
   },
   {
-    "dayBits": 2,
+    "dayBits": 6,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-26",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_007140_S/episodes/KC_0071400001200011_E"
+        "url": "https://comic-walker.com/detail/KC_007140_S/episodes/KC_0071400001300011_E"
       }
     ],
     "slug": "東方智霊奇伝反則探偵さとりサンサーラ編",
@@ -102879,7 +103450,8 @@
     "updates": [
       "2026-08-31",
       "2026-09-28",
-      "2026-10-26"
+      "2026-10-26",
+      "2026-12-01"
     ]
   },
   {
@@ -103292,7 +103864,7 @@
   {
     "dayBits": 127,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-11-30",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マガポケ",
@@ -103302,7 +103874,7 @@
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/13932016480030738827"
+        "url": "https://comic-days.com/episode/13932016480030739757"
       }
     ],
     "slug": "頭文字d",
@@ -103414,7 +103986,8 @@
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ]
   },
   {
@@ -103735,7 +104308,7 @@
       }
     ],
     "slug": "毒の王最強の力に覚醒した俺は美姫たちを従え、発情ハーレムの主となる",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2400/title_thumbnail_list_single/433628.webp?hash=4k6qeDeS6P86i18WpbeySg&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2400/title_thumbnail_list_single/433628.webp?hash=xGn5V7oFeJc6qOCTYCHILQ&expires=1796688000",
     "title": "毒の王　最強の力に覚醒した俺は美姫たちを従え、発情ハーレムの主となる",
     "updates": [
       "2026-08-25",
@@ -103922,12 +104495,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-19",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984516805721"
+        "url": "https://tonarinoyj.jp/episode/12207421984579928114"
       }
     ],
     "slug": "読心貴族~男女比1:99世界の悪役令息~",
@@ -103941,7 +104514,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -104012,16 +104586,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "ゼノンプラス",
         "siteUrl": "https://comic-zenon.com/",
-        "url": "https://comic-zenon.com/episode/12207421984475905638"
+        "url": "https://comic-zenon.com/episode/12207421984475905657"
       }
     ],
     "slug": "豚の復讐",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/81d7659c7e01b4236aaf671b59e8a512e2a08d44/enlarge=0;height=580;no_unsharpmask=1;quality=90;version=1;width=1056/https%3A%2F%2Fcdn-img.comic-zenon.com%2Fpublic%2Fuploaded-content%2Fslideshow%2Fea1dfd6ec76a08fab5a8c903f815575f",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/09ec3bec02f9be5d2da4ff03d737ae447b176bfb/enlarge=0;height=504;no_unsharpmask=1;quality=90;version=1;width=504/https%3A%2F%2Fcdn-img.comic-zenon.com%2Fpublic%2Fseries-thumbnail%2F3269754496478243951-27d9219a03cb8957389930222fe40030%3F1782878471",
     "title": "豚の復讐",
     "updates": [
       "2026-08-18",
@@ -104032,7 +104606,8 @@
       "2026-10-27",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -104328,16 +104903,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "となりのヤングジャンプ",
         "siteUrl": "https://tonarinoyj.jp/",
-        "url": "https://tonarinoyj.jp/episode/12207421984447306245"
+        "url": "https://tonarinoyj.jp/episode/12207421984576263528"
       }
     ],
     "slug": "二周目賢者の英雄譚~生まれ変わった最強、前世で鍛えた魔法で学園無双する~",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/e9dc95258615e365f6b391fb47cc6c19e8758510/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Fseries-thumbnail%2F2550912965688785229-86deccf5f08ab28aa4b14da6e6244446%3F1770116409",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/9c4fbf6dcdccde83f83b3b18cbdb1d360c589e74/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Freplaced-thumbnail-series-thumbnail-all%2F12207421984597604077-86c387375ffb6a1a10472430fb4861b2%3F1796091747",
     "title": "二周目賢者の英雄譚 ～生まれ変わった最強、前世で鍛えた魔法で学園無双する～",
     "updates": [
       "2026-08-25",
@@ -104345,7 +104920,8 @@
       "2026-09-22",
       "2026-10-06",
       "2026-10-20",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -105194,19 +105770,20 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_021675_S/episodes/KC_0216750000200011_E"
+        "url": "https://comic-walker.com/detail/KC_021675_S/episodes/KC_0216750000400011_E"
       }
     ],
     "slug": "猫又さんは今日もいる",
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021675/resized/ac763df1-5bf0-4d22-8818-71db5ae5aded.jpg",
     "title": "猫又さんは今日もいる",
     "updates": [
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -107063,14 +107640,14 @@
     ]
   },
   {
-    "dayBits": 82,
+    "dayBits": 86,
     "firstSeen": "2026-08-31",
-    "lastSeen": "2026-10-31",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_005754_S/episodes/KC_0057540013800011_E"
+        "url": "https://comic-walker.com/detail/KC_005754_S/episodes/KC_0057540014300011_E"
       }
     ],
     "slug": "叛逆のニジガサキ",
@@ -107079,7 +107656,8 @@
     "updates": [
       "2026-08-31",
       "2026-10-01",
-      "2026-10-31"
+      "2026-10-31",
+      "2026-12-01"
     ]
   },
   {
@@ -107512,12 +108090,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006262_S/episodes/KC_0062620002400011_E"
+        "url": "https://comic-walker.com/detail/KC_006262_S/episodes/KC_0062620002400021_E"
       }
     ],
     "slug": "彼女にしたい女子一位、の隣で見つけたあまりちゃん",
@@ -107529,7 +108107,8 @@
       "2026-09-29",
       "2026-10-13",
       "2026-10-27",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -108097,21 +108676,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-22",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックガルド",
         "siteUrl": "https://comic-gardo.com/",
-        "url": "https://comic-gardo.com/episode/12207421984483962861"
+        "url": "https://comic-gardo.com/episode/12207421984576399869"
       }
     ],
     "slug": "必殺令嬢リーゼ~転生した最強の殺し屋は、闇を纏う悪役令嬢となる~",
-    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984483962861-36388fb386ece8ccb49080fca0518ede?1793918141",
+    "thumbnailUrl": "https://cdn-img.comic-gardo.com/public/episode-thumbnail/12207421984576399869-e1ba186678c277224e4fe805e3ce3310?1795686699",
     "title": "必殺令嬢リーゼ　～転生した最強の殺し屋は、闇を纏う悪役令嬢となる～",
     "updates": [
       "2026-09-22",
       "2026-10-27",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -109011,7 +109591,7 @@
       }
     ],
     "slug": "貧乏令嬢は呪いの伯爵と結婚したい",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2432/title_thumbnail_list_single/448838.webp?hash=MGnNRMejYcjdjdU4FEq6SQ&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2432/title_thumbnail_list_single/448838.webp?hash=Ltu2F6ObAsIHvy0y35Ys6Q&expires=1796688000",
     "title": "貧乏令嬢は呪いの伯爵と結婚したい",
     "updates": [
       "2026-09-01",
@@ -109199,12 +109779,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_010233_S/episodes/KC_0102330001000011_E"
+        "url": "https://comic-walker.com/detail/KC_010233_S/episodes/KC_0102330001000021_E"
       }
     ],
     "slug": "不死たる異端者と災いの竜姫",
@@ -109216,7 +109796,8 @@
       "2026-09-22",
       "2026-10-06",
       "2026-10-20",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -109532,12 +110113,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-08",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
-        "url": "https://comic-days.com/episode/12207421984335501065"
+        "url": "https://comic-days.com/episode/12207421983473179436"
       }
     ],
     "slug": "夫が死にかけたので、あの世に連れ戻しに行った話~死神ガイドと冥界へ、魂の救出ミッション~",
@@ -109546,7 +110127,8 @@
     "updates": [
       "2026-09-08",
       "2026-10-27",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -111981,16 +112563,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421983951228191"
+        "url": "https://magcomi.com/episode/12207421983951228194"
       }
     ],
     "slug": "忘却のクレイドル",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421983951228191-fe2ff4f664e80c82ac900214b4cda7ec?1795488094",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421983951228194-e6907ba805302b9dede7f0156189204e?1796093233",
     "title": "忘却のクレイドル",
     "updates": [
       "2026-08-18",
@@ -112007,7 +112589,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -112230,12 +112813,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_000716_S/episodes/KC_0007160003300011_E"
+        "url": "https://comic-walker.com/detail/KC_000716_S/episodes/KC_0007160003400011_E"
       }
     ],
     "slug": "冒険者になれなかった俺、スキル「おっぱい矯正」で悩めるあの子を人助け!",
@@ -112247,7 +112830,8 @@
       "2026-09-15",
       "2026-10-06",
       "2026-10-20",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -112369,16 +112953,16 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "webアクション",
         "siteUrl": "https://comic-action.com/",
-        "url": "https://comic-action.com/episode/12207421984001428006"
+        "url": "https://comic-action.com/episode/12207421984001428011"
       }
     ],
     "slug": "北くんがかわいすぎて手に余るので、3人でシェアすることにしました。",
-    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984001428006-cf7263f9ae8a6944390cd53f902945e9?1793087642",
+    "thumbnailUrl": "https://cdn-img.comic-action.com/public/episode-thumbnail/12207421984001428011-887d897cf067aba4d85dbc98b07336ce?1794274671",
     "title": "北くんがかわいすぎて手に余るので、３人でシェアすることにしました。",
     "updates": [
       "2026-09-01",
@@ -112386,7 +112970,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -112918,12 +113503,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-25",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_008563_S/episodes/KC_0085630002400011_E"
+        "url": "https://comic-walker.com/detail/KC_008563_S/episodes/KC_0085630002500011_E"
       }
     ],
     "slug": "僕はまだその”感情”を知らない。",
@@ -112936,7 +113521,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -113012,21 +113598,22 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "マグコミ",
         "siteUrl": "https://magcomi.com/",
-        "url": "https://magcomi.com/episode/12207421984174948899"
+        "url": "https://magcomi.com/episode/12207421984467700151"
       }
     ],
     "slug": "僕らの旅の行く先は",
-    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984174948899-1023bf01b20e3042940db86d7f46749e?1793614465",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984467700151-7c36d1230405e89971cccfc897a181b6?1796032869",
     "title": "僕らの旅の行く先は",
     "updates": [
       "2026-09-01",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -113174,12 +113761,12 @@
   {
     "dayBits": 68,
     "firstSeen": "2026-11-03",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_021515_S/episodes/KC_0215150000400031_E"
+        "url": "https://comic-walker.com/detail/KC_021515_S/episodes/KC_0215150000500011_E"
       }
     ],
     "slug": "没落令嬢ミレイユの想定外な逆転婚~過保護すぎる侯爵様と始めるしあわせな溺愛生活~",
@@ -113192,7 +113779,8 @@
       "2026-11-14",
       "2026-11-17",
       "2026-11-21",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -113671,6 +114259,24 @@
     ]
   },
   {
+    "dayBits": 4,
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-01",
+    "sites": [
+      {
+        "name": "カドコミ",
+        "siteUrl": "https://comic-walker.com/",
+        "url": "https://comic-walker.com/detail/KC_007119_S/episodes/KC_0071190001500011_E"
+      }
+    ],
+    "slug": "魔王マーラ煩悩学園~勇者、教師に堕とされる~",
+    "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/007119/resized/53a22eb3-2ab7-4564-b25f-c3aab6e5c357.jpg",
+    "title": "魔王マーラ煩悩学園 〜勇者、教師に堕とされる〜",
+    "updates": [
+      "2026-12-01"
+    ]
+  },
+  {
     "dayBits": 8,
     "firstSeen": "2026-09-02",
     "lastSeen": "2026-09-02",
@@ -113720,12 +114326,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-10-20",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "くらげバンチ",
         "siteUrl": "https://kuragebunch.com/",
-        "url": "https://kuragebunch.com/episode/12207421983996461936"
+        "url": "https://kuragebunch.com/episode/12207421984377967585"
       }
     ],
     "slug": "魔王城の料理番~コワモテ魔族ばかりだけど、ホワイトな職場です~",
@@ -113734,7 +114340,8 @@
     "updates": [
       "2026-08-18",
       "2026-09-15",
-      "2026-10-20"
+      "2026-10-20",
+      "2026-12-01"
     ]
   },
   {
@@ -113767,7 +114374,7 @@
       }
     ],
     "slug": "魔王都市@comic",
-    "thumbnailUrl": "https://app.manga-one.com/secure/1721375898/webp/chapter/263876.webp?hash=lMsn7r3Ai4P6LdbM0nsazg&expires=1882483200",
+    "thumbnailUrl": "https://app.manga-one.com/secure/1721375898/webp/chapter/263876.webp?hash=_XnQ9pyMThWloOVIN-J9Og&expires=1882569600",
     "title": "魔王都市@comic",
     "updates": [
       "2026-08-25",
@@ -116407,12 +117014,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_007894_S/episodes/KC_0078940001200021_E"
+        "url": "https://comic-walker.com/detail/KC_007894_S/episodes/KC_0078940001300011_E"
       }
     ],
     "slug": "無限の魔術師魔力無しで平民の子と迫害された俺。実は無限の魔力持ち。",
@@ -116425,7 +117032,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -118710,12 +119318,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-10",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "くらげバンチ",
         "siteUrl": "https://kuragebunch.com/",
-        "url": "https://kuragebunch.com/episode/12207421984284476223"
+        "url": "https://kuragebunch.com/episode/12207421984382808562"
       }
     ],
     "slug": "勇者に敗北した魔王様は返り咲くために魔物ギルドを作ることにしました。",
@@ -118726,7 +119334,8 @@
       "2026-09-08",
       "2026-09-29",
       "2026-10-20",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-01"
     ]
   },
   {
@@ -119261,12 +119870,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_007184_S/episodes/KC_0071840002800011_E"
+        "url": "https://comic-walker.com/detail/KC_007184_S/episodes/KC_0071840002900011_E"
       }
     ],
     "slug": "友達んちの姉ちゃんが怖くていい人",
@@ -119278,7 +119887,8 @@
       "2026-09-15",
       "2026-10-06",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -119668,12 +120278,12 @@
   {
     "dayBits": 6,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-24",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_005582_S/episodes/KC_0055820002400021_E"
+        "url": "https://comic-walker.com/detail/KC_005582_S/episodes/KC_0055820002400031_E"
       }
     ],
     "slug": "傭兵団の料理番",
@@ -119689,7 +120299,8 @@
       "2026-10-13",
       "2026-10-20",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ]
   },
   {
@@ -119727,7 +120338,7 @@
       }
     ],
     "slug": "幼なじみの王子様がかまってくる",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2669/title_thumbnail_list_single/438560.webp?hash=2cqqcC8eDICbOALU1HMH8g&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2669/title_thumbnail_list_single/438560.webp?hash=o2Tbah_4iOHWkXQ6ABzfvA&expires=1796688000",
     "title": "幼なじみの王子様がかまってくる",
     "updates": [
       "2026-08-18",
@@ -119760,12 +120371,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-08-18",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_000676_S/episodes/KC_0006760004000021_E"
+        "url": "https://comic-walker.com/detail/KC_000676_S/episodes/KC_0006760004100011_E"
       }
     ],
     "slug": "幼なじみの高校生のあいだに肉体関係は成立するか。",
@@ -119778,7 +120389,8 @@
       "2026-10-06",
       "2026-10-20",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -119968,7 +120580,7 @@
       }
     ],
     "slug": "幼馴染との約束を果たすために百年修行した老勇者、残りの寿命で魔王を討つ",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2738/title_thumbnail_list_single/440309.webp?hash=r1UpZW3Go_mvNd2VlHXrTw&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2738/title_thumbnail_list_single/440309.webp?hash=aQR_iwNPqvneI3ZIDLlDtg&expires=1796688000",
     "title": "幼馴染との約束を果たすために百年修行した老勇者、残りの寿命で魔王を討つ",
     "updates": [
       "2026-10-27",
@@ -121233,12 +121845,12 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-17",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "カドコミ",
         "siteUrl": "https://comic-walker.com/",
-        "url": "https://comic-walker.com/detail/KC_006721_S/episodes/KC_0067210001600021_E"
+        "url": "https://comic-walker.com/detail/KC_006721_S/episodes/KC_0067210001700011_E"
       }
     ],
     "slug": "離婚前提で結婚しました",
@@ -121249,7 +121861,8 @@
       "2026-09-15",
       "2026-09-29",
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ]
   },
   {
@@ -122581,7 +123194,7 @@
   {
     "dayBits": 4,
     "firstSeen": "2026-09-01",
-    "lastSeen": "2026-11-03",
+    "lastSeen": "2026-12-01",
     "sites": [
       {
         "name": "竹コミ！",
@@ -122596,7 +123209,8 @@
       "2026-09-01",
       "2026-09-08",
       "2026-10-06",
-      "2026-11-03"
+      "2026-11-03",
+      "2026-12-01"
     ]
   },
   {
@@ -123139,7 +123753,7 @@
       }
     ],
     "slug": "恋と呼ぶにはささやかですが",
-    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2472/title_thumbnail_list_single/441767.webp?hash=OzoPojJXFsve3n8VIK6LkQ&expires=1796601600",
+    "thumbnailUrl": "https://www.ganganonline.com/secure/title/2472/title_thumbnail_list_single/441767.webp?hash=9I6LKLRuFMS8DFLXmi10lQ&expires=1796688000",
     "title": "恋と呼ぶにはささやかですが",
     "updates": [
       "2026-08-18",
