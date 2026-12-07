@@ -35925,7 +35925,7 @@
   {
     "dayBits": 127,
     "firstSeen": "2026-10-01",
-    "lastSeen": "2026-12-06",
+    "lastSeen": "2026-12-07",
     "sites": [
       {
         "name": "ツイ４",
@@ -35997,7 +35997,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ]
   },
   {
@@ -128361,6 +128362,24 @@
       "2026-09-18",
       "2026-10-16",
       "2026-11-20"
+    ]
+  },
+  {
+    "dayBits": 2,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07",
+    "sites": [
+      {
+        "name": "SHURO",
+        "siteUrl": "https://shuro.world/",
+        "url": "https://shuro.world/episode/159395/"
+      }
+    ],
+    "slug": "棕櫚の木の下で",
+    "thumbnailUrl": "https://img.shuro.world/wp-content/uploads/2023/06/14202838/shuro_thumbnail_240725_b.jpg",
+    "title": "棕櫚の木の下で",
+    "updates": [
+      "2026-12-07"
     ]
   },
   {
