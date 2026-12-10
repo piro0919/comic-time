@@ -940,12 +940,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02699/episode/409982"
+        "url": "https://pocket.shonenmagazine.com/title/02699/episode/409983"
       }
     ],
     "slug": "【ノベル】転生貴族、鑑定スキルで成り上がる~弱小領地を受け継いだので、優秀な人材を増やしていたら、最",
@@ -967,7 +967,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -2748,7 +2749,7 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-10-09",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "ヤンチャンWeb",
@@ -2762,7 +2763,8 @@
     "updates": [
       "2026-10-09",
       "2026-10-16",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -8736,16 +8738,16 @@
   {
     "dayBits": 34,
     "firstSeen": "2026-09-18",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03347/episode/446971"
+        "url": "https://pocket.shonenmagazine.com/title/03347/episode/447451"
       }
     ],
     "slug": "あくまで、婚約任務です!~宿敵公爵様はスパイ令嬢を逃がさない~",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3347/title_grid_wide_20261124142703d6d98cc7f2f19054003a018aea311413.png",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3347/title_grid_wide_2026082611413930304c363b208bce332b6a7948723559.png",
     "title": "あくまで、婚約任務です！～宿敵公爵様はスパイ令嬢を逃がさない～",
     "updates": [
       "2026-09-18",
@@ -8760,27 +8762,28 @@
       "2026-11-20",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
     "dayBits": 48,
     "firstSeen": "2026-09-03",
-    "lastSeen": "2026-12-10",
+    "lastSeen": "2026-12-11",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03344/episode/443643"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/12207421983379583793"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/03344/episode/443644"
       }
     ],
     "slug": "あくまでクジャクの話です。",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/6c210aa5b38900774e935e4f80aa3f5bf0f72b6e/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F14079602755433297556-3cc6cd943f661cac2694cc7639fb0775%3F1701220844",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3344/title_grid_wide_202608211252335fd64825ae819b7b35a08998e89d7292.png",
     "title": "あくまでクジャクの話です。",
     "updates": [
       "2026-09-03",
@@ -8800,7 +8803,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-12-04",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   {
@@ -9946,13 +9950,8 @@
   {
     "dayBits": 35,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-07",
+    "lastSeen": "2026-12-11",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02528/episode/433050"
-      },
       {
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
@@ -9962,10 +9961,15 @@
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/2550912964578695692"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/02528/episode/433515"
       }
     ],
     "slug": "アマチュアビジランテ",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/daf0c655b825603305353b16bc19a442bef4f8d5/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F2550689798676723571-8a60e9b67b7a2e622a4d93cfad3977fb%3F1722500498",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2528/title_grid_wide_20240621104215d016b439a7a3a4b18261f96562fa75e0.png",
     "title": "アマチュアビジランテ",
     "updates": [
       "2026-08-21",
@@ -10003,7 +10007,8 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-11"
     ]
   },
   {
@@ -11020,7 +11025,7 @@
   {
     "dayBits": 38,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -11035,7 +11040,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02168/episode/388138"
+        "url": "https://pocket.shonenmagazine.com/title/02168/episode/388683"
       }
     ],
     "slug": "アンダーニンジャ",
@@ -11073,7 +11078,8 @@
       "2026-11-24",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -16402,12 +16408,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02553/episode/397871"
+        "url": "https://pocket.shonenmagazine.com/title/02553/episode/397872"
       }
     ],
     "slug": "おれはキャプテン",
@@ -16429,7 +16435,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -17075,22 +17082,23 @@
   {
     "dayBits": 96,
     "firstSeen": "2026-09-11",
-    "lastSeen": "2026-11-13",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03062/episode/443729"
+        "url": "https://pocket.shonenmagazine.com/title/03062/episode/445164"
       }
     ],
     "slug": "お前がヤったんだろ!",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3062/title_grid_wide_20261102111600ca77404710676a06e4d20032945fbe22.png",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3062/title_grid_wide_202601211730393c4fd4d65dd9f3a8e3da84d8d6441586.png",
     "title": "お前がヤったんだろ！",
     "updates": [
       "2026-09-11",
       "2026-10-09",
       "2026-11-07",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-12-11"
     ]
   },
   {
@@ -21535,12 +21543,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03238/episode/438843"
+        "url": "https://pocket.shonenmagazine.com/title/03238/episode/438844"
       }
     ],
     "slug": "クロエマ",
@@ -21562,7 +21570,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -22426,13 +22435,8 @@
   {
     "dayBits": 50,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-12-10",
+    "lastSeen": "2026-12-11",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02223/episode/439907"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
@@ -22442,10 +22446,15 @@
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
         "url": "https://yanmaga.jp/comics/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%83%89%E3%83%AD%E3%83%83%E3%83%97"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/02223/episode/440172"
       }
     ],
     "slug": "ゴールデンドロップ",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1746.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2223/title_grid_wide_20230526130803b588218204988a97c4a3c5ff2b2542c4.png",
     "title": "ゴールデンドロップ",
     "updates": [
       "2026-08-17",
@@ -22486,7 +22495,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-07",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   {
@@ -25488,12 +25498,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-11-20",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03371/episode/446383"
+        "url": "https://pocket.shonenmagazine.com/title/03371/episode/446384"
       }
     ],
     "slug": "さよなら私のクズ旦那",
@@ -25502,7 +25512,8 @@
     "updates": [
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -26272,12 +26283,12 @@
   {
     "dayBits": 48,
     "firstSeen": "2026-09-11",
-    "lastSeen": "2026-12-10",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03340/episode/443825"
+        "url": "https://pocket.shonenmagazine.com/title/03340/episode/447450"
       }
     ],
     "slug": "シにかけ少女と蜘蛛王子",
@@ -26295,7 +26306,8 @@
       "2026-11-20",
       "2026-11-27",
       "2026-12-04",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   {
@@ -34785,12 +34797,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-09-25",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03073/episode/441126"
+        "url": "https://pocket.shonenmagazine.com/title/03073/episode/442330"
       }
     ],
     "slug": "とことんクズな渡良瀬なのに",
@@ -34801,7 +34813,8 @@
       "2026-10-09",
       "2026-10-23",
       "2026-11-13",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -42858,12 +42871,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-09-25",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02136/episode/440485"
+        "url": "https://pocket.shonenmagazine.com/title/02136/episode/375655"
       }
     ],
     "slug": "ブレス",
@@ -42872,7 +42885,8 @@
     "updates": [
       "2026-09-25",
       "2026-10-23",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -46043,7 +46057,7 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -46053,7 +46067,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02040/episode/369948"
+        "url": "https://pocket.shonenmagazine.com/title/02040/episode/369949"
       }
     ],
     "slug": "みなみけ",
@@ -46075,7 +46089,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -48506,12 +48521,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03052/episode/437290"
+        "url": "https://pocket.shonenmagazine.com/title/03052/episode/438925"
       }
     ],
     "slug": "やわはだに春雷",
@@ -48528,7 +48543,8 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -48770,7 +48786,7 @@
   {
     "dayBits": 34,
     "firstSeen": "2026-08-24",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "ヤンマガWeb",
@@ -48785,7 +48801,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03410/episode/447412"
+        "url": "https://pocket.shonenmagazine.com/title/03410/episode/447414"
       }
     ],
     "slug": "ゆーあーすらっがー",
@@ -48800,7 +48816,8 @@
       "2026-11-02",
       "2026-11-16",
       "2026-11-30",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -62582,12 +62599,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03285/episode/447447"
+        "url": "https://pocket.shonenmagazine.com/title/03285/episode/446968"
       }
     ],
     "slug": "俺聖女~俺が聖女でお前が悪役令嬢最強タッグで乙女ゲーム完全攻略いたしますわ~",
@@ -62603,7 +62620,8 @@
       "2026-10-23",
       "2026-11-13",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -68175,12 +68193,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-28",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02969/episode/440023"
+        "url": "https://pocket.shonenmagazine.com/title/02969/episode/440024"
       }
     ],
     "slug": "義姉の代わりに、余命一年と言われる侯爵子息様と婚約することになりました",
@@ -68193,7 +68211,8 @@
       "2026-10-09",
       "2026-10-23",
       "2026-11-13",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -70048,12 +70067,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03317/episode/446969"
+        "url": "https://pocket.shonenmagazine.com/title/03317/episode/447448"
       }
     ],
     "slug": "極悪令嬢は仁義を貫く",
@@ -70074,7 +70093,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -70164,12 +70184,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-10-23",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03370/episode/445206"
+        "url": "https://pocket.shonenmagazine.com/title/03370/episode/445207"
       }
     ],
     "slug": "極妻デイズ~極道三兄弟にせまられてます~",
@@ -70182,7 +70202,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -74260,12 +74281,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03352/episode/446973"
+        "url": "https://pocket.shonenmagazine.com/title/03352/episode/447452"
       }
     ],
     "slug": "孤立していた私が、七聖騎士から一人を選ぶなんて無理です!",
@@ -74275,7 +74296,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -79412,12 +79434,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-13",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03070/episode/443969"
+        "url": "https://pocket.shonenmagazine.com/title/03070/episode/444420"
       }
     ],
     "slug": "最強出戻り中年冒険者は、いまさら命なんてかけたくない",
@@ -79429,7 +79451,8 @@
       "2026-10-02",
       "2026-10-16",
       "2026-10-30",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-12-11"
     ]
   },
   {
@@ -81060,12 +81083,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-28",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02321/episode/441120"
+        "url": "https://pocket.shonenmagazine.com/title/02321/episode/443853"
       }
     ],
     "slug": "山口くんはワルくない",
@@ -81076,7 +81099,8 @@
       "2026-09-11",
       "2026-09-25",
       "2026-10-09",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -81634,12 +81658,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02706/episode/440521"
+        "url": "https://pocket.shonenmagazine.com/title/02706/episode/440777"
       }
     ],
     "slug": "始末屋ソウジ",
@@ -81656,7 +81680,8 @@
       "2026-10-30",
       "2026-11-06",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -82423,12 +82448,12 @@
   {
     "dayBits": 96,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-20",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03321/episode/446333"
+        "url": "https://pocket.shonenmagazine.com/title/03321/episode/446750"
       }
     ],
     "slug": "死に戻り聖女は毒家族と決別する~未来を変えたら、狂暴王子様の溺愛が待ってました!~",
@@ -82447,7 +82472,8 @@
       "2026-10-30",
       "2026-10-31",
       "2026-11-13",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-12-11"
     ]
   },
   {
@@ -85190,13 +85216,8 @@
   {
     "dayBits": 51,
     "firstSeen": "2026-08-17",
-    "lastSeen": "2026-12-07",
+    "lastSeen": "2026-12-11",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02818/episode/443578"
-      },
       {
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
@@ -85206,10 +85227,15 @@
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
         "url": "https://yanmaga.jp/comics/%E7%A4%BE%E9%95%B7%E3%81%A8%E9%85%92%E3%81%A8%E6%98%9F"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/02818/episode/443943"
       }
     ],
     "slug": "社長と酒と星",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/2162.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2818/title_grid_wide_20250508170414059e5694a1852d00837db8c60945d7fb.png",
     "title": "社長と酒と星",
     "updates": [
       "2026-08-17",
@@ -85259,7 +85285,8 @@
       "2026-11-30",
       "2026-12-04",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-11"
     ]
   },
   {
@@ -86083,12 +86110,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03376/episode/446755"
+        "url": "https://pocket.shonenmagazine.com/title/03376/episode/446972"
       }
     ],
     "slug": "酒乱令嬢のやらかし~政略結婚前にヤケ酒、気がつくと冷酷な婚約者とドラゴンの巣の中~",
@@ -86099,7 +86126,8 @@
       "2026-11-06",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -86877,19 +86905,20 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-11-13",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03032/episode/431798"
+        "url": "https://pocket.shonenmagazine.com/title/03032/episode/438000"
       }
     ],
     "slug": "終電後は甘いキスして",
     "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3032/title_grid_wide_2025101516451361d93b98ca0f56805d02f5e95b1a10ad.png",
     "title": "終電後は甘いキスして",
     "updates": [
-      "2026-11-13"
+      "2026-11-13",
+      "2026-12-11"
     ]
   },
   {
@@ -93039,21 +93068,21 @@
   {
     "dayBits": 44,
     "firstSeen": "2026-08-19",
-    "lastSeen": "2026-12-09",
+    "lastSeen": "2026-12-11",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03045/episode/428035"
-      },
       {
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
         "url": "https://yanmaga.jp/comics/%E4%BA%BA%E5%A6%BB%E3%81%AE%E5%94%87%E3%81%AF%E7%BC%B6%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8F%E3%82%A4%E3%81%AE%E5%91%B3%E3%81%8C%E3%81%97%E3%81%A6"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/03045/episode/428036"
       }
     ],
     "slug": "人妻の唇は缶チューハイの味がして",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1176.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3045/title_grid_wide_2025101613585845daec7785d5ad614591f3d1b3898cc3.png",
     "title": "人妻の唇は缶チューハイの味がして",
     "updates": [
       "2026-08-19",
@@ -93087,7 +93116,8 @@
       "2026-11-27",
       "2026-12-02",
       "2026-12-04",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-11"
     ]
   },
   {
@@ -93191,12 +93221,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-09-11",
-    "lastSeen": "2026-11-13",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02826/episode/443732"
+        "url": "https://pocket.shonenmagazine.com/title/02826/episode/445163"
       }
     ],
     "slug": "人生逆転ダンジョン",
@@ -93205,7 +93235,8 @@
     "updates": [
       "2026-09-11",
       "2026-10-09",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-12-11"
     ]
   },
   {
@@ -93890,12 +93921,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02859/episode/419014"
+        "url": "https://pocket.shonenmagazine.com/title/02859/episode/419015"
       }
     ],
     "slug": "水無月家の許嫁~十六歳の誕生日、本家の当主が迎えに来ました。~",
@@ -93917,7 +93948,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -98076,12 +98108,12 @@
   {
     "dayBits": 96,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02661/episode/438932"
+        "url": "https://pocket.shonenmagazine.com/title/02661/episode/438933"
       }
     ],
     "slug": "戦場の聖女~妹の代わりに公爵騎士に嫁ぐことになりましたが、今は幸せです~",
@@ -98104,7 +98136,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -98775,16 +98808,16 @@
   {
     "dayBits": 33,
     "firstSeen": "2026-09-04",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03331/episode/446752"
+        "url": "https://pocket.shonenmagazine.com/title/03331/episode/447449"
       }
     ],
     "slug": "疎まれ宮女は龍王に愛される",
-    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3331/title_grid_wide_20261125112045fe75122d1b62dbdb092e8a2792f30aa6.png",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/3331/title_grid_wide_202607241218438812412884d9dbc34854f76365ecd227.png",
     "title": "疎まれ宮女は龍王に愛される",
     "updates": [
       "2026-09-04",
@@ -98800,7 +98833,8 @@
       "2026-11-20",
       "2026-11-27",
       "2026-11-29",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -101409,12 +101443,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03230/episode/439181"
+        "url": "https://pocket.shonenmagazine.com/title/03230/episode/439182"
       }
     ],
     "slug": "断罪される公爵令嬢、生まれ変わってラスボスの王妃様の子どもになります",
@@ -101435,7 +101469,8 @@
       "2026-11-06",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -103583,12 +103618,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02768/episode/410320"
+        "url": "https://pocket.shonenmagazine.com/title/02768/episode/410321"
       }
     ],
     "slug": "釣りキチ三平",
@@ -103610,7 +103645,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -104281,12 +104317,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02952/episode/423640"
+        "url": "https://pocket.shonenmagazine.com/title/02952/episode/423641"
       }
     ],
     "slug": "鉄腕ガール",
@@ -104308,7 +104344,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -115789,21 +115826,21 @@
   {
     "dayBits": 96,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-11",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02464/episode/438265"
-      },
       {
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
         "url": "https://yanmaga.jp/comics/%E5%B9%B3%E6%88%90%E6%95%97%E6%AE%8B%E5%85%B5%E3%81%99%E3%81%BF%E3%82%8C%E3%81%A1%E3%82%83%E3%82%93"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/02464/episode/438668"
       }
     ],
     "slug": "平成敗残兵すみれちゃん",
-    "thumbnailUrl": "https://eh96lnrmau.user-space.cdn.idcfcloud.net/thumbnail/book/1894.jpg?auto=webp&width=400",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2464/title_grid_wide_20240115110210610e8765dec660025ca1ee904dfdc15d.png",
     "title": "平成敗残兵すみれちゃん",
     "updates": [
       "2026-08-21",
@@ -115820,7 +115857,8 @@
       "2026-11-21",
       "2026-11-27",
       "2026-11-28",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-11"
     ]
   },
   {
@@ -115930,13 +115968,8 @@
   {
     "dayBits": 48,
     "firstSeen": "2026-08-20",
-    "lastSeen": "2026-12-10",
+    "lastSeen": "2026-12-11",
     "sites": [
-      {
-        "name": "マガポケ",
-        "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02277/episode/440110"
-      },
       {
         "name": "ヤンマガWeb",
         "siteUrl": "https://yanmaga.jp/",
@@ -115946,10 +115979,15 @@
         "name": "コミックDAYS",
         "siteUrl": "https://comic-days.com/",
         "url": "https://comic-days.com/episode/12207421984593205712"
+      },
+      {
+        "name": "マガポケ",
+        "siteUrl": "https://pocket.shonenmagazine.com/",
+        "url": "https://pocket.shonenmagazine.com/title/02277/episode/440360"
       }
     ],
     "slug": "平和の国の島崎へ",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/986825877f1699cc238b58647b32753327174e38/enlarge=0;height=274;no_unsharpmask=1;type=max;variable_params=height,width;version=1;width=448/https%3A%2F%2Fcdn-img.comic-days.com%2Fpublic%2Fseries-thumbnail%2F3270375685371337702-7cf746515f971f1ca3ab1ea967fc44c3%3F1722417407",
+    "thumbnailUrl": "https://mgpk-cdn.magazinepocket.com/static/titles/2277/title_grid_wide_20230615161354c5a519f1bd887007e9db76f658382b6e.png",
     "title": "平和の国の島崎へ",
     "updates": [
       "2026-08-20",
@@ -115976,7 +116014,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-12-03",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   {
@@ -121505,12 +121544,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03383/episode/447172"
+        "url": "https://pocket.shonenmagazine.com/title/03383/episode/447173"
       }
     ],
     "slug": "漫画編集者が会社を辞めて田舎暮らしをしたら異世界だった件",
@@ -121518,7 +121557,8 @@
     "title": "漫画編集者が会社を辞めて田舎暮らしをしたら異世界だった件",
     "updates": [
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -122388,7 +122428,7 @@
   {
     "dayBits": 45,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "コミックDAYS",
@@ -122398,7 +122438,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02694/episode/423757"
+        "url": "https://pocket.shonenmagazine.com/title/02694/episode/424306"
       }
     ],
     "slug": "無敗のふたり",
@@ -122428,7 +122468,8 @@
       "2026-11-20",
       "2026-11-27",
       "2026-12-02",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ]
   },
   {
@@ -127184,7 +127225,7 @@
   {
     "dayBits": 48,
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "コミックDAYS",
@@ -127194,7 +127235,7 @@
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/02182/episode/443218"
+        "url": "https://pocket.shonenmagazine.com/title/02182/episode/443219"
       }
     ],
     "slug": "竜医のルカ",
@@ -127212,7 +127253,8 @@
       "2026-10-30",
       "2026-11-13",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -128524,12 +128566,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-08-28",
-    "lastSeen": "2026-11-27",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03152/episode/446748"
+        "url": "https://pocket.shonenmagazine.com/title/03152/episode/446967"
       }
     ],
     "slug": "麗しババアは孫が欲しい!",
@@ -128543,7 +128585,8 @@
       "2026-10-30",
       "2026-11-13",
       "2026-11-20",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-11"
     ]
   },
   {
@@ -129732,12 +129775,12 @@
   {
     "dayBits": 32,
     "firstSeen": "2026-09-11",
-    "lastSeen": "2026-11-13",
+    "lastSeen": "2026-12-11",
     "sites": [
       {
         "name": "マガポケ",
         "siteUrl": "https://pocket.shonenmagazine.com/",
-        "url": "https://pocket.shonenmagazine.com/title/03024/episode/443753"
+        "url": "https://pocket.shonenmagazine.com/title/03024/episode/445177"
       }
     ],
     "slug": "歪みの虜",
@@ -129746,7 +129789,8 @@
     "updates": [
       "2026-09-11",
       "2026-10-09",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-12-11"
     ]
   },
   {
