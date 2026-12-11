@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.kkweb.comictime",
       "sha256_cert_fingerprints": [
-        "4C:3C:E8:28:A3:DE:0C:D5:1F:55:2F:3F:75:70:BB:A6:2A:37:D2:9D:8B:9E:02:E9:96:97:42:71:42:89:88:F1"
+        "4C:3C:E8:28:A3:DE:0C:D5:1F:55:2F:3F:75:70:BB:A6:2A:37:D2:9D:8B:9E:02:E9:96:97:42:71:42:89:88:F1",
+        "ED:B3:B9:38:E9:1F:2B:09:40:6F:CC:E7:11:A8:93:60:DE:EC:93:21:BD:7F:32:3E:FA:2E:15:2D:B7:57:42:5E"
       ]
     }
   }
