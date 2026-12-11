@@ -7,6 +7,7 @@ import { ThemeProvider } from "next-themes";
 import { Noto_Sans_JP } from "next/font/google";
 import { Suspense } from "react";
 import favoritesKey from "@/lib/favoritesKey";
+import markApp from "@/lib/markApp";
 import siteOrigin from "@/lib/siteOrigin";
 import AccountSession from "./_components/AccountSession";
 import AccountSync from "./_components/AccountSync";
@@ -91,6 +92,7 @@ export default function RootLayout({
     <html lang="ja" suppressHydrationWarning={true}>
       <body className={notoSansJP.className}>
         <script dangerouslySetInnerHTML={{ __html: markFavorites }} />
+        <script dangerouslySetInnerHTML={{ __html: markApp }} />
         <ThemeProvider>
           <AccountSession>
             <LocalState>

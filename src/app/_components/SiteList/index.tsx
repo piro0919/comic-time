@@ -18,7 +18,7 @@ export default function SiteList({ sites }: SiteListProps): React.JSX.Element {
         {sites.map((site, index) => (
           <li className={styles.card} key={site.slug}>
             <Link className={styles.cardLink} href={siteHref(site.slug)}>
-              <div className={styles.cover}>
+              <div className={styles.cover} data-artwork={true}>
                 <Image
                   alt=""
                   fill={true}

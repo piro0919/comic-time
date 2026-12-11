@@ -158,3 +158,18 @@ textarea:focus-visible,
 [data-fav="1"] [data-home-view="today"] {
   display: none;
 }
+
+/*
+ * Android アプリの中では、出版社の表紙とサイトの絵を出さない。
+ * Google Play の知的財産ポリシーが、許可のない本の表紙やコミックの絵を
+ * 違反の例に挙げているため。印は layout.tsx の markApp が付ける。
+ * サイトのファビコンは枠の中でも span に包まれているので、ここには当たらない。
+ */
+
+[data-app="android"] [data-artwork] {
+  background: url("/no-image.png") center / cover;
+}
+
+[data-app="android"] [data-artwork] > img {
+  visibility: hidden;
+}

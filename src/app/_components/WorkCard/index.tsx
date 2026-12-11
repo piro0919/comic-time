@@ -99,7 +99,7 @@ export default function WorkCard({
 
   return (
     <li className={clsx(styles.card, read && styles.isOpened, className)}>
-      <div className={styles.cover}>
+      <div className={styles.cover} data-artwork={true}>
         <Image
           alt=""
           fill={true}

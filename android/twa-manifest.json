@@ -12,7 +12,7 @@
   "navigationDividerColorDark": "#000000",
   "backgroundColor": "#88CBFB",
   "enableNotifications": false,
-  "startUrl": "/",
+  "startUrl": "/?app=android",
   "iconUrl": "https://comictime.kkweb.io/icon-512x512.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": {

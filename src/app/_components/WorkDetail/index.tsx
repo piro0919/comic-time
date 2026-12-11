@@ -39,7 +39,7 @@ export default function WorkDetail({
   return (
     <div className={styles.container}>
       <header className={styles.head}>
-        <div className={styles.cover}>
+        <div className={styles.cover} data-artwork={true}>
           <Image
             alt=""
             fill={true}
