@@ -345,7 +345,7 @@
     "foundAt": "00:06",
     "siteName": "少年ジャンプ＋",
     "siteUrl": "https://shonenjumpplus.com/",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/3aa14a40aa420b88272b28dc33dc12405869ec00/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257537918713-7896938bb2d93d357abd03fb044dbae0%3F1796698258",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/e6144284e8c7f841b7d667816fc4e0ad22679299/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191257537918713-7896938bb2d93d357abd03fb044dbae0%3F1796964363",
     "title": "うつろうカノジョたち",
     "url": "https://shonenjumpplus.com/episode/9253191258174208624"
   },
@@ -356,6 +356,15 @@
     "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/a8886320c2d3f3a4c39dafc9adc33b260ae1ed4a/enlarge=0;height=600;no_unsharpmask=1;quality=90;version=1;width=600/https%3A%2F%2Fcdn-img.tonarinoyj.jp%2Fpublic%2Fseries-thumbnail%2F4856001361011365588-b67f995f15ace291544c1cad501b7f9e%3F1777598082",
     "title": "ウマ娘 プリティーダービー スターブロッサム",
     "url": "https://tonarinoyj.jp/episode/12207421984570878717"
+  },
+  {
+    "foundAt": "16:45",
+    "siteName": "竹コミ！",
+    "siteUrl": "https://takecomic.jp/",
+    "thumbnailUrl": "https://cdn-public.comici.jp/series/473271/202512022011485660838142A3882F81E80EAB63EBB2ECACF-sm.webp",
+    "title": "うめともものふつうの暮らし",
+    "url": "https://takecomic.jp/episodes/5ef81952a4b7f",
+    "workUrl": "https://takecomic.jp/series/4837b13228cb2/new"
   },
   {
     "foundAt": "00:06",
@@ -472,6 +481,14 @@
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/007193/resized/94ee83e9-f132-4d82-b0a0-ce9ff124b946.jpg",
     "title": "ガラノノガラ",
     "url": "https://comic-walker.com/detail/KC_007193_S/episodes/KC_0071930001200031_E"
+  },
+  {
+    "foundAt": "16:45",
+    "siteName": "マグコミ",
+    "siteUrl": "https://magcomi.com/",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/12207421984540731863-fcf33b8fb81606ec21e684678a0aed4c?1796965584",
+    "title": "カルチョな執事",
+    "url": "https://magcomi.com/episode/12207421984540731863"
   },
   {
     "foundAt": "00:06",
@@ -639,7 +656,7 @@
     "foundAt": "00:06",
     "siteName": "少年ジャンプ＋",
     "siteUrl": "https://shonenjumpplus.com/",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/65d7f4a3dc44f6406848df8e3a7d15134166141b/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589371816409-81b20c59a295660842a06809feacc910%3F1796698490",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/cedd4341daece0ba0a79dcc0d00277934f5c6ef0/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107419589371816409-81b20c59a295660842a06809feacc910%3F1796964363",
     "title": "サナギの心臓",
     "url": "https://shonenjumpplus.com/episode/9253191258174208677"
   },
@@ -1139,6 +1156,14 @@
     "url": "https://www.sunday-webry.com/episode/12207421984637590371"
   },
   {
+    "foundAt": "16:45",
+    "siteName": "マグコミ",
+    "siteUrl": "https://magcomi.com/",
+    "thumbnailUrl": "https://cdn-img.magcomi.com/public/episode-thumbnail/3270296674393838948-f02da257ed460b396505664bb0eb0bd4?1796967419",
+    "title": "まもって守護月天！",
+    "url": "https://magcomi.com/episode/3270296674393838948"
+  },
+  {
     "foundAt": "12:06",
     "siteName": "マグコミ",
     "siteUrl": "https://magcomi.com/",
@@ -1398,6 +1423,15 @@
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/002884/resized/3d51fb96-f280-460a-b66e-8cdb34d7c224.jpg",
     "title": "悪役をやめたら義弟に溺愛されました",
     "url": "https://comic-walker.com/detail/KC_002884_S/episodes/KC_0028840002100031_E"
+  },
+  {
+    "foundAt": "16:45",
+    "siteName": "ツイ４",
+    "siteUrl": "https://sai-zen-sen.jp/comics/twi4/",
+    "thumbnailUrl": "https://sai-zen-sen.jp/comics/twi4/yojouhan/res/images/cover.png",
+    "title": "悪役令嬢の四畳半",
+    "url": "https://sai-zen-sen.jp/comics/twi4/yojouhan/0618.html",
+    "workUrl": "https://sai-zen-sen.jp/comics/twi4/yojouhan/"
   },
   {
     "foundAt": "11:48",
@@ -1722,6 +1756,15 @@
     "url": "https://comic-walker.com/detail/KC_008719_S/episodes/KC_0087190000800011_E"
   },
   {
+    "foundAt": "16:45",
+    "siteName": "竹コミ！",
+    "siteUrl": "https://takecomic.jp/",
+    "thumbnailUrl": "https://cdn-public.comici.jp/series/1646812/20250911132648382F0814F4E8E8612729B3B12B6BA3F691D-sm.webp",
+    "title": "義妹新婚 距離感おかしい義理の妹がグイグイくるんだが!?",
+    "url": "https://takecomic.jp/episodes/e96b5e6cc5ed9",
+    "workUrl": "https://takecomic.jp/series/2a4444d4d4c42/new"
+  },
+  {
     "foundAt": "11:48",
     "siteName": "カドコミ",
     "siteUrl": "https://comic-walker.com/",
@@ -1778,6 +1821,15 @@
     "url": "https://zerosumonline.com/detail/nekomede"
   },
   {
+    "foundAt": "16:45",
+    "siteName": "竹コミ！",
+    "siteUrl": "https://takecomic.jp/",
+    "thumbnailUrl": "https://cdn-public.comici.jp/series/2335374/2026021316550558454EA36FF0083B7FEB99BE7A37C538BB7-sm.webp",
+    "title": "月見野カルマはあくまで僕のペットなのに",
+    "url": "https://takecomic.jp/episodes/6df0ececdb4fb",
+    "workUrl": "https://takecomic.jp/series/c7d146576ad06/new"
+  },
+  {
     "foundAt": "11:48",
     "siteName": "カドコミ",
     "siteUrl": "https://comic-walker.com/",
@@ -1800,6 +1852,15 @@
     "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/b4be75d929458ca0daefd614aebbe3ff3dcfef2b/enlarge=0;height=738;no_unsharpmask=1;quality=90;version=1;width=1040/https%3A%2F%2Fcdn-img.www.sunday-webry.com%2Fpublic%2Fseries-sub-thumbnail-vertical-with-logo%2F2551460909732971327-6d4667e3385c13b8dfd89120d62aecbe%3F1761116410",
     "title": "元弟子が魔王になったせいで、勇者に連行されました。",
     "url": "https://www.sunday-webry.com/episode/12207421984637700462"
+  },
+  {
+    "foundAt": "16:45",
+    "siteName": "竹コミ！",
+    "siteUrl": "https://takecomic.jp/",
+    "thumbnailUrl": "https://cdn-public.comici.jp/series/2389395/2026030517184628416A674B0AEFE7550793D20A592B2F5FE-sm.webp",
+    "title": "元魔法少女のお姉さんは恋を知りたい",
+    "url": "https://takecomic.jp/episodes/d700929b2cce2",
+    "workUrl": "https://takecomic.jp/series/d3c3bafb0c9f7/new"
   },
   {
     "foundAt": "12:06",
@@ -2225,7 +2286,7 @@
     "foundAt": "00:06",
     "siteName": "少年ジャンプ＋",
     "siteUrl": "https://shonenjumpplus.com/",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/2a7212a30a7a716ae9a132bc653ba09a0d4d0ca1/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912912919707-39f6dec062d4bff6187b2a46d9909738%3F1796361470",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/e5c5712f206ed076dea777d7aa769d9b0b45bddf/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17107094912912919707-39f6dec062d4bff6187b2a46d9909738%3F1796964363",
     "title": "春雷卓球",
     "url": "https://shonenjumpplus.com/episode/9253191258174208658"
   },
@@ -2405,7 +2466,7 @@
     "foundAt": "00:06",
     "siteName": "少年ジャンプ＋",
     "siteUrl": "https://shonenjumpplus.com/",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/d3da170f6a3048a2a47579ed23c5207ca2521913/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896605-c9284fb80e546170835b40a9240660b3%3F1796361470",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/45b982a7202fe092ebee3b855dbcec302cf8040f/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F9253191254046896605-c9284fb80e546170835b40a9240660b3%3F1796964363",
     "title": "世界を繋ぎ尽くすインターネット巫女",
     "url": "https://shonenjumpplus.com/episode/9253191258174208709"
   },
@@ -2683,7 +2744,7 @@
     "foundAt": "00:06",
     "siteName": "少年ジャンプ＋",
     "siteUrl": "https://shonenjumpplus.com/",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/93d59e60b4b5e30ed17b63a6948fc3139670c047/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371892804232067-101af8496e268d2191b8042f523f9f7c%3F1796361470",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/3c09e8be48d60f6611caa1d36bea7fdd354f8ed0/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F17106371892804232067-101af8496e268d2191b8042f523f9f7c%3F1796964363",
     "title": "天傍台閣",
     "url": "https://shonenjumpplus.com/episode/9253191258174208643"
   },
@@ -2745,6 +2806,15 @@
     "title": "凍牌 ～コールドガール～",
     "url": "https://youngchampion.jp/episodes/de203c50d847c",
     "workUrl": "https://youngchampion.jp/series/4064236c04e86"
+  },
+  {
+    "foundAt": "16:45",
+    "siteName": "竹コミ！",
+    "siteUrl": "https://takecomic.jp/",
+    "thumbnailUrl": "https://cdn-public.comici.jp/series/1646812/20250911134733830327460F7814AD22F4F0B8584DB0A6DC5-sm.webp",
+    "title": "島崎奈々＠お仕事募集中",
+    "url": "https://takecomic.jp/episodes/aa662d8e02131",
+    "workUrl": "https://takecomic.jp/series/13debe562e848/new"
   },
   {
     "foundAt": "12:06",
@@ -2840,7 +2910,7 @@
     "foundAt": "00:06",
     "siteName": "少年ジャンプ＋",
     "siteUrl": "https://shonenjumpplus.com/",
-    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/8a9c7ce41dc6c78389cafea38d61ac01480314fb/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550206-00e6ee049e401f468b607e0686c4797f%3F1796361470",
+    "thumbnailUrl": "https://cdn-scissors.gigaviewer.com/image/scale/ac577e8613128099780095a4afab7e9d8c2cc574/enlarge=0;height=482;no_unsharpmask=1;quality=90;version=1;width=482/https%3A%2F%2Fcdn-ak-img.shonenjumpplus.com%2Fpublic%2Fseries-thumbnail%2F10833497643049550206-00e6ee049e401f468b607e0686c4797f%3F1796964363",
     "title": "猫田びより",
     "url": "https://shonenjumpplus.com/episode/9253191258174208692"
   },
@@ -2868,6 +2938,15 @@
     "thumbnailUrl": "https://cdn.comic-walker.com/integration/cdpf/resources/021615/resized/e6dcde14-7e49-4114-9962-870a1f43ad4e.jpg",
     "title": "伯爵家の五男ですが、婿入りして公爵になりました。 前世知識で領地を復興して嫁や家臣と幸せになります",
     "url": "https://comic-walker.com/detail/KC_021615_S/episodes/KC_0216150000300011_E"
+  },
+  {
+    "foundAt": "16:45",
+    "siteName": "竹コミ！",
+    "siteUrl": "https://takecomic.jp/",
+    "thumbnailUrl": "https://cdn-public.comici.jp/series/1646812/202509111348243142B6CCF5428F5306D13CFB5E1B45964BC-sm.webp",
+    "title": "白き乙女の人狼",
+    "url": "https://takecomic.jp/episodes/f019f1c0a69f9",
+    "workUrl": "https://takecomic.jp/series/d8e8c084c4c6c/new"
   },
   {
     "foundAt": "11:48",
@@ -2918,6 +2997,15 @@
     "title": "姫様、ご乱心！～天才教育係（俺）の生存戦略はキュートな姫様のドＳ化でした～",
     "url": "https://youngchampion.jp/episodes/7732d28c4f97f",
     "workUrl": "https://youngchampion.jp/series/d2b4b93c8a501"
+  },
+  {
+    "foundAt": "16:45",
+    "siteName": "竹コミ！",
+    "siteUrl": "https://takecomic.jp/",
+    "thumbnailUrl": "https://cdn-public.comici.jp/series/1646812/20250911135000213CA5E859D98B5BA418C513B888792DDAD-sm.webp",
+    "title": "百合神さまの言うとおり！",
+    "url": "https://takecomic.jp/episodes/1f3ae10cfa46a",
+    "workUrl": "https://takecomic.jp/series/5b8e11d2274cc/new"
   },
   {
     "foundAt": "00:06",
