@@ -27,13 +27,23 @@
   font-size: 1.5rem;
   font-weight: 700;
   margin-top: var(--space-4);
+  /* 住所の # で飛んだとき、上に貼り付いた見出しの帯に隠れないようにする */
+  scroll-margin-top: 12rem;
+}
+
+.body ul,
+.body ol {
+  display: grid;
+  gap: var(--space-1);
+  padding-inline-start: 1.5em;
 }
 
 .body ul {
-  display: grid;
-  gap: var(--space-1);
   list-style: disc;
-  padding-inline-start: 1.5em;
+}
+
+.body ol {
+  list-style: decimal;
 }
 
 .body a {
