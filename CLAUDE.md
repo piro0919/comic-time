@@ -192,9 +192,11 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
   スクリーンショットは本番ビルドをアプリの見た目（`?app=android`）で 360×640・3倍で撮った3枚（曜日の一覧、作品ページ、検索）。
   設定の画面はサイトのロゴが並ぶので載せていない。説明文には掲載サイトの名前を出さず、各サイトの運営元と関係がないこと、
   権利は作者と出版社にあることを書いた。掲載サイトの数や機能を変えたら、掲載情報も直す
+- AI アセットの申告は、アイコンとフィーチャー グラフィックに AI のラベルを付けた（キャラクターの絵は AI で作ったと本人に確かめた）。スクリーンショットは付けていない
 - `public/.well-known/assetlinks.json` には、手元のアップロード鍵（4C:3C…88:F1）と Play App Signing の署名鍵（ED:B3…42:5E、
   Play Console の「アプリの署名」の Digital Asset Links の欄で確認）の2つを載せている。どちらかが欠けると、そのアプリは上部に URL のバーが出る
 - 2023-11-13 以降に作った個人アカウントなので、本番の前に12人以上・14日間続けてのクローズドテストが要る。
   2026-12-11 に `android/app-release-bundle.aab`（versionCode 2・1.0.1、対象 SDK 36）を「Alpha」トラックへ上げ、
   リリース「2 (1.0.1)」を保存した。配信国は全178か国。テスターは Google グループ `testers-community@googlegroups.com`
-  （相互テストのアプリ「12 Testers - Testers Community」で集める）、フィードバックの宛先は GitHub の Issues
+  （相互テストのアプリ「12 Testers - Testers Community」で集める）、フィードバックの宛先は GitHub の Issues。
+  同じ日に、これと掲載情報・アプリのコンテンツを合わせた15件を審査に送った
