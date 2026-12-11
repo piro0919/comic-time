@@ -163,3 +163,33 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
   変えたら、両方の本文と最終更新日を直す。入り口は設定の画面の一番下。問い合わせ先は GitHub の Issues（`src/lib/legal.ts`）
 - 端末をまたぐ受け渡しは、以前は共有リンクとQRで行っていた。ログインの同期に置き換えて削除した。
   ログインしない人は端末を移せない
+
+### Google Play での公開
+
+個人の開発者アカウント「kkweb」（ID 6390514651088296239、所有者 `kk.web.kawamura@gmail.com`）の2本目として出している。
+1本目のマガオで踏んだ手順と落とし穴は `../magao/CLAUDE.md` の「Google Play での公開」にある。
+
+- 2026-12-11 にアプリ「ComicTime」を作成した（アプリ ID 4976017797488109174、パッケージ名 `io.kkweb.comictime`、既定の言語は日本語、アプリ・無料、自動保護は ON のまま）
+- **アプリの中では出版社の表紙の絵を出さない。** Play の知的財産ポリシー（answer/9888072）が、許可のない本の表紙やコミックの絵を
+  違反の例に挙げているため。TWA の開始 URL を `/?app=android` にし、`src/lib/markApp.ts` の小さなスクリプトが
+  その印か `android-app://io.kkweb.comictime` の参照元を見て `<html data-app="android">` を付ける。
+  CSS が `[data-artwork]` の絵を no-image に差し替え、`<img>` は `display: none` にして取りに行かせない。
+  覚えるのは sessionStorage。TWA は Chrome と localStorage を分け合うので、localStorage に置くと Chrome のサイトまで絵が消える。
+  サイトのファビコンとサイト名は、作品の出どころを示すために出したままにしている
+- 他所のサイトを包むだけのアプリは Webview とアフィリエイトのスパム（answer/9899034）に当たるが、自分のサイトの TWA はこれに当たらない
+- 「アプリのコンテンツ」は 2026-12-11 に、コンテンツのレーティング以外を出した。アプリのアクセスは「いいえ」（ログインは任意で、
+  しなくても全部の機能が使える）。広告なし、広告 ID は使わない。対象年齢は 13〜15・16〜17・18歳以上
+  （台帳に大人向けの題名の作品がある）。データ セーフティは、おおよその現在地・診断・アプリのインタラクション（Vercel Web Analytics、必須、分析）と、
+  名前・メール・ユーザー ID（Google ログイン、任意、アカウント管理）を収集・共有なしで出した。アカウントとデータの削除の URL は
+  `https://comictime.kkweb.io/privacy#delete-account`。集めるものを変えたら、`/privacy` と一緒にここも直す
+- ストアの設定はカテゴリ「マンガ」（「ニュース、雑誌」は申告が要るので避けた）、連絡先は `kk.web.kawamura@gmail.com` と `https://comictime.kkweb.io`
+- ストアの掲載情報は 2026-12-11 に保存した。アイコンは `public/icon-512x512.png`、フィーチャー グラフィックは OG 画像を 1024×500 に縮めて切ったもの。
+  スクリーンショットは本番ビルドをアプリの見た目（`?app=android`）で 360×640・3倍で撮った3枚（曜日の一覧、作品ページ、検索）。
+  設定の画面はサイトのロゴが並ぶので載せていない。説明文には掲載サイトの名前を出さず、各サイトの運営元と関係がないこと、
+  権利は作者と出版社にあることを書いた。掲載サイトの数や機能を変えたら、掲載情報も直す
+- `public/.well-known/assetlinks.json` には、手元のアップロード鍵（4C:3C…88:F1）と Play App Signing の署名鍵（ED:B3…42:5E、
+  Play Console の「アプリの署名」の Digital Asset Links の欄で確認）の2つを載せている。どちらかが欠けると、そのアプリは上部に URL のバーが出る
+- 2023-11-13 以降に作った個人アカウントなので、本番の前に12人以上・14日間続けてのクローズドテストが要る。
+  2026-12-11 に `android/app-release-bundle.aab`（versionCode 2・1.0.1、対象 SDK 36）を「Alpha」トラックへ上げ、
+  リリース「2 (1.0.1)」を保存した。配信国は全178か国。テスターは Google グループ `testers-community@googlegroups.com`
+  （相互テストのアプリ「12 Testers - Testers Community」で集める）、フィードバックの宛先は GitHub の Issues
