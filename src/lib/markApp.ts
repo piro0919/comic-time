@@ -2,7 +2,10 @@
 export const androidPackage = "io.kkweb.comictime";
 
 /** アプリが開く最初の住所に付ける印。`android/twa-manifest.json` の startUrl と同じ */
-export const appQuery = "app=android";
+const appKey = "app";
+const appValue = "android";
+
+export const appQuery = `${appKey}=${appValue}`;
 
 /**
  * Android アプリの中で開いているときに、`<html data-app="android">` の印を付けるスクリプト。
@@ -16,6 +19,6 @@ export const appQuery = "app=android";
  * TWA は Chrome と保存先を分け合うので、localStorage に置くと Chrome で開いた
  * サイトまで絵が消える。sessionStorage はアプリの画面の中だけに残る。
  */
-const markApp = `try{var s=sessionStorage;if(location.search.indexOf(${JSON.stringify(appQuery)})>=0||document.referrer.indexOf(${JSON.stringify(`android-app://${androidPackage}`)})===0)s.setItem("app","android");if(s.getItem("app")==="android")document.documentElement.dataset.app="android"}catch(e){}`;
+const markApp = `try{var s=sessionStorage;if(new URLSearchParams(location.search).get(${JSON.stringify(appKey)})===${JSON.stringify(appValue)}||document.referrer.indexOf(${JSON.stringify(`android-app://${androidPackage}`)})===0)s.setItem("app","android");if(s.getItem("app")==="android")document.documentElement.dataset.app="android"}catch(e){}`;
 
 export default markApp;

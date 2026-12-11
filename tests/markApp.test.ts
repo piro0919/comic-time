@@ -20,6 +20,7 @@ function open(
       getItem: (key: string) => session.get(key) ?? null,
       setItem: (key: string, value: string) => session.set(key, value),
     },
+    URLSearchParams,
   });
 
   return { dataset, session };
@@ -40,6 +41,11 @@ test("一度印が付いた画面は、住所から印が消えてもアプリ�
   const first = open(`?${appQuery}`, "");
 
   assert.equal(open("", "", first.session).dataset.app, "android");
+});
+
+test("ほかの引数の値に印の文字が混じっても、アプリとして扱わない", () => {
+  assert.equal(open(`?q=${appQuery}`, "").dataset.app, undefined);
+  assert.equal(open(`?x${appQuery}`, "").dataset.app, undefined);
 });
 
 test("ブラウザで開いたときは印を付けない", () => {

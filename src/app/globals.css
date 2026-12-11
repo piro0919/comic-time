@@ -170,6 +170,7 @@ textarea:focus-visible,
   background: url("/no-image.png") center / cover;
 }
 
+/* display: none にすると、遅延読み込みの絵は取りに行かなくなる */
 [data-app="android"] [data-artwork] > img {
-  visibility: hidden;
+  display: none;
 }
