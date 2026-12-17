@@ -1,6 +1,5 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 Scripts are in `package.json`. Only what you cannot read from the scripts and configs is written here.
 
 ## Commands and checks
@@ -49,8 +48,7 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
 - サムネイルは取得のあと `npm run scrape:work-thumbs` が 320px の webp に縮めて
   `public/work-thumbs/` に置く。取得の workflow に入っているので手で走らせるのは試すときだけ
 - **縮めている理由は通信量。** 原寸のまま並べると重い日で1画面 31.7MB、縮めて 8.3MB。
-  携帯回線で開く道具なので、そのぶんを画質と引き換えにしている。メモリ対策ではない
-  （落ちていた原因は別。下の「手元の状態」を参照）
+  携帯回線で開く道具なので、そのぶんを画質と引き換えにしている。メモリ対策ではなく、落ちていた原因は「手元の状態」にある
 - 縮める場所がここなのは、他に置けなかったため。各社の CDN は寸法の指定を受け付けず、
   wsrv.nl は取得先の1つ（comic-walker）を拒み、そこが一番重い。
   Vercel の画像最適化は画像のバイトをこちらの請求に乗せる
@@ -62,8 +60,7 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
   一覧を HTML に入れるのは検索のため。画面で取ると Google には「読み込んでいます…」しか見えない
 - サーバーで5秒以内に取れなかったサイトだけ、画面が `/api/episodes` を呼んで取り直す。答えは CDN に24時間ためる
 - 4千件あまりをビルドで作ると全作品ぶん取得元へ頼むことになるので、ビルドの中では読まない。
-  サイトマップには台帳（`data/catalog.json`）から作品ページを足している。更新を3回見つけていない作品は
-  noindex にしていて、サイトマップにも載せない（「検索からの急落と立て直し」）
+  サイトマップには台帳 `data/catalog.json` から作品ページを足している。載せる条件は「検索からの急落と立て直し」
 - 作品の索引のリンクは先読みしない。開いただけで数百件のページ作りが走る
 - 作品ページは構造化データ（JSON-LD の `ComicSeries`）を出す。題名・作品ページの住所・サムネイル・最後の更新日だけ。
   作者は台帳に無い
@@ -103,9 +100,8 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
   全員が `getItem` して `JSON.parse` する。2026-09-11 まではカードが自前で購読していて、
   登録100件で開いただけで localStorage を19万回読み、385MBぶんを解析していた。
   登録300件で 7.8GB に達し、iOS のホーム画面アプリはそこで落ちていた
-- 配る値は `useMemo` で固定する。毎回新しいオブジェクトを返すと、それを依存に置いた
-  `useMemo` が一切効かなくなる。お気に入りの画面は7日ぶん1,900作品の組み立てを
-  描き直しのたびに繰り返していた
+- 配る値は `useMemo` で固定する。毎回新しいオブジェクトを返すと、それを依存に置いた `useMemo` が一切効かなくなる。
+  お気に入りの画面は7日ぶん1,900作品の組み立てを描き直しのたびに繰り返していた
 - **トップは今日の一覧とお気に入りの両方を描いて返し、CSS で片方を消す。** どちらを出すかは
   localStorage にしかなく、サーバーは読めない。React で描き分けると組み上がるまで
   違う方が出たままになる（実測1.2秒）。印は `layout.tsx` の小さなスクリプトが
@@ -116,8 +112,7 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
 ### ランキング
 
 - 作品カードを押すと Vercel Web Analytics へ `work-open` を1件送る。載せているのは題名だけ
-- `/ranking` は1時間ごとに作り直し、そのたびに Analytics の API で直近7日を集計する。
-  JSON への書き出しも cron も持たない
+- `/ranking` は1時間ごとに作り直し、そのたびに Analytics の API で直近7日を集計する。JSON への書き出しも cron も持たない
 - 集計には `VERCEL_ANALYTICS_TOKEN` が要る。無ければページは空で出る（落ちはしない）
 - 数字を端末で見るときは `npm run analytics [日数]`。こちらは Vercel CLI のトークンを借りる
 
@@ -161,8 +156,7 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
   Better Auth が断るので、ログインし直してもらう
 - 預かる情報は `/privacy`、利用の決まりは `/terms` に書いてある。集める情報や Analytics に送るものを
   変えたら、両方の本文と最終更新日を直す。入り口は設定の画面の一番下。問い合わせ先は GitHub の Issues（`src/lib/legal.ts`）
-- 端末をまたぐ受け渡しは、以前は共有リンクとQRで行っていた。ログインの同期に置き換えて削除した。
-  ログインしない人は端末を移せない
+- 端末をまたぐ受け渡しの共有リンクとQRは、ログインの同期に置き換えて削除した。ログインしない人は端末を移せない
 
 ### Google Play での公開
 
@@ -185,7 +179,6 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
 - コンテンツのレーティング（IARC、カテゴリは「その他のすべてのアプリ」）は、アプリが外のコンテンツを紹介するものとして答えた。
   台帳の題名に暴力・性・悪態とひわいな言葉・薬物を指すものがあるので（5,612件を語で数えて確かめた）、どれも「はい」とし、
   続く問いは「主な目的ではない」「絵では描いていない」「文字はある」と答えた。差別的な言葉は、語で探して見当たらなかったので「いいえ」。
-  結果は ESRB 13歳以上、PEGI 保護者の判断を推奨、USK 12歳以上、ClassInd 14歳以上、IARC Generic 12歳以上。
   表紙を出す形に戻すなら「視覚的に描写」の答えを見直す
 - ストアの設定はカテゴリ「マンガ」（「ニュース、雑誌」は申告が要るので避けた）、連絡先は `kk.web.kawamura@gmail.com` と `https://comictime.kkweb.io`
 - ストアの掲載情報は 2026-12-11 に保存した。アイコンは `public/icon-512x512.png`、フィーチャー グラフィックは OG 画像を 1024×500 に縮めて切ったもの。
@@ -199,9 +192,7 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
   2026-12-11 に `android/app-release-bundle.aab`（versionCode 2・1.0.1、対象 SDK 36）を「Alpha」トラックへ上げ、
   リリース「2 (1.0.1)」を保存した。配信国は全178か国。テスターは Google グループ `testers-community@googlegroups.com`
   （相互テストのアプリ「12 Testers - Testers Community」で集める）、フィードバックの宛先は GitHub の Issues。
-  同じ日に、これと掲載情報・アプリのコンテンツを合わせた15件を審査に送った。
-  2026-12-17 に確かめた時点で審査に通って公開済みだった。承認された日は分かっていない。
-  この日に Play Console のダッシュボードを開き、「クローズド テスト版リリースを公開する」に済みの印が付いていたのを見た。
-  同じ時点でオプトインしたテスターは0人で、「12人以上のテスターにオプトインしてもらう」は済んでおらず、14日間のカウントも始まっていない。
-  記録を見る限り Testers Community の Community Testing には載せていない。手持ちの 60 ムーンはマガオに使った
-  （`../magao/CLAUDE.md` の同じ章）
+  同じ日に、これと掲載情報・アプリのコンテンツを合わせた15件を審査に送った。2026-12-17 に Play Console のダッシュボードで
+  「クローズド テスト版リリースを公開する」に済みの印を見て、公開済みと確かめた。承認された日は分かっていない。
+  同じ時点でオプトインしたテスターは0人で、14日間のカウントは始まっていない。Testers Community の Community Testing には
+  載せていない。手持ちの 60 ムーンはマガオに使った
