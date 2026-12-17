@@ -199,4 +199,9 @@ Scripts are in `package.json`. Only what you cannot read from the scripts and co
   2026-12-11 に `android/app-release-bundle.aab`（versionCode 2・1.0.1、対象 SDK 36）を「Alpha」トラックへ上げ、
   リリース「2 (1.0.1)」を保存した。配信国は全178か国。テスターは Google グループ `testers-community@googlegroups.com`
   （相互テストのアプリ「12 Testers - Testers Community」で集める）、フィードバックの宛先は GitHub の Issues。
-  同じ日に、これと掲載情報・アプリのコンテンツを合わせた15件を審査に送った
+  同じ日に、これと掲載情報・アプリのコンテンツを合わせた15件を審査に送った。
+  2026-12-17 に確かめた時点で審査に通って公開済みだった。承認された日は分かっていない。
+  この日に Play Console のダッシュボードを開き、「クローズド テスト版リリースを公開する」に済みの印が付いていたのを見た。
+  同じ時点でオプトインしたテスターは0人で、「12人以上のテスターにオプトインしてもらう」は済んでおらず、14日間のカウントも始まっていない。
+  記録を見る限り Testers Community の Community Testing には載せていない。手持ちの 60 ムーンはマガオに使った
+  （`../magao/CLAUDE.md` の同じ章）
