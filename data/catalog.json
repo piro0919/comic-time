@@ -20834,6 +20834,24 @@
     ]
   },
   {
+    "dayBits": 2,
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21",
+    "sites": [
+      {
+        "name": "ツイ４",
+        "siteUrl": "https://sai-zen-sen.jp/comics/twi4/",
+        "url": "https://sai-zen-sen.jp/comics/twi4/slime/"
+      }
+    ],
+    "slug": "ギルドマスターのスライムさん",
+    "thumbnailUrl": "https://sai-zen-sen.jp/comics/twi4/slime/res/images/cover.png",
+    "title": "ギルドマスターのスライムさん",
+    "updates": [
+      "2026-12-21"
+    ]
+  },
+  {
     "dayBits": 1,
     "firstSeen": "2026-09-27",
     "lastSeen": "2026-11-01",
@@ -37636,7 +37654,7 @@
   {
     "dayBits": 127,
     "firstSeen": "2026-10-01",
-    "lastSeen": "2026-12-17",
+    "lastSeen": "2026-12-21",
     "sites": [
       {
         "name": "ツイ４",
@@ -37715,7 +37733,8 @@
       "2026-12-12",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ]
   },
   {
