@@ -172,7 +172,8 @@ for (const width of [375, 1280]) {
             ?.checkVisibility({ contentVisibilityAuto: true }) ?? false,
       );
 
-    await expect(last).toBeAttached();
+    // 一覧は隠れたまま届き、あとから表に出る。出る前に測ると、窓の高さしか無い
+    await expect(last).toBeVisible();
     await expect.poll(drawn).toBe(false);
 
     const before = await height();
