@@ -1,6 +1,6 @@
 import { type Metadata } from "next";
 import pageMetadata from "@/lib/pageMetadata";
-import { dateLabel, recentWorks } from "@/lib/worksOfDay";
+import { recentDays } from "@/lib/worksOfDay";
 import Favorites from "../_components/Favorites";
 
 export const metadata: Metadata = pageMetadata({
@@ -14,11 +14,5 @@ export const metadata: Metadata = pageMetadata({
 export const revalidate = 3600;
 
 export default function Page(): React.JSX.Element {
-  const days = recentWorks().map((day) => ({
-    date: day.date,
-    label: dateLabel(day.date),
-    works: day.works,
-  }));
-
-  return <Favorites days={days} />;
+  return <Favorites days={recentDays()} />;
 }

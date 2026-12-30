@@ -1,4 +1,5 @@
 .card {
+  container-type: inline-size;
   display: grid;
   gap: var(--space-2);
   position: relative;
@@ -23,9 +24,23 @@
     translate 0.2s ease;
 }
 
+/*
+ * 画面の外にあるあいだは題名を描かせない。描くと、見えていない題名の字の書体まで
+ * 開いたときに読み込む。描く前の高さは、題名の長さ（--title-width、字の大きさの何倍か）が
+ * カードの幅に収まれば1行、超えれば2行とみなす。一律に2行とすると、戻ったときの位置がずれる。
+ * カードごと後回しにしないのは、星の粒と枠線がカードの外へはみ出して切れるため。
+ * ここを grid や flex にしない。Safari の仕組み（WebKit）が、描かない題名の書体まで読む。
+ */
+
 .cardBody {
-  display: grid;
-  gap: 2px;
+  --line: calc(1.3rem * 1.4);
+  contain-intrinsic-block-size: auto
+    clamp(
+      var(--line),
+      (var(--title-width) * 1.3rem - 100cqi) * 1000,
+      var(--line) * 2
+    );
+  content-visibility: auto;
 }
 
 .cardTitle {

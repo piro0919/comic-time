@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { FaRegStar, FaStar } from "react-icons/fa";
 import rankingEventName from "@/lib/rankingEventName";
+import titleWidth from "@/lib/titleWidth";
 import useEarlySites from "@/lib/useEarlySites";
 import useFavorites from "@/lib/useFavorites";
 import useIsHydrated from "@/lib/useIsHydrated";
@@ -121,7 +122,10 @@ export default function WorkCard({
           <Image alt={badge.name} height={40} src={badge.iconUrl} width={40} />
         </span>
       </div>
-      <div className={styles.cardBody}>
+      <div
+        className={styles.cardBody}
+        style={{ "--title-width": titleWidth(title) } as React.CSSProperties}
+      >
         <span className={styles.cardTitle}>{title}</span>
       </div>
       {/* カード全体を覆うリンク。押す場所を絵と題の両方にする */}

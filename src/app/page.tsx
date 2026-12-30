@@ -2,11 +2,7 @@ import { type Metadata } from "next";
 import { dayLabel } from "@/lib/days";
 import pageMetadata from "@/lib/pageMetadata";
 import { worksOfWeekday } from "@/lib/workCatalog";
-import worksOfDay, {
-  dateLabel,
-  recentDateOf,
-  recentWorks,
-} from "@/lib/worksOfDay";
+import worksOfDay, { recentDateOf } from "@/lib/worksOfDay";
 import { type Weekday, weekdays } from "@/types/work";
 import Home from "./_components/Home";
 import WorkIndex from "./_components/WorkIndex";
@@ -34,17 +30,11 @@ export function generateMetadata(): Metadata {
 
 export default function Page(): React.JSX.Element {
   const today = todayInJapan();
-  const days = recentWorks().map((day) => ({
-    date: day.date,
-    label: dateLabel(day.date),
-    works: day.works,
-  }));
 
   return (
     <>
       <Home
         date={recentDateOf(today)}
-        days={days}
         today={today}
         todayWorks={worksOfDay(today)}
       />

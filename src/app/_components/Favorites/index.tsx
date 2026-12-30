@@ -3,17 +3,17 @@ import { useEffect, useMemo } from "react";
 import { FaStar } from "react-icons/fa";
 import useFavorites from "@/lib/useFavorites";
 import workCards, { type WorkCard as Card } from "@/lib/workCards";
-import { type DateKey, type Work } from "@/types/work";
+import { type DateKey, type RecentDay } from "@/types/work";
 import WorkCard from "../WorkCard";
 import styles from "./style.module.css";
 
 export type FavoritesProps = {
-  days: {
-    date: DateKey;
-    /** 「8/17（月）」の形 */
-    label: string;
-    works: Work[];
-  }[];
+  days: RecentDay[];
+  /**
+   * days が今の7日ぶんか。前に取ったものを仮に出しているあいだは false。
+   * そのあいだに登録を捨てると、あとから更新された作品の登録まで消える。
+   */
+  fresh?: boolean;
   /**
    * 見出しを出すか。トップに置くときは出さない。
    * あちらは今日の一覧と同時に描いていて、h1 が2つある画面にはできない。
@@ -45,6 +45,7 @@ type Dormant = {
  */
 export default function Favorites({
   days,
+  fresh = true,
   heading = true,
 }: FavoritesProps): React.JSX.Element {
   const favorites = useFavorites();
@@ -105,12 +106,12 @@ export default function Favorites({
    * 題名も分からず、押して外すこともできないので、開いたついでに捨てる。
    */
   useEffect(() => {
-    if (lost === "") {
+    if (!fresh || lost === "") {
       return;
     }
 
     forgetWorks(lost.split("\n"));
-  }, [forgetWorks, lost]);
+  }, [forgetWorks, fresh, lost]);
 
   if (batches.length === 0 && !hasDormant) {
     return (

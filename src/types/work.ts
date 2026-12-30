@@ -33,6 +33,14 @@ export type Work = {
   workUrl?: string;
 };
 
+/** お気に入りの画面に渡す1日ぶん */
+export type RecentDay = {
+  date: DateKey;
+  /** 「8/17（月）」の形 */
+  label: string;
+  works: Work[];
+};
+
 /** 一覧ページやAPIから拾った直後の作品。サイト名などは後で足す */
 export type ParsedWork = {
   thumbnailUrl: null | string;

@@ -3,6 +3,7 @@ import path from "path";
 import localThumb from "@/lib/localThumb";
 import {
   type DateKey,
+  type RecentDay,
   type Weekday,
   weekdayJa,
   weekdays,
@@ -121,6 +122,15 @@ export function recentWorks(from = new Date()): {
         }),
     };
   });
+}
+
+/** お気に入りの画面が読む形。日付の札まで付けて、直近7日ぶんを新しい日から並べる */
+export function recentDays(): RecentDay[] {
+  return recentWorks().map(({ date, works }) => ({
+    date,
+    label: dateLabel(date),
+    works,
+  }));
 }
 
 export const dayKeys: Weekday[] = [...weekdays];

@@ -1,0 +1,8 @@
+/* 余白と字は Favorites の空の案内と揃える */
+.note {
+  color: var(--muted);
+  font-size: 1.4rem;
+  line-height: 1.8;
+  padding: var(--space-3) clamp(var(--space-3), 2.5dvw, var(--space-5))
+    var(--space-6);
+}

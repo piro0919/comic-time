@@ -1,12 +1,11 @@
 "use client";
 import { type DateKey, type Weekday, type Work } from "@/types/work";
 import App from "../App";
-import Favorites, { type FavoritesProps } from "../Favorites";
+import HomeFavorites from "../HomeFavorites";
 
 export type HomeProps = {
   /** 今日ぶんとして出している日。既読の判断に使う */
   date: DateKey;
-  days: FavoritesProps["days"];
   today: Weekday;
   todayWorks: Work[];
 };
@@ -17,7 +16,7 @@ export type HomeProps = {
  *
  * どちらを出すかは登録の有無で決まり、登録は localStorage にしかない。
  * サーバーは読めないので、両方を描いて返し、出し分けは CSS に任せる。
- * 印を付けるのは globals.css の隣に置いた小さなスクリプトで、最初の描画より前に走る。
+ * 印を付けるのは markFavorites の小さなスクリプトで、最初の描画より前に走る。
  * だから「今日の一覧が出てからお気に入りに入れ替わる」という見え方にならない。
  *
  * 描き分けを React でやると、組み上がるまで判断が付かず、その間ずっと
@@ -31,7 +30,6 @@ export type HomeProps = {
  */
 export default function Home({
   date,
-  days,
   today,
   todayWorks,
 }: HomeProps): React.JSX.Element {
@@ -41,7 +39,7 @@ export default function Home({
         <App date={date} day={today} works={todayWorks} />
       </div>
       <div data-home-view="favorites">
-        <Favorites days={days} heading={false} />
+        <HomeFavorites />
       </div>
     </>
   );
