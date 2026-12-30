@@ -98,6 +98,14 @@ export function useFavoritesState(): Favorites {
   const siteSet = useMemo(() => new Set(stored.sites), [stored.sites]);
   const adoptTitle: Favorites["adoptTitle"] = useCallback(
     (workKey, legacyKeys) => {
+      // setStored は中身が同じでも書き込む。一覧を開くたびカードの枚数だけ書かないよう、先に見る
+      if (
+        workSet.has(workKey) ||
+        !legacyKeys.some((entry) => workSet.has(entry))
+      ) {
+        return;
+      }
+
       setStored((prev) => {
         const legacy = prev.works.filter((entry) => legacyKeys.includes(entry));
 
@@ -114,7 +122,7 @@ export function useFavoritesState(): Favorites {
         };
       });
     },
-    [setStored],
+    [setStored, workSet],
   );
   const followsSite: Favorites["followsSite"] = useCallback(
     (siteUrl) => siteSet.has(siteUrl),
@@ -146,6 +154,10 @@ export function useFavoritesState(): Favorites {
   );
   const rememberTitle: Favorites["rememberTitle"] = useCallback(
     (workKey, title) => {
+      if (!workSet.has(workKey) || titles[workKey] === title) {
+        return;
+      }
+
       setStored((prev) => {
         // 登録していないものの題名は控えない。控えても使い道がない
         if (!prev.works.includes(workKey)) {
@@ -161,7 +173,7 @@ export function useFavoritesState(): Favorites {
         return { ...prev, titles: { ...titles, [workKey]: title } };
       });
     },
-    [setStored],
+    [setStored, titles, workSet],
   );
   const replaceAll: Favorites["replaceAll"] = useCallback(
     (next) => {

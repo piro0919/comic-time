@@ -28,7 +28,14 @@ async function favorOne(page: Page): Promise<{ key: string; title: string }> {
     ([name, value]) => {
       localStorage.setItem(name, value);
     },
-    [favoritesKey, JSON.stringify({ sites: [], works: [key] })] as const,
+    [
+      favoritesKey,
+      JSON.stringify({
+        sites: [],
+        titles: { [key]: work.title },
+        works: [key],
+      }),
+    ] as const,
   );
 
   return { key, title: work.title };
@@ -151,6 +158,54 @@ test.describe("トップ", () => {
     await expect(
       view.getByRole("link", { exact: true, name: added.title }).first(),
     ).toBeVisible();
+  });
+});
+
+test.describe("お気に入りのある端末", () => {
+  for (const path of ["/", "/day/wed", "/favorites", "/settings"]) {
+    test(`${path} を開いても、サーバーの HTML と食い違わない`, async ({
+      page,
+    }) => {
+      await favorOne(page);
+
+      const errors: string[] = [];
+
+      page.on("pageerror", (error) => errors.push(error.message));
+      await page.goto(path);
+      // 登録を読み終えて、メニューの件数が出るまで待つ
+      await expect(
+        page.locator("a[href='/favorites']").filter({ hasText: "1" }).first(),
+      ).toBeAttached();
+      expect(errors).toEqual([]);
+    });
+  }
+
+  test("一覧を開いただけでは、登録を書き直さない", async ({ page }) => {
+    await favorOne(page);
+    await page.addInitScript((key) => {
+      const counter = window as unknown as { writes: number };
+      const original = Storage.prototype.setItem;
+
+      counter.writes = 0;
+
+      Storage.prototype.setItem = function setItem(name, value): void {
+        if (name === key) {
+          counter.writes += 1;
+        }
+
+        original.call(this, name, value);
+      };
+    }, favoritesKey);
+    await page.goto("/day/wed");
+    await expect(
+      page.locator("a[href='/favorites']").filter({ hasText: "1" }).first(),
+    ).toBeAttached();
+
+    const writes = await page.evaluate(
+      () => (window as unknown as { writes: number }).writes,
+    );
+
+    expect(writes).toBe(0);
   });
 });
 

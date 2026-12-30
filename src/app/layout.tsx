@@ -84,12 +84,16 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: markApp }} />
         <ThemeProvider>
           <AccountSession>
-            <LocalState>
-              <Suspense>
+            {/*
+             * LocalState は Suspense の内側に置く。外側に置くと、中が組み上がる前に
+             * 手元の登録が入り、サーバーの HTML と食い違って画面を丸ごと作り直す
+             */}
+            <Suspense>
+              <LocalState>
                 <Layout>{children}</Layout>
-              </Suspense>
-              <AccountSync />
-            </LocalState>
+                <AccountSync />
+              </LocalState>
+            </Suspense>
           </AccountSession>
         </ThemeProvider>
         <Analytics />
