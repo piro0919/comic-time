@@ -180,8 +180,8 @@ test.describe("お気に入りのある端末", () => {
     });
   }
 
-  test("一覧を開いただけでは、登録を書き直さない", async ({ page }) => {
-    await favorOne(page);
+  /** 登録への書き込みを数えはじめる。返すのは、その時点の回数を読む関数 */
+  async function countWrites(page: Page): Promise<() => Promise<number>> {
     await page.addInitScript((key) => {
       const counter = window as unknown as { writes: number };
       const original = Storage.prototype.setItem;
@@ -196,16 +196,65 @@ test.describe("お気に入りのある端末", () => {
         original.call(this, name, value);
       };
     }, favoritesKey);
+
+    return async () =>
+      page.evaluate(() => (window as unknown as { writes: number }).writes);
+  }
+
+  test("一覧を開いただけでは、登録を書き直さない", async ({ page }) => {
+    await favorOne(page);
+
+    const writes = await countWrites(page);
+
     await page.goto("/day/wed");
     await expect(
       page.locator("a[href='/favorites']").filter({ hasText: "1" }).first(),
     ).toBeAttached();
 
-    const writes = await page.evaluate(
-      () => (window as unknown as { writes: number }).writes,
+    expect(await writes()).toBe(0);
+  });
+
+  test("同じ作品が違う表記で並んでも、書き込みが止まる", async ({ page }) => {
+    const { title } = await favorOne(page);
+    const response = await page.request.get(recentWorksPath);
+    const days = (await response.json()) as RecentDay[];
+    const work = days
+      .flatMap(({ works }) => works)
+      .find((entry) => entry.title === title);
+
+    if (work === undefined) {
+      throw new Error("登録した作品が7日ぶんにあるはず");
+    }
+
+    // 見出しは全角と半角を揃えて作るので、この2枚は同じ作品とみなされる
+    const spellings = [`${title}A`, `${title}Ａ`];
+    const key = workKey(work.siteUrl, spellings[0]);
+
+    expect(workKey(work.siteUrl, spellings[1])).toBe(key);
+    await page.addInitScript(
+      ([name, value]) => {
+        localStorage.setItem(name, value);
+      },
+      [favoritesKey, JSON.stringify({ sites: [], works: [key] })] as const,
+    );
+    await page.route(`**${recentWorksPath}`, async (route) =>
+      route.fulfill({
+        json: spellings.map((spelling, index) => ({
+          ...days[index],
+          works: [{ ...work, title: spelling, url: `${work.url}#${index}` }],
+        })),
+      }),
     );
 
-    expect(writes).toBe(0);
+    const writes = await countWrites(page);
+
+    await page.goto("/");
+    await expect(
+      page.locator('[data-home-view="favorites"] li a[aria-label]'),
+    ).toHaveCount(2);
+    await page.waitForTimeout(500);
+    // 1枚につき1回まで
+    expect(await writes()).toBeLessThanOrEqual(2);
   });
 });
 

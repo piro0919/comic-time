@@ -1,6 +1,13 @@
 "use client";
 import { track } from "@vercel/analytics";
-import { createContext, useCallback, useContext, useMemo } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+} from "react";
 import { useLocalStorage } from "usehooks-ts";
 import favoritesKey from "@/lib/favoritesKey";
 import {
@@ -90,6 +97,17 @@ export function useFavoritesState(): Favorites {
   const workSet = useMemo(() => new Set(stored.works), [stored.works]);
   // ?? {} を毎回作ると、これを依存に置いた下の useMemo が効かなくなる
   const titles = useMemo(() => stored.titles ?? {}, [stored.titles]);
+  /**
+   * rememberTitle が見る、今の題名の控え。依存に置くと、控えるたびに関数が別物になる。
+   * 同じ作品が違う表記で2枚並ぶと、互いに書き換え合って止まらない。
+   * カードの useEffect より先に新しくするため、useLayoutEffect で写す
+   */
+  const latestTitles = useRef(titles);
+
+  useLayoutEffect(() => {
+    latestTitles.current = titles;
+  }, [titles]);
+
   const visibleWorkCount = useMemo(() => {
     const known = stored.titles ?? {};
 
@@ -154,7 +172,7 @@ export function useFavoritesState(): Favorites {
   );
   const rememberTitle: Favorites["rememberTitle"] = useCallback(
     (workKey, title) => {
-      if (!workSet.has(workKey) || titles[workKey] === title) {
+      if (latestTitles.current[workKey] === title) {
         return;
       }
 
@@ -173,7 +191,7 @@ export function useFavoritesState(): Favorites {
         return { ...prev, titles: { ...titles, [workKey]: title } };
       });
     },
-    [setStored, titles, workSet],
+    [setStored],
   );
   const replaceAll: Favorites["replaceAll"] = useCallback(
     (next) => {
